@@ -664,6 +664,187 @@ def contacto():
                   [main, side], inner=True),
     ], extra={"padding": box(160, 24, 72, 24), "padding_mobile": box(130, 16, 56, 16)})]
 
+# ------------------------------------------------------------------ BLOQUE 3: PÁGINAS INTERNAS
+CTA_CONTACTO = "/contactanos/#formulario"
+
+def h2(text, color=CB, align="left", mb=16):
+    return widget("heading", {"title": text, "header_size": "h2", "title_color": color, "align": align,
+                              "_margin": box(0, 0, mb, 0), **typo("typography", "Rinter", 36, 28, 1.15, -0.5)})
+
+def para(html, color=TG, width=720, size=17):
+    return widget("text-editor", {"editor": html if html.startswith("<") else f"<p>{html}</p>", "text_color": color,
+                                  "_element_width": "initial", "_element_custom_width": px(width),
+                                  "_element_custom_width_mobile": px(100, "%"),
+                                  **typo("typography", "Archivo", size, 16, 1.65)})
+
+def row(title, items, mt=40, gap=20):
+    return container({"_title": title, "content_width": "full", "width": px(100, "%"),
+                      "flex_direction": "row", "flex_wrap": "wrap", "flex_align_items": "stretch",
+                      "flex_gap": {"column": str(gap), "row": str(gap), "isLinked": True, "unit": "px", "size": gap},
+                      "padding": box(0, 0, 0, 0), "margin": box(mt, 0, 0, 0), "margin_mobile": box(32, 0, 0, 0)},
+                     items, inner=True)
+
+def card(title, text, *, num=None, cols=4, bg="#FFFFFF", dark=False):
+    """Tarjeta de texto: número o nada arriba, título Rinter, texto Archivo."""
+    w = {4: "calc(25% - 15px)", 3: "calc(33.333% - 14px)", 2: "calc(50% - 10px)", 5: "calc(20% - 16px)"}[cols]
+    tc, pc = (WS, SG) if dark else (CB, TG)
+    els = []
+    if num:
+        els.append(widget("heading", {"title": num, "header_size": "div", "title_color": RB if not dark else WS,
+                                      "_margin": box(0, 0, 14, 0), **typo("typography", "Archivo", 14, None, 1.2)}))
+    els += [widget("heading", {"title": title, "header_size": "h3", "title_color": tc,
+                               "_margin": box(0, 0, 10, 0), **typo("typography", "Rinter", 21, 20, 1.2)}),
+            widget("text-editor", {"editor": f"<p>{text}</p>", "text_color": pc,
+                                   **typo("typography", "Archivo", 15, None, 1.6)})]
+    return container({"_title": f"Tarjeta: {title}", "content_width": "full", "flex_direction": "column",
+                      "custom_css": f"selector{{--width:{w};width:{w};flex:none;}}@media(max-width:1024px){{selector{{--width:calc(50% - 10px);width:calc(50% - 10px);}}}}@media(max-width:767px){{selector{{--width:100%;width:100%;}}}}",
+                      "padding": box(28, 26, 28, 26), "padding_mobile": box(24, 20, 24, 20),
+                      "background_background": "classic", "background_color": bg,
+                      "border_radius": radius(20)}, els, inner=True)
+
+def checklist(items, color=TG):
+    return widget("icon-list", {
+        "view": "traditional",
+        "icon_list": [{"_id": rid("li"), "text": t, "selected_icon": {"value": "fas fa-check", "library": "fa-solid"},
+                       "link": {"url": "", "is_external": "", "nofollow": "", "custom_attributes": ""}} for t in items],
+        "space_between": px(14), "icon_color": RB, "icon_size": px(14), "text_indent": px(10), "text_color": color,
+        **typo("icon_typography", "Archivo", 16, 15, 1.55),
+        "_margin": box(24, 0, 0, 0)})
+
+def buttons(*btns, mt=36, center=False):
+    return container({"_title": "Botones", "content_width": "full", "width": px(100, "%"),
+                      "flex_direction": "row", "flex_wrap": "wrap",
+                      "flex_justify_content": "center" if center else "flex-start",
+                      "flex_gap": {"column": "12", "row": "12", "isLinked": True, "unit": "px", "size": 12},
+                      "padding": box(0, 0, 0, 0), "margin": box(mt, 0, 0, 0)}, list(btns), inner=True)
+
+def ghost_button(text, url):
+    return button(text, url, extra={"button_text_color": RB, "background_color": "rgba(0,0,0,0)",
+                                    "button_background_color": "rgba(0,0,0,0)",
+                                    "border_border": "solid", "border_width": radius(1), "border_color": RB,
+                                    "hover_color": WS, "button_background_hover_color": RB})
+
+def two_col(title, left, right, mt=0):
+    col = lambda t, els, w: container({"_title": t, "content_width": "full", "flex_direction": "column",
+                                       "width": px(w, "%"), "width_mobile": px(100, "%"), "padding": box(0, 0, 0, 0)},
+                                      els, inner=True)
+    return container({"_title": title, "content_width": "full", "width": px(100, "%"),
+                      "flex_direction": "row", "flex_direction_mobile": "column",
+                      "flex_gap": {"column": "56", "row": "24", "isLinked": False, "unit": "px", "size": 56},
+                      "padding": box(0, 0, 0, 0), "margin": box(mt, 0, 0, 0)},
+                     [col("Izquierda", left, 40), col("Derecha", right, 60)], inner=True)
+
+def quote(text, who):
+    return section("Mensaje de la Dirección", "mensaje", [
+        widget("heading", {"title": f"«{text}»", "header_size": "div", "align": "center", "title_color": WS,
+                           "_element_width": "initial", "_element_custom_width": px(880),
+                           "_element_custom_width_mobile": px(100, "%"), "_flex_align_self": "center",
+                           **typo("typography", "Rinter", 30, 22, 1.35, -0.3)}),
+        widget("text-editor", {"editor": f"<p>{who}</p>", "align": "center", "text_color": SG,
+                               "_margin": box(24, 0, 0, 0), **typo("typography", "Archivo", 15, None, 1.5)}),
+    ], extra={"background_color": RB, "border_radius": radius(28), "margin": box(0, 24, 0, 24),
+              "margin_mobile": box(0, 12, 0, 12), "padding": box(88, 40, 88, 40), "padding_mobile": box(56, 20, 56, 20)})
+
+def closing(title, text, btns):
+    return section("Cierre", "cierre", [
+        widget("heading", {"title": title, "header_size": "h2", "align": "center", "title_color": CB,
+                           "_margin": box(0, 0, 16, 0), **typo("typography", "Rinter", 36, 28, 1.15, -0.5)}),
+        widget("text-editor", {"editor": f"<p>{text}</p>", "align": "center", "text_color": TG,
+                               "_element_width": "initial", "_element_custom_width": px(640),
+                               "_element_custom_width_mobile": px(100, "%"), "_flex_align_self": "center",
+                               **typo("typography", "Archivo", 17, 16, 1.6)}),
+        buttons(*btns, mt=32, center=True),
+    ], extra={"background_color": SG, "border_radius": radius(28), "margin": box(72, 24, 0, 24),
+              "margin_mobile": box(56, 12, 0, 12)})
+
+HEAD = {"padding": box(160, 24, 72, 24), "padding_mobile": box(130, 16, 56, 16)}
+BODY = lambda **k: {"padding": box(72, 24, 72, 24), "padding_mobile": box(56, 16, 56, 16), **k}
+
+def pagina_nosotros():
+    return [
+        section("Encabezado", "inicio-nosotros", page_header(
+            "Nosotros", "Una nueva marca con décadas de experiencia técnica",
+            "DMV Premixes es la evolución de Deutsche Química: el mismo conocimiento técnico y las mismas relaciones de largo plazo, con una estructura más ágil y enfocada en premezclas e ingredientes para la industria."), extra=HEAD),
+        section("Historia", "historia", [two_col("Historia",
+            [h2("Nuestra historia")],
+            [para("<p>Durante décadas, como Deutsche Química, acompañamos a molinos, panificadoras y fabricantes de alimentos de México en la fortificación y el mejoramiento de sus productos.</p><p>Hoy somos DMV Premixes. El cambio refleja una decisión clara: concentrar nuestra experiencia en lo que mejor hacemos —formular, producir y acompañar la aplicación de premezclas— y hacerlo con una organización más cercana y ágil.</p>", width=640)])],
+            extra=BODY(padding=box(0, 24, 72, 24))),
+        section("Qué nos define", "identidad", [h2("Qué nos define"), row("Identidad", [
+            card("Propósito", "Que cada alimento que lleva nuestras premezclas cumpla lo que promete: en su etiqueta, en su norma y en su desempeño.", cols=3, bg=WS),
+            card("Misión", "Diseñar, producir y acompañar la aplicación de premezclas e ingredientes funcionales precisos, para que nuestros clientes fabriquen productos conformes, consistentes y competitivos.", cols=3, bg=WS),
+            card("Visión", "Ser el socio técnico de referencia en premezclas para la industria de alimentos y nutrición animal de México y Latinoamérica, reconocido por la precisión de sus formulaciones y la cercanía de su acompañamiento.", cols=3, bg=WS),
+        ])], extra=BODY(background_color=SG, border_radius=radius(28), margin=box(0, 24, 0, 24), margin_mobile=box(0, 12, 0, 12))),
+        section("Cómo pensamos", "filosofia", [two_col("Filosofía", [h2("Cómo pensamos")], [checklist([
+            "<strong>Precisión antes que volumen:</strong> una fórmula se valida por su resultado en planta, no por su ficha técnica.",
+            "<strong>Ciencia aplicada:</strong> cada recomendación se sustenta en datos, norma y pruebas.",
+            "<strong>Transparencia técnica:</strong> si algo no funciona, lo decimos y lo corregimos.",
+            "<strong>Relaciones de largo plazo:</strong> crecemos cuando nuestros clientes crecen."])])], extra=BODY()),
+        section("Capacidades", "capacidades", [h2("Capacidades"), row("Capacidades", [
+            card("Formulación", "Diseño de premezclas de vitaminas, minerales, aminoácidos y enzimas según especificación y norma.", num="01"),
+            card("Producción controlada", "Pesaje, mezclado y envasado con control de proceso y trazabilidad por lote.", num="02"),
+            card("Control de calidad", "Documentación por lote y verificación de cada producción antes de su entrega.", num="03"),
+            card("Asistencia técnica", "Capacitación, visitas a planta, soporte en auditorías y atención de desviaciones.", num="04"),
+        ])], extra=BODY(padding=box(0, 24, 72, 24))),
+        section("Compromiso", "compromiso", [two_col("Compromiso", [h2("Lo que puedes esperar de nosotros")], [checklist([
+            "Un asesor técnico asignado que conoce tu proceso.",
+            "Documentación completa con cada producto y cada lote.",
+            "Respuesta documentada a cualquier desviación: causa, acción y verificación.",
+            "Confidencialidad de tus fórmulas y especificaciones."])])], extra=BODY(padding=box(0, 24, 72, 24))),
+        quote("Construimos relaciones de largo plazo, acompañando a nuestros clientes en la selección, aplicación y seguimiento de las soluciones que forman parte de sus procesos.",
+              "<strong style=\"color:#F6F7F2\">Juan Pablo Maya</strong> · Director General"),
+        closing("Hacia dónde vamos",
+                "Queremos que cada vez más fabricantes dejen de comprar ingredientes por separado y trabajen con un socio que asume la formulación, el control y el acompañamiento. Seguiremos invirtiendo en desarrollo de aplicaciones, nuevas líneas como The Fermenters y capacitación técnica para la industria.",
+                [button("Conocer nuestras soluciones", "/soluciones/"), ghost_button("Hablar con nosotros", CTA_CONTACTO)]),
+    ]
+
+def pagina_desarrollo():
+    steps = [("Conversación técnica", "Entendemos tu producto, tu norma, tu proceso y tu objetivo."),
+             ("Propuesta de fórmula", "Te enviamos la propuesta técnica con ficha técnica preliminar."),
+             ("Muestra y evaluación", "Recibes una muestra para pruebas en tu laboratorio o en tu línea."),
+             ("Ajuste y aprobación", "Ajustamos según tus resultados y emitimos la especificación final."),
+             ("Producción y seguimiento", "Producimos, entregamos con su documentación y damos seguimiento al arranque.")]
+    return [
+        section("Encabezado", "inicio-desarrollo", page_header(
+            "Desarrollo a la medida", "Formulamos contigo, desde la especificación hasta el primer lote",
+            "Si tu producto necesita una premezcla que no existe en un catálogo, este es nuestro proceso.") +
+            [buttons(button("Iniciar un desarrollo", CTA_CONTACTO), mt=32)], extra=HEAD),
+        section("Proceso", "proceso", [h2("Nuestro proceso", color=WS), row("Pasos", [
+            card(t, d, num=f"0{i}", cols=5, bg="rgba(246,247,242,0.08)", dark=True) for i, (t, d) in enumerate(steps, 1)])],
+            extra=BODY(background_color=CB, border_radius=radius(28), margin=box(0, 24, 0, 24), margin_mobile=box(0, 12, 0, 12))),
+        section("Qué necesitamos", "informacion", [two_col("Información", [h2("Para empezar, ayúdanos con")], [
+            checklist(["Producto y aplicación", "Nutrientes o función que buscas", "Norma o especificación de tu cliente",
+                       "Dosis de adición deseada y equipo de mezclado", "Volumen estimado de consumo"]),
+            para("Tus fórmulas y especificaciones se manejan con confidencialidad. Podemos firmar un acuerdo de confidencialidad antes de iniciar.", width=560, size=15)])],
+            extra=BODY()),
+        closing("¿Tienes un producto en mente?", "Cuéntanos qué fabricas y qué necesitas lograr. Un especialista técnico revisará tu caso y te propondrá el siguiente paso.",
+                [button("Iniciar un desarrollo", CTA_CONTACTO), ghost_button("Escribir por WhatsApp", WHATSAPP)]),
+    ]
+
+def pagina_calidad():
+    return [
+        section("Encabezado", "inicio-calidad", page_header(
+            "Calidad e inocuidad", "Control en cada etapa, evidencia en cada lote",
+            "Tu producto lleva tu marca. Por eso controlamos cada etapa de nuestro proceso y te entregamos la evidencia para demostrarlo ante tus clientes y ante la autoridad."), extra=HEAD),
+        section("Nuestro sistema", "sistema", [h2("Nuestro sistema"), row("Sistema", [
+            card("Inocuidad", "Un sistema de gestión de inocuidad que ordena cada etapa: recepción, pesaje, mezclado, envasado y liberación.", bg=WS),
+            card("Trazabilidad", "Cada lote se rastrea desde la materia prima hasta tu planta.", bg=WS),
+            card("Control por lote", "Cada producción se verifica y se entrega con su documentación.", bg=WS),
+            card("Proveedores homologados", "Materias primas de proveedores evaluados y aprobados.", bg=WS),
+        ])], extra=BODY(background_color=SG, border_radius=radius(28), margin=box(0, 24, 0, 24), margin_mobile=box(0, 12, 0, 12))),
+        section("Documentación", "documentacion", [two_col("Documentación", [h2("Documentación disponible")], [
+            checklist(["Ficha técnica por producto", "Hoja de datos de seguridad en español", "Certificado de análisis por lote",
+                       "Cartas de garantía y cuestionarios de proveedor para tus auditorías"]),
+            buttons(button("Solicitar documentación", CTA_CONTACTO), mt=32)])], extra=BODY()),
+        section("Marco regulatorio", "normas", [two_col("Normas", [h2("Diseñamos con la norma como punto de partida")], [
+            para("Nuestras formulaciones para harinas consideran la NOM-247-SSA1-2008. En productos de desinfección, la comunicación de peligros se alinea a la NOM-018-STPS-2015. Te apoyamos con la información técnica que necesitas para tu etiquetado y tus auditorías.", width=640)])],
+            extra=BODY(padding=box(0, 24, 72, 24))),
+        section("Desviaciones", "desviaciones", [two_col("Desviaciones", [h2("Si algo sale mal, respondemos con método")], [
+            para("Ante cualquier resultado fuera de especificación investigamos la causa raíz con tu equipo, definimos acciones correctivas y verificamos su eficacia. Todo queda documentado.", width=640)])],
+            extra=BODY(padding=box(0, 24, 72, 24))),
+        closing("¿Necesitas documentación para una auditoría?", "Pídenos fichas técnicas, hojas de seguridad, certificados de análisis o cuestionarios de proveedor.",
+                [button("Solicitar documentación", CTA_CONTACTO), ghost_button("Escribir por WhatsApp", WHATSAPP)]),
+    ]
+
 if __name__ == "__main__":
     save("01-hero.json", "DMV - Hero", "container", hero())
     save("02-header.json", "DMV - Header", "header", header())
@@ -672,6 +853,9 @@ if __name__ == "__main__":
     save("05-soluciones.json", "DMV - Soluciones", "container", soluciones())
     save("07-contacto.json", "DMV - Contacto", "page", contacto())
     save("08-aviso-de-privacidad.json", "DMV - Aviso de Privacidad", "page", aviso())
+    save("09-pagina-nosotros.json", "DMV - Página Nosotros", "page", pagina_nosotros())
+    save("10-pagina-calidad.json", "DMV - Página Calidad e inocuidad", "page", pagina_calidad())
+    save("11-pagina-desarrollo.json", "DMV - Página Desarrollo a la medida", "page", pagina_desarrollo())
     # Fragmento suelto: código de la franja de logos para pegar en un widget HTML
     frag = ROOT / "elementor/fragmentos"; frag.mkdir(parents=True, exist_ok=True)
     (frag / "franja-logos.html").write_text(marquee_html() + "\n")
