@@ -1,0 +1,245 @@
+{
+  "content": [
+    {
+      "id": "5261315",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "Aviso de Privacidad",
+        "_element_id": "aviso",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1120,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "flex_align_items": "stretch",
+        "flex_gap": {
+          "column": "0",
+          "row": "0",
+          "isLinked": true,
+          "unit": "px",
+          "size": 0
+        },
+        "padding": {
+          "unit": "px",
+          "top": "160",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "130",
+          "right": "16",
+          "bottom": "56",
+          "left": "16",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F6F7F2"
+      },
+      "elements": [
+        {
+          "id": "68b5a70",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "_title": "Etiqueta: Legal",
+            "title": "Legal",
+            "header_size": "div",
+            "title_color": "#195DE4",
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.4,
+              "sizes": []
+            },
+            "_element_width": "inherit",
+            "_border_border": "solid",
+            "_border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "_border_color": "rgba(25,93,228,0.28)",
+            "_padding": {
+              "unit": "px",
+              "top": "14",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "48",
+              "left": "0",
+              "isLinked": false
+            },
+            "_margin_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "32",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [],
+          "isInner": false
+        },
+        {
+          "id": "c624f18",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Aviso de Privacidad",
+            "header_size": "h1",
+            "title_color": "#1C1B17",
+            "typography_typography": "custom",
+            "typography_font_family": "Rinter",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 48,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 34,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.08,
+              "sizes": []
+            },
+            "typography_letter_spacing": {
+              "unit": "px",
+              "size": -0.5,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "16",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [],
+          "isInner": false
+        },
+        {
+          "id": "1753ee0",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Cómo tratamos y protegemos los datos personales que nos compartes.</p>",
+            "text_color": "#5A5154",
+            "_element_width": "initial",
+            "_element_custom_width": {
+              "unit": "px",
+              "size": 680,
+              "sizes": []
+            },
+            "_element_custom_width_mobile": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 17,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.6,
+              "sizes": []
+            }
+          },
+          "elements": [],
+          "isInner": false
+        },
+        {
+          "id": "aba0eb2",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p><em>Última actualización: 7 de diciembre de 2026</em></p>\n\n<h2>1. Responsable de tus datos personales</h2>\n<p><strong>DMV Soluciones y Premezclas México, S.A. de C.V.</strong> (en adelante, «DMV Premixes»), con domicilio en Nicolás San Juan 165, colonia Del Valle, alcaldía Benito Juárez, Ciudad de México, es responsable del tratamiento de los datos personales que nos proporcionas, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y demás normativa aplicable.</p>\n\n<h2>2. Datos personales que recabamos</h2>\n<p>Recabamos los datos que nos proporcionas directamente a través de nuestro sitio web, correo electrónico, WhatsApp o en reuniones comerciales:</p>\n<ul>\n<li><strong>Identificación y contacto:</strong> nombre, correo electrónico, teléfono y estado o país.</li>\n<li><strong>Laborales:</strong> empresa, puesto e industria.</li>\n<li><strong>De tu solicitud:</strong> la descripción de tu necesidad y los documentos que adjuntes (por ejemplo, especificaciones o fichas técnicas).</li>\n</ul>\n<p>No recabamos datos personales sensibles. Te pedimos no incluirlos en tus mensajes ni archivos adjuntos.</p>\n\n<h2>3. Finalidades del tratamiento</h2>\n<p><strong>Finalidades necesarias</strong> (son indispensables para atenderte):</p>\n<ul>\n<li>Atender tus solicitudes de información, asesoría, cotización, documentación, capacitación o desarrollo de formulaciones.</li>\n<li>Contactarte para dar seguimiento a tu solicitud.</li>\n<li>Elaborar propuestas técnicas y comerciales, y, en su caso, formalizar y dar cumplimiento a la relación comercial.</li>\n</ul>\n<p><strong>Finalidades secundarias</strong> (no son indispensables):</p>\n<ul>\n<li>Enviarte nuestro boletín con información técnica, cambios normativos y lanzamientos.</li>\n<li>Invitarte a eventos y capacitaciones, y realizar encuestas de satisfacción.</li>\n</ul>\n<p>Si no deseas que tus datos se usen para las finalidades secundarias, puedes indicarlo en cualquier momento escribiendo a <a href=\"mailto:contacto@dmvpremixes.com\">contacto@dmvpremixes.com</a> o mediante el enlace para darte de baja incluido en cada boletín. Tu negativa no será motivo para dejar de atenderte.</p>\n\n<h2>4. Transferencias de datos</h2>\n<p>No vendemos ni compartimos tus datos personales con terceros para fines propios de ellos. Podemos comunicarlos a proveedores que nos prestan servicios (por ejemplo, hospedaje del sitio web, correo electrónico o envío del boletín), quienes los tratan únicamente por nuestra cuenta y bajo obligaciones de confidencialidad, así como a autoridades cuando una ley o un mandato de autoridad competente lo requiera.</p>\n\n<h2>5. Derechos ARCO y revocación del consentimiento</h2>\n<p>Tienes derecho a <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong>, <strong>cancelarlos</strong> u <strong>oponerte</strong> a su tratamiento (derechos ARCO), así como a revocar tu consentimiento. Para ejercerlos, envía tu solicitud a <a href=\"mailto:contacto@dmvpremixes.com\">contacto@dmvpremixes.com</a> con:</p>\n<ul>\n<li>Tu nombre y un medio para comunicarte contigo.</li>\n<li>Un documento que acredite tu identidad (o, en su caso, la de tu representante legal).</li>\n<li>La descripción clara del derecho que deseas ejercer y de los datos involucrados.</li>\n</ul>\n<p>Te responderemos en los plazos que establece la ley, por el mismo medio en que recibamos tu solicitud.</p>\n\n<h2>6. Cookies y tecnologías similares</h2>\n<p>Nuestro sitio puede usar cookies y herramientas de análisis para conocer cómo se utiliza y mejorar tu experiencia (por ejemplo, páginas visitadas y tipo de dispositivo). Puedes desactivarlas desde la configuración de tu navegador; algunas funciones del sitio podrían verse afectadas.</p>\n\n<h2>7. Cambios a este aviso</h2>\n<p>Este aviso puede actualizarse por cambios legales o en nuestros servicios. Publicaremos la versión vigente en <a href=\"/aviso-de-privacidad/\">dmvpremixes.com/aviso-de-privacidad/</a>, con su fecha de actualización.</p>\n\n<h2>8. Autoridad</h2>\n<p>Si consideras que tu derecho a la protección de datos personales ha sido vulnerado, puedes acudir ante la autoridad competente en la materia, actualmente la Secretaría Anticorrupción y Buen Gobierno.</p>\n",
+            "text_color": "#5A5154",
+            "_element_width": "initial",
+            "_element_custom_width": {
+              "unit": "px",
+              "size": 760,
+              "sizes": []
+            },
+            "_element_custom_width_mobile": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "_margin": {
+              "unit": "px",
+              "top": "32",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Archivo",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 15,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.7,
+              "sizes": []
+            },
+            "custom_css": "selector h2{font-family:'Rinter',sans-serif;font-weight:400;font-size:24px;line-height:1.2;color:#1C1B17;margin:40px 0 12px;}\nselector p, selector li{color:#5A5154;}\nselector ul{padding-left:20px;margin:0 0 16px;}\nselector li{margin-bottom:6px;}\nselector a{color:#195DE4;text-decoration:underline;}\nselector strong{color:#1C1B17;font-weight:600;}"
+          },
+          "elements": [],
+          "isInner": false
+        }
+      ]
+    }
+  ],
+  "page_settings": {},
+  "version": "0.4",
+  "title": "DMV - Aviso de Privacidad",
+  "type": "page"
+}

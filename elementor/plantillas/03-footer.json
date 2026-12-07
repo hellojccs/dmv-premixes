@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "9209651",
+      "id": "0f223df",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -29,7 +29,7 @@
       },
       "elements": [
         {
-          "id": "db86fca",
+          "id": "b5b85c8",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -82,7 +82,7 @@
           },
           "elements": [
             {
-              "id": "717461c",
+              "id": "e01dec9",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -340,7 +340,7 @@
                   ]
                 },
                 {
-                  "id": "28d1707",
+                  "id": "b2b431d",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -401,7 +401,7 @@
                       "isInner": false
                     },
                     {
-                      "id": "3da032e",
+                      "id": "b31e6b4",
                       "elType": "widget",
                       "widgetType": "icon-list",
                       "settings": {
@@ -465,13 +465,13 @@
                           },
                           {
                             "_id": "2a57a72",
-                            "text": "Blog",
+                            "text": "Aviso de Privacidad",
                             "selected_icon": {
                               "value": "",
                               "library": ""
                             },
                             "link": {
-                              "url": "#",
+                              "url": "/aviso-de-privacidad/",
                               "is_external": "",
                               "nofollow": "",
                               "custom_attributes": ""
@@ -479,42 +479,14 @@
                           },
                           {
                             "_id": "14dbe51",
-                            "text": "Certificaciones",
-                            "selected_icon": {
-                              "value": "",
-                              "library": ""
-                            },
-                            "link": {
-                              "url": "#",
-                              "is_external": "",
-                              "nofollow": "",
-                              "custom_attributes": ""
-                            }
-                          },
-                          {
-                            "_id": "ed76578",
-                            "text": "Política de Privacidad",
-                            "selected_icon": {
-                              "value": "",
-                              "library": ""
-                            },
-                            "link": {
-                              "url": "#",
-                              "is_external": "",
-                              "nofollow": "",
-                              "custom_attributes": ""
-                            }
-                          },
-                          {
-                            "_id": "5bbca74",
                             "text": "Ubicación",
                             "selected_icon": {
                               "value": "",
                               "library": ""
                             },
                             "link": {
-                              "url": "#",
-                              "is_external": "",
+                              "url": "https://www.google.com/maps/search/?api=1&query=Nicol%C3%A1s+San+Juan+165+Del+Valle+Benito+Ju%C3%A1rez+CDMX",
+                              "is_external": "on",
                               "nofollow": "",
                               "custom_attributes": ""
                             }
@@ -548,7 +520,7 @@
                   ]
                 },
                 {
-                  "id": "badd10e",
+                  "id": "f19fe7e",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -576,7 +548,7 @@
                   },
                   "elements": [
                     {
-                      "id": "da34683",
+                      "id": "6e95fdf",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -609,14 +581,14 @@
                       "isInner": false
                     },
                     {
-                      "id": "30997e5",
+                      "id": "35223d3",
                       "elType": "widget",
                       "widgetType": "icon-list",
                       "settings": {
                         "view": "traditional",
                         "icon_list": [
                           {
-                            "_id": "5d9dbea",
+                            "_id": "eefea6a",
                             "text": "contacto@dmvpremixes.com",
                             "selected_icon": {
                               "value": "",
@@ -630,7 +602,7 @@
                             }
                           },
                           {
-                            "_id": "85ba387",
+                            "_id": "c29274e",
                             "text": "WhatsApp +52 55 4357 7104",
                             "selected_icon": {
                               "value": "",
@@ -644,14 +616,14 @@
                             }
                           },
                           {
-                            "_id": "9dc20af",
+                            "_id": "5d9dbea",
                             "text": "Solicitar Asesoría",
                             "selected_icon": {
                               "value": "",
                               "library": ""
                             },
                             "link": {
-                              "url": "/contactanos/",
+                              "url": "/contactanos/#formulario",
                               "is_external": "",
                               "nofollow": "",
                               "custom_attributes": ""
@@ -688,7 +660,7 @@
               ]
             },
             {
-              "id": "0f223df",
+              "id": "cbffcf5",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -730,7 +702,7 @@
               },
               "elements": [
                 {
-                  "id": "cbffcf5",
+                  "id": "717461c",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -757,7 +729,7 @@
                   },
                   "elements": [
                     {
-                      "id": "4156055",
+                      "id": "1d2e5cb",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -782,7 +754,7 @@
                   ]
                 },
                 {
-                  "id": "7b40c0b",
+                  "id": "9869561",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {

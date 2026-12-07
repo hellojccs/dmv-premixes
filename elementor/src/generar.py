@@ -9,6 +9,7 @@ OUT = ROOT / "elementor/plantillas"
 
 # Paleta autorizada
 RB, SG, CS, TG, CB, WS = "#195DE4", "#E9E6DF", "#8798B2", "#5A5154", "#1C1B17", "#F6F7F2"
+MAPS = "https://www.google.com/maps/search/?api=1&query=Nicol%C3%A1s+San+Juan+165+Del+Valle+Benito+Ju%C3%A1rez+CDMX"
 WA_GREEN = "#25D366"          # excepción aprobada: botón de WhatsApp
 WHATSAPP = "https://wa.me/525543577104"
 LOGO_WHITE = "https://dmvpremixes.com/wp-content/uploads/Asset-6DMV_LOGO_PRIMARY_WHITE-1024x203.png"
@@ -351,8 +352,8 @@ def footer():
         "flex_direction": "column", "padding": box(0, 0, 0, 0)}, [
         heading4("Explora"),
         link_list([("Nosotros", "/nosotros/"), ("Soluciones", "/soluciones/"), ("Industrias", "/industrias/"),
-                   ("Calidad", "/calidad/"), ("Blog", "#"), ("Certificaciones", "#"),
-                   ("Política de Privacidad", "#"), ("Ubicación", "#")]),
+                   ("Calidad", "/calidad/"), ("Aviso de Privacidad", "/aviso-de-privacidad/"),
+                   ("Ubicación", MAPS)]),
     ], inner=True)
     contacto = container({
         "_title": "Contacto", "content_width": "full", "width": px(26, "%"), "width_mobile": px(52, "%"),
@@ -360,7 +361,7 @@ def footer():
         heading4("Contacto"),
         link_list([("contacto@dmvpremixes.com", "mailto:contacto@dmvpremixes.com"),
                    ("WhatsApp +52 55 4357 7104", WHATSAPP),
-                   ("Solicitar Asesoría", "/contactanos/")]),
+                   ("Solicitar Asesoría", "/contactanos/#formulario")]),
     ], inner=True)
     top = container({
         "_title": "Columnas", "content_width": "full", "width": px(100, "%"),
@@ -521,12 +522,153 @@ def soluciones():
         "background_gradient_type": "radial", "background_gradient_position": "center center",
     })]
 
+# ------------------------------------------------------------------ PÁGINAS: AVISO DE PRIVACIDAD Y CONTACTO
+TEXTOS = ROOT / "elementor/textos"
+
+def page_header(label, h1, intro):
+    return [eyebrow(label),
+            widget("heading", {"title": h1, "header_size": "h1", "title_color": CB,
+                               **typo("typography", "Rinter", 48, 34, 1.08, -0.5), "_margin": box(0, 0, 16, 0)}),
+            widget("text-editor", {"editor": f"<p>{intro}</p>", "text_color": TG,
+                                   "_element_width": "initial", "_element_custom_width": px(680),
+                                   "_element_custom_width_mobile": px(100, "%"),
+                                   **typo("typography", "Archivo", 17, 16, 1.6)})]
+
+LEGAL_CSS = """selector h2{font-family:'Rinter',sans-serif;font-weight:400;font-size:24px;line-height:1.2;color:#1C1B17;margin:40px 0 12px;}
+selector p, selector li{color:#5A5154;}
+selector ul{padding-left:20px;margin:0 0 16px;}
+selector li{margin-bottom:6px;}
+selector a{color:#195DE4;text-decoration:underline;}
+selector strong{color:#1C1B17;font-weight:600;}"""
+
+def aviso():
+    html = (TEXTOS / "aviso-de-privacidad.html").read_text()
+    return [section("Aviso de Privacidad", "aviso", [
+        *page_header("Legal", "Aviso de Privacidad",
+                     "Cómo tratamos y protegemos los datos personales que nos compartes."),
+        widget("text-editor", {"editor": html, "text_color": TG,
+                               "_element_width": "initial", "_element_custom_width": px(760),
+                               "_element_custom_width_mobile": px(100, "%"),
+                               "_margin": box(32, 0, 0, 0),
+                               **typo("typography", "Archivo", 16, 15, 1.7),
+                               "custom_css": LEGAL_CSS}),
+    ], extra={"padding": box(160, 24, 72, 24), "padding_mobile": box(130, 16, 56, 16)})]
+
+def field(cid, ftype, label, *, req=False, width="100", width_m="100", placeholder="", options=None, **extra):
+    f = {"_id": rid("f"), "custom_id": cid, "field_type": ftype, "field_label": label,
+         "placeholder": placeholder, "required": "true" if req else "",
+         "width": width, "width_mobile": width_m}
+    if options: f["field_options"] = "\n".join(options)
+    f.update(extra)
+    return f
+
+CONTACT_FORM_CSS = """selector .elementor-field-group .elementor-field:not(.elementor-select-wrapper),
+selector .elementor-select-wrapper select{min-height:48px;padding:12px 18px;border-radius:14px;}
+selector textarea.elementor-field{min-height:140px;}
+selector .elementor-field::placeholder{color:#8798B2;opacity:1;}
+selector .elementor-field:focus, selector select:focus{border-color:#195DE4 !important;box-shadow:0 0 0 3px rgba(25,93,228,.15);outline:none;}
+selector .elementor-field-type-acceptance label{font-size:14px;color:#5A5154;}
+selector .elementor-field-type-acceptance a{color:#195DE4;text-decoration:underline;}
+selector .elementor-field-type-upload input{padding:10px 0;border:0;}
+selector .elementor-message{font-size:15px;line-height:1.6;}
+selector .elementor-message.elementor-message-success{color:#195DE4;}"""
+
+def contacto():
+    form = widget("form", {
+        "_title": "Formulario de inicio de proyecto",
+        "form_name": "Inicio de proyecto",
+        "form_fields": [
+            field("motivo", "select", "¿En qué podemos ayudarte?", req=True, options=[
+                "Desarrollar una formulación", "Cumplir la NOM-247 en mi harina", "Resolver un problema técnico",
+                "Cotizar un ingrediente", "Solicitar documentación", "Capacitación", "Otro"]),
+            field("nombre", "text", "Nombre completo", req=True, width="50", placeholder="Tu nombre"),
+            field("empresa", "text", "Empresa", req=True, width="50", placeholder="Nombre de tu empresa"),
+            field("correo", "email", "Correo de trabajo", req=True, width="50", placeholder="nombre@empresa.com"),
+            field("telefono", "tel", "Teléfono / WhatsApp", width="50", placeholder="+52"),
+            field("puesto", "select", "Puesto", width="50", options=[
+                "Selecciona", "Dirección", "Compras", "Calidad", "I+D", "Producción", "Otro"]),
+            field("industria", "select", "Industria", req=True, width="50", options=[
+                "Molino", "Panificación", "Alimentos", "Bebidas", "Nutrición animal", "Otra"]),
+            field("ubicacion", "text", "Estado / País", placeholder="Ej. Jalisco, México"),
+            field("necesidad", "textarea", "Describe tu necesidad", req=True, rows="5",
+                  placeholder="Producto, objetivo, volumen aproximado y plazo"),
+            field("archivo", "upload", "Adjuntar especificación o ficha (opcional, PDF o Excel, máx. 10 MB)",
+                  file_sizes="10", file_types="pdf,xls,xlsx,csv"),
+            field("privacidad", "acceptance", "Aviso de Privacidad", req=True,
+                  acceptance_text='Acepto el <a href="/aviso-de-privacidad/" target="_blank">Aviso de Privacidad</a>.'),
+            field("boletin", "acceptance", "Boletín",
+                  acceptance_text="Deseo recibir el boletín técnico (opcional)."),
+        ],
+        "show_labels": "true", "mark_required": "true", "input_size": "md",
+        "button_text": "Enviar solicitud", "button_width": "100", "button_align": "start",
+        "submit_actions": ["email"],
+        "email_to": "contacto@dmvpremixes.com",
+        "email_subject": "Nueva solicitud desde el sitio: [field id=\"motivo\"] · [field id=\"empresa\"]",
+        "email_content": "[all-fields]",
+        "email_from_name": "Sitio DMV Premixes",
+        "email_reply_to": "correo",
+        "email_content_type": "html",
+        "success_message": "Gracias, recibimos tu solicitud. Un especialista técnico la revisará y te contactará en un máximo de un día hábil. Si es urgente, escríbenos por WhatsApp al +52 55 4357 7104.",
+        "error_message": "No pudimos enviar tu solicitud. Intenta de nuevo o escríbenos a contacto@dmvpremixes.com.",
+        "required_field_message": "Este campo es obligatorio.",
+        "invalid_message": "Revisa este dato.",
+        "custom_messages": "yes",
+        "column_gap": px(16), "row_gap": px(18),
+        "label_spacing": px(8), "label_color": CB, **typo("label_typography", "Archivo", 14),
+        "mark_required_color": RB,
+        "field_text_color": CB, "field_background_color": "#FFFFFF",
+        "field_border_color": "rgba(28,27,23,0.18)", "field_border_width": radius(1), "field_border_radius": radius(14),
+        **typo("field_typography", "Archivo", 15),
+        "button_background_color": RB, "button_text_color": WS,
+        "button_background_hover_color": "#1450C6", "button_hover_color": WS,
+        "button_border_radius": radius(999), "button_text_padding": box(15, 40, 15, 40),
+        **typo("button_typography", "Archivo", 14),
+        "custom_css": CONTACT_FORM_CSS,
+    })
+    channels = link_list([("contacto@dmvpremixes.com", "mailto:contacto@dmvpremixes.com"),
+                          ("WhatsApp +52 55 4357 7104", WHATSAPP),
+                          ("Nicolás San Juan 165, col. Del Valle, Benito Juárez, CDMX", MAPS)])
+    channels["settings"].update({"text_color": TG, "text_color_hover": RB})
+    side = container({
+        "_title": "Otros canales", "content_width": "full",
+        "width": px(32, "%"), "width_tablet": px(100, "%"), "width_mobile": px(100, "%"),
+        "flex_direction": "column", "padding": box(32, 28, 32, 28), "padding_mobile": box(24, 20, 24, 20),
+        "background_background": "classic", "background_color": SG, "border_radius": radius(24)}, [
+        widget("heading", {"title": "Otros canales", "header_size": "h3", "title_color": CB,
+                           "_margin": box(0, 0, 16, 0), **typo("typography", "Rinter", 22, None, 1.2)}),
+        channels,
+        widget("text-editor", {"editor": "<p>Si tu solicitud es urgente, escríbenos por WhatsApp.</p>",
+                               "text_color": TG, "_margin": box(16, 0, 0, 0),
+                               **typo("typography", "Archivo", 14, None, 1.6)}),
+    ], inner=True)
+    main = container({
+        "_title": "Formulario", "_element_id": "formulario", "content_width": "full",
+        "width": px(64, "%"), "width_tablet": px(100, "%"), "width_mobile": px(100, "%"),
+        "flex_direction": "column", "padding": box(36, 36, 36, 36), "padding_mobile": box(24, 20, 24, 20),
+        "background_background": "classic", "background_color": "#FFFFFF", "border_radius": radius(24),
+        "border_border": "solid", "border_width": radius(1), "border_color": "rgba(28,27,23,0.08)"}, [
+        widget("heading", {"title": "¿En qué podemos ayudarte?", "header_size": "h2", "title_color": CB,
+                           "_margin": box(0, 0, 24, 0), **typo("typography", "Rinter", 28, 24, 1.15)}),
+        form,
+    ], inner=True)
+    return [section("Contacto", "contacto", [
+        *page_header("Contacto", "Cuéntanos tu proyecto",
+                     "Un especialista técnico, no un centro de atención genérico, revisará tu solicitud y te contactará para entender tu proceso."),
+        container({"_title": "Formulario y canales", "content_width": "full", "width": px(100, "%"),
+                   "flex_direction": "row", "flex_direction_tablet": "column", "flex_align_items": "flex-start",
+                   "flex_gap": {"column": "32", "row": "24", "isLinked": False, "unit": "px", "size": 32},
+                   "padding": box(0, 0, 0, 0), "margin": box(48, 0, 0, 0), "margin_mobile": box(32, 0, 0, 0)},
+                  [main, side], inner=True),
+    ], extra={"padding": box(160, 24, 72, 24), "padding_mobile": box(130, 16, 56, 16)})]
+
 if __name__ == "__main__":
     save("01-hero.json", "DMV - Hero", "container", hero())
     save("02-header.json", "DMV - Header", "header", header())
     save("03-footer.json", "DMV - Footer", "footer", footer())
     save("04-nosotros.json", "DMV - Nosotros", "container", nosotros())
     save("05-soluciones.json", "DMV - Soluciones", "container", soluciones())
+    save("07-contacto.json", "DMV - Contacto", "page", contacto())
+    save("08-aviso-de-privacidad.json", "DMV - Aviso de Privacidad", "page", aviso())
     # Fragmento suelto: código de la franja de logos para pegar en un widget HTML
     frag = ROOT / "elementor/fragmentos"; frag.mkdir(parents=True, exist_ok=True)
     (frag / "franja-logos.html").write_text(marquee_html() + "\n")

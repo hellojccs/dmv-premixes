@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "5c0bf8b",
+      "id": "e4a471e",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "5db328c",
+          "id": "e6005c9",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "7e9648a",
+          "id": "1baeb25",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -159,7 +159,7 @@
           "isInner": false
         },
         {
-          "id": "0ed8ec2",
+          "id": "c47abb8",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -216,7 +216,7 @@
           },
           "elements": [
             {
-              "id": "18b4e6d",
+              "id": "71a0182",
               "elType": "widget",
               "widgetType": "icon-box",
               "settings": {
@@ -277,7 +277,7 @@
               "isInner": false
             },
             {
-              "id": "a7762c4",
+              "id": "f12da31",
               "elType": "widget",
               "widgetType": "icon-box",
               "settings": {
@@ -338,7 +338,7 @@
               "isInner": false
             },
             {
-              "id": "5140ac7",
+              "id": "18b4e6d",
               "elType": "widget",
               "widgetType": "icon-box",
               "settings": {
@@ -399,7 +399,7 @@
               "isInner": false
             },
             {
-              "id": "f31dce1",
+              "id": "a7762c4",
               "elType": "widget",
               "widgetType": "icon-box",
               "settings": {
@@ -462,7 +462,7 @@
           ]
         },
         {
-          "id": "59a8a0d",
+          "id": "0ed8ec2",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -486,7 +486,7 @@
           },
           "elements": [
             {
-              "id": "5279bd2",
+              "id": "18839cc",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
