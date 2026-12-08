@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "0f223df",
+      "id": "9209651",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -29,7 +29,7 @@
       },
       "elements": [
         {
-          "id": "b5b85c8",
+          "id": "db86fca",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -82,7 +82,7 @@
           },
           "elements": [
             {
-              "id": "e01dec9",
+              "id": "717461c",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -340,7 +340,7 @@
                   ]
                 },
                 {
-                  "id": "b2b431d",
+                  "id": "28d1707",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -401,7 +401,7 @@
                       "isInner": false
                     },
                     {
-                      "id": "b31e6b4",
+                      "id": "3da032e",
                       "elType": "widget",
                       "widgetType": "icon-list",
                       "settings": {
@@ -409,20 +409,6 @@
                         "icon_list": [
                           {
                             "_id": "4bdcf69",
-                            "text": "Nosotros",
-                            "selected_icon": {
-                              "value": "",
-                              "library": ""
-                            },
-                            "link": {
-                              "url": "/nosotros/",
-                              "is_external": "",
-                              "nofollow": "",
-                              "custom_attributes": ""
-                            }
-                          },
-                          {
-                            "_id": "2a53f19",
                             "text": "Soluciones",
                             "selected_icon": {
                               "value": "",
@@ -436,7 +422,7 @@
                             }
                           },
                           {
-                            "_id": "7d9eec3",
+                            "_id": "2a53f19",
                             "text": "Industrias",
                             "selected_icon": {
                               "value": "",
@@ -450,8 +436,22 @@
                             }
                           },
                           {
+                            "_id": "7d9eec3",
+                            "text": "Desarrollo a la medida",
+                            "selected_icon": {
+                              "value": "",
+                              "library": ""
+                            },
+                            "link": {
+                              "url": "/desarrollo-a-la-medida/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            }
+                          },
+                          {
                             "_id": "0562b53",
-                            "text": "Calidad",
+                            "text": "Calidad e inocuidad",
                             "selected_icon": {
                               "value": "",
                               "library": ""
@@ -465,6 +465,34 @@
                           },
                           {
                             "_id": "2a57a72",
+                            "text": "Nosotros",
+                            "selected_icon": {
+                              "value": "",
+                              "library": ""
+                            },
+                            "link": {
+                              "url": "/nosotros/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            }
+                          },
+                          {
+                            "_id": "14dbe51",
+                            "text": "Contacto",
+                            "selected_icon": {
+                              "value": "",
+                              "library": ""
+                            },
+                            "link": {
+                              "url": "/contactanos/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            }
+                          },
+                          {
+                            "_id": "ed76578",
                             "text": "Aviso de Privacidad",
                             "selected_icon": {
                               "value": "",
@@ -478,7 +506,7 @@
                             }
                           },
                           {
-                            "_id": "14dbe51",
+                            "_id": "5bbca74",
                             "text": "Ubicación",
                             "selected_icon": {
                               "value": "",
@@ -520,7 +548,7 @@
                   ]
                 },
                 {
-                  "id": "f19fe7e",
+                  "id": "badd10e",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -548,7 +576,7 @@
                   },
                   "elements": [
                     {
-                      "id": "6e95fdf",
+                      "id": "da34683",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -581,14 +609,14 @@
                       "isInner": false
                     },
                     {
-                      "id": "35223d3",
+                      "id": "30997e5",
                       "elType": "widget",
                       "widgetType": "icon-list",
                       "settings": {
                         "view": "traditional",
                         "icon_list": [
                           {
-                            "_id": "eefea6a",
+                            "_id": "5d9dbea",
                             "text": "contacto@dmvpremixes.com",
                             "selected_icon": {
                               "value": "",
@@ -602,7 +630,7 @@
                             }
                           },
                           {
-                            "_id": "c29274e",
+                            "_id": "85ba387",
                             "text": "WhatsApp +52 55 4357 7104",
                             "selected_icon": {
                               "value": "",
@@ -616,8 +644,8 @@
                             }
                           },
                           {
-                            "_id": "5d9dbea",
-                            "text": "Solicitar Asesoría",
+                            "_id": "9dc20af",
+                            "text": "Iniciar un proyecto",
                             "selected_icon": {
                               "value": "",
                               "library": ""
@@ -660,7 +688,7 @@
               ]
             },
             {
-              "id": "cbffcf5",
+              "id": "0f223df",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -702,7 +730,7 @@
               },
               "elements": [
                 {
-                  "id": "717461c",
+                  "id": "cbffcf5",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -729,7 +757,7 @@
                   },
                   "elements": [
                     {
-                      "id": "1d2e5cb",
+                      "id": "4156055",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -754,7 +782,7 @@
                   ]
                 },
                 {
-                  "id": "9869561",
+                  "id": "7b40c0b",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {

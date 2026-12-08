@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "6e75225",
+      "id": "9143d04",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "bfe9c4f",
+          "id": "eed89da",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "95f4c6d",
+          "id": "bb296fe",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "32c15f3",
+          "id": "1b78e47",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "dddb844",
+          "id": "7c23ac9",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "a753678",
+              "id": "d162426",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "68a2b08",
+      "id": "de2367e",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "f3e4696",
+          "id": "dba5c87",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "cfb8913",
+              "id": "8e894f7",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "074d6bd",
+                  "id": "768a851",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "dd5eadc",
+                  "id": "f2ec279",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "95de1e2",
+                        "_id": "fb2a4a0",
                         "text": "Solubilidad y dispersión de minerales",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "1ee6dda",
+                        "_id": "0d92e49",
                         "text": "Sabores metálicos o amargos",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "fb2a4a0",
+                        "_id": "b8008dd",
                         "text": "Pérdida de vitaminas durante la vida de anaquel",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -516,7 +516,7 @@
                         }
                       },
                       {
-                        "_id": "0d92e49",
+                        "_id": "f9a9592",
                         "text": "Interacción con el color y el pH de la bebida",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -580,7 +580,7 @@
               ]
             },
             {
-              "id": "2a7dadf",
+              "id": "68a2b08",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -617,7 +617,7 @@
               },
               "elements": [
                 {
-                  "id": "b10117c",
+                  "id": "fbd089e",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -655,14 +655,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "21be560",
+                  "id": "3ea188b",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "f297466",
+                        "_id": "bf3ab55",
                         "text": "Premezclas de vitaminas y minerales solubles o dispersables",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -676,7 +676,7 @@
                         }
                       },
                       {
-                        "_id": "f978c26",
+                        "_id": "c3586d5",
                         "text": "Selección de fuentes según pH, color y proceso",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -690,7 +690,7 @@
                         }
                       },
                       {
-                        "_id": "bf3ab55",
+                        "_id": "25863b5",
                         "text": "Documentación para etiquetado nutrimental",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -758,7 +758,7 @@
       ]
     },
     {
-      "id": "6866fd7",
+      "id": "dc97456",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -800,7 +800,7 @@
       },
       "elements": [
         {
-          "id": "df1c171",
+          "id": "1dce207",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -839,7 +839,7 @@
           },
           "elements": [
             {
-              "id": "21a91b2",
+              "id": "df1c171",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -867,7 +867,7 @@
               },
               "elements": [
                 {
-                  "id": "821a3fa",
+                  "id": "6fa32e6",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -913,7 +913,7 @@
               ]
             },
             {
-              "id": "c0b1b5b",
+              "id": "6866fd7",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -941,7 +941,7 @@
               },
               "elements": [
                 {
-                  "id": "b5492c3",
+                  "id": "30d2280",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -987,7 +987,7 @@
       ]
     },
     {
-      "id": "e7304d3",
+      "id": "3aeac08",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1053,7 +1053,7 @@
       },
       "elements": [
         {
-          "id": "fc5bbc0",
+          "id": "6564cbd",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1097,7 +1097,7 @@
           "isInner": false
         },
         {
-          "id": "9cee93f",
+          "id": "a29797b",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1139,7 +1139,7 @@
           "isInner": false
         },
         {
-          "id": "85e5667",
+          "id": "580ab6d",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1179,7 +1179,7 @@
           },
           "elements": [
             {
-              "id": "e6878ca",
+              "id": "51f81d2",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1226,7 +1226,7 @@
               "isInner": false
             },
             {
-              "id": "5a28396",
+              "id": "7eef90b",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "2726a65",
+      "id": "e647565",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "4e136bf",
+          "id": "8a765a4",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "e3851d3",
+          "id": "c978db1",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "fad0d10",
+          "id": "0127c4d",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "b751614",
+          "id": "9607832",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "3fcdb2b",
+              "id": "b8a1d82",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "15fe006",
+      "id": "beeff50",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "4981f49",
+          "id": "21496b0",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "c7a26ce",
+              "id": "6a6cb16",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "cbedb05",
+                  "id": "2c0f571",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "0a13dd7",
+                  "id": "df9ae14",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "73f3709",
+                        "_id": "625f9df",
                         "text": "Harinas con calidad variable",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "003564d",
+                        "_id": "656a20f",
                         "text": "Masas con poca tolerancia a tiempos de proceso",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "625f9df",
+                        "_id": "f4f3573",
                         "text": "Endurecimiento y devoluciones por frescura",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -516,7 +516,7 @@
                         }
                       },
                       {
-                        "_id": "656a20f",
+                        "_id": "43b6075",
                         "text": "Presión para reducir costos sin afectar el producto",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -530,7 +530,7 @@
                         }
                       },
                       {
-                        "_id": "f4f3573",
+                        "_id": "c1332e8",
                         "text": "Requisitos de etiquetado y fortificación en productos de panificación",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -594,7 +594,7 @@
               ]
             },
             {
-              "id": "35f2722",
+              "id": "15fe006",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -631,7 +631,7 @@
               },
               "elements": [
                 {
-                  "id": "99ea832",
+                  "id": "1889afd",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -669,14 +669,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "d311116",
+                  "id": "37a4054",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "3196277",
+                        "_id": "6681c9a",
                         "text": "Enzimas y mejorantes a la medida de tu producto",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -690,7 +690,7 @@
                         }
                       },
                       {
-                        "_id": "50d80f3",
+                        "_id": "3fb92f1",
                         "text": "The Fermenters para una fermentación más consistente",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -704,7 +704,7 @@
                         }
                       },
                       {
-                        "_id": "6681c9a",
+                        "_id": "e210dc4",
                         "text": "Premezclas nutricionales para productos fortificados",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -718,7 +718,7 @@
                         }
                       },
                       {
-                        "_id": "3fb92f1",
+                        "_id": "8774ae6",
                         "text": "Aditivos funcionales para textura y conservación",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -786,7 +786,7 @@
       ]
     },
     {
-      "id": "7c6fc20",
+      "id": "2bcfdb0",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -828,7 +828,7 @@
       },
       "elements": [
         {
-          "id": "c84ff2b",
+          "id": "82f66c3",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -867,7 +867,7 @@
           },
           "elements": [
             {
-              "id": "3702e31",
+              "id": "c84ff2b",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -895,7 +895,7 @@
               },
               "elements": [
                 {
-                  "id": "4b7f9c6",
+                  "id": "6b4b807",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -941,7 +941,7 @@
               ]
             },
             {
-              "id": "0c4306e",
+              "id": "7c6fc20",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -969,7 +969,7 @@
               },
               "elements": [
                 {
-                  "id": "5dbd676",
+                  "id": "611b518",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1015,7 +1015,7 @@
       ]
     },
     {
-      "id": "b6adca6",
+      "id": "48e76c5",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1081,7 +1081,7 @@
       },
       "elements": [
         {
-          "id": "c480a85",
+          "id": "ec97a2f",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1125,7 +1125,7 @@
           "isInner": false
         },
         {
-          "id": "8de8fa8",
+          "id": "cb7c4be",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1167,7 +1167,7 @@
           "isInner": false
         },
         {
-          "id": "00b35ac",
+          "id": "8a5e931",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1207,7 +1207,7 @@
           },
           "elements": [
             {
-              "id": "2f8fcf6",
+              "id": "7190aab",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1254,7 +1254,7 @@
               "isInner": false
             },
             {
-              "id": "ac054b0",
+              "id": "fb59641",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

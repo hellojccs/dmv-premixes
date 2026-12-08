@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "fffaa47",
+      "id": "a8f832d",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "34456b8",
+          "id": "f74ef0a",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "618f834",
+          "id": "43e938f",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "794eba0",
+          "id": "f6996f8",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "3991d22",
+          "id": "7867b40",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "0d1e2c3",
+              "id": "61f3d8c",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "62c4d8d",
+      "id": "558f7f2",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "7fa0a3a",
+          "id": "cd2615a",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "2f46506",
+              "id": "62c4d8d",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "3f6b8d2",
+                  "id": "7b7f241",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "a52ab1f",
+                  "id": "ca89217",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "eb1b5d8",
+                        "_id": "9e83399",
                         "text": "Dosificación y verificación de microdosificadores",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "c213dd2",
+                        "_id": "b0c7ba8",
                         "text": "Muestreo e interpretación de resultados analíticos",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "9e83399",
+                        "_id": "65141bf",
                         "text": "Manejo, almacenamiento y rotación de premezclas",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -516,7 +516,7 @@
                         }
                       },
                       {
-                        "_id": "b0c7ba8",
+                        "_id": "eea5f69",
                         "text": "Uso seguro de productos de desinfección",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -530,7 +530,7 @@
                         }
                       },
                       {
-                        "_id": "65141bf",
+                        "_id": "cc5769c",
                         "text": "Requisitos de la NOM-247-SSA1-2008 para el personal de planta",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -598,7 +598,7 @@
       ]
     },
     {
-      "id": "a203922",
+      "id": "73a34af",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -664,7 +664,7 @@
       },
       "elements": [
         {
-          "id": "01d84e8",
+          "id": "21a2297",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -708,7 +708,7 @@
           "isInner": false
         },
         {
-          "id": "519ded1",
+          "id": "4bc6b0a",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -750,7 +750,7 @@
           "isInner": false
         },
         {
-          "id": "60992f9",
+          "id": "9e9e831",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -790,7 +790,7 @@
           },
           "elements": [
             {
-              "id": "0f9c379",
+              "id": "f266e77",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -837,7 +837,7 @@
               "isInner": false
             },
             {
-              "id": "12ba345",
+              "id": "c870151",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

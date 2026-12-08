@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "98b6f3b",
+      "id": "0b9eafd",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "e9a0d01",
+          "id": "2108b35",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "ef5c741",
+          "id": "6b27464",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "65e1d9e",
+          "id": "ef457c7",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "47f14f7",
+          "id": "8bee7ef",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "d700f9b",
+              "id": "19da852",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "40e8feb",
+      "id": "c255c2f",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "a42d921",
+          "id": "36ca0df",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "68e5217",
+              "id": "1712511",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "0a7792a",
+                  "id": "f38978d",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "7eee105",
+                  "id": "4bf1008",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "cca5f8c",
+                        "_id": "264769c",
                         "text": "Problemas de textura, estabilidad o separación",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "ac16603",
+                        "_id": "9b21f25",
                         "text": "Vida de anaquel más corta de lo requerido",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "264769c",
+                        "_id": "b76c6e1",
                         "text": "Necesidad de reformular por costo o por regulación",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -566,7 +566,7 @@
               ]
             },
             {
-              "id": "ba5dc32",
+              "id": "80ae3fe",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -603,7 +603,7 @@
               },
               "elements": [
                 {
-                  "id": "2c1bfdf",
+                  "id": "b679c29",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -641,14 +641,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "d07be3d",
+                  "id": "887d053",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "d98c716",
+                        "_id": "ce19c52",
                         "text": "Panificación y galletería",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -662,7 +662,7 @@
                         }
                       },
                       {
-                        "_id": "f8d3afe",
+                        "_id": "7b5550f",
                         "text": "Alimentos procesados",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -676,7 +676,7 @@
                         }
                       },
                       {
-                        "_id": "ce19c52",
+                        "_id": "9778900",
                         "text": "Bebidas",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -740,7 +740,7 @@
               ]
             },
             {
-              "id": "e788d16",
+              "id": "2201b97",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -777,7 +777,7 @@
               },
               "elements": [
                 {
-                  "id": "cb800d3",
+                  "id": "ae9215b",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -815,14 +815,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "25dac6c",
+                  "id": "1925e9c",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "8e51def",
+                        "_id": "0c84a69",
                         "text": "Función clara y medible en tu producto",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -836,7 +836,7 @@
                         }
                       },
                       {
-                        "_id": "84510d6",
+                        "_id": "e9d44d4",
                         "text": "Uso dentro de los límites regulatorios",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -850,7 +850,7 @@
                         }
                       },
                       {
-                        "_id": "0c84a69",
+                        "_id": "d628972",
                         "text": "Integración posible en mezclas a la medida",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -914,7 +914,7 @@
               ]
             },
             {
-              "id": "4fa8d1f",
+              "id": "40e8feb",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -951,7 +951,7 @@
               },
               "elements": [
                 {
-                  "id": "fd877bb",
+                  "id": "0bcda95",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -989,14 +989,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "6490e30",
+                  "id": "174659d",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "23d0fdc",
+                        "_id": "e37f137",
                         "text": "Recomendación por función y aplicación, no por catálogo",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1010,7 +1010,7 @@
                         }
                       },
                       {
-                        "_id": "1abf298",
+                        "_id": "9144361",
                         "text": "Revisión regulatoria del uso en tu producto",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1024,7 +1024,7 @@
                         }
                       },
                       {
-                        "_id": "e37f137",
+                        "_id": "b578852",
                         "text": "Posibilidad de mezclas funcionales a la medida",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1092,7 +1092,7 @@
       ]
     },
     {
-      "id": "6af7ecd",
+      "id": "bc68a7c",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1134,7 +1134,7 @@
       },
       "elements": [
         {
-          "id": "7e365ec",
+          "id": "23e36d6",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1173,7 +1173,7 @@
           },
           "elements": [
             {
-              "id": "e408576",
+              "id": "7e365ec",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1201,7 +1201,7 @@
               },
               "elements": [
                 {
-                  "id": "e3a4105",
+                  "id": "99dac5b",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1247,7 +1247,7 @@
               ]
             },
             {
-              "id": "439511e",
+              "id": "6af7ecd",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1275,7 +1275,7 @@
               },
               "elements": [
                 {
-                  "id": "f8d07ef",
+                  "id": "1097865",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1321,7 +1321,7 @@
       ]
     },
     {
-      "id": "a7c964c",
+      "id": "28dffc4",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1387,7 +1387,7 @@
       },
       "elements": [
         {
-          "id": "deb2f61",
+          "id": "00e51f4",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1431,7 +1431,7 @@
           "isInner": false
         },
         {
-          "id": "ce8c776",
+          "id": "ef9e70b",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1473,7 +1473,7 @@
           "isInner": false
         },
         {
-          "id": "ccdd1c8",
+          "id": "e38c428",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1513,7 +1513,7 @@
           },
           "elements": [
             {
-              "id": "46967d9",
+              "id": "19da4da",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1560,7 +1560,7 @@
               "isInner": false
             },
             {
-              "id": "831628d",
+              "id": "620f9fa",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "16990d3",
+      "id": "aaaa5d8",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "50d008a",
+          "id": "b892961",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "12c3b52",
+          "id": "7de90cf",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "68d00f7",
+          "id": "2390e2a",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "9cfd5c3",
+          "id": "999737d",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "04d0357",
+              "id": "2750366",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "23fb038",
+      "id": "34b5e36",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "0be2356",
+          "id": "5aae478",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "301adf3",
+              "id": "ce75269",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "f70af79",
+                  "id": "35891d6",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "87e3207",
+                  "id": "f5a140d",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "e8d34b4",
+                        "_id": "f93ce0e",
                         "text": "Variación en la calidad de la harina",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "5ea5f6f",
+                        "_id": "6ec54f7",
                         "text": "Masas pegajosas, débiles o con poca tolerancia",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "f93ce0e",
+                        "_id": "f5b8076",
                         "text": "Bajo volumen o estructura irregular de la miga",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -516,7 +516,7 @@
                         }
                       },
                       {
-                        "_id": "6ec54f7",
+                        "_id": "851018d",
                         "text": "Endurecimiento prematuro y devoluciones por frescura",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -580,7 +580,7 @@
               ]
             },
             {
-              "id": "f6be9dd",
+              "id": "869b8f6",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -617,7 +617,7 @@
               },
               "elements": [
                 {
-                  "id": "8a538c3",
+                  "id": "8a26ad3",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -655,14 +655,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "7a03bdd",
+                  "id": "c7c1814",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "85d1132",
+                        "_id": "9cc16ee",
                         "text": "Pan de caja, bolillo y pan blanco",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -676,7 +676,7 @@
                         }
                       },
                       {
-                        "_id": "194a7f5",
+                        "_id": "0489c5f",
                         "text": "Pan dulce y productos fermentados",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -690,7 +690,7 @@
                         }
                       },
                       {
-                        "_id": "9cc16ee",
+                        "_id": "c5b88fa",
                         "text": "Galletas y productos laminados",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -704,7 +704,7 @@
                         }
                       },
                       {
-                        "_id": "0489c5f",
+                        "_id": "a8efa2a",
                         "text": "Tortillas de harina",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -718,7 +718,7 @@
                         }
                       },
                       {
-                        "_id": "c5b88fa",
+                        "_id": "fe0fa14",
                         "text": "Corrección de harina en molino",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -782,7 +782,7 @@
               ]
             },
             {
-              "id": "875eea5",
+              "id": "309cfd0",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -819,7 +819,7 @@
               },
               "elements": [
                 {
-                  "id": "a6255cd",
+                  "id": "c05d8fb",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -857,14 +857,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "9e0d1b3",
+                  "id": "7506288",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "bcb1eb3",
+                        "_id": "43e9711",
                         "text": "Masa más estable y tolerante a variaciones del proceso",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -878,7 +878,7 @@
                         }
                       },
                       {
-                        "_id": "f996265",
+                        "_id": "724ff2c",
                         "text": "Mejor volumen y estructura de miga",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -892,7 +892,7 @@
                         }
                       },
                       {
-                        "_id": "43e9711",
+                        "_id": "4b61962",
                         "text": "Mayor frescura durante la vida de anaquel",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -956,7 +956,7 @@
               ]
             },
             {
-              "id": "9270ccc",
+              "id": "23fb038",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -993,7 +993,7 @@
               },
               "elements": [
                 {
-                  "id": "7856354",
+                  "id": "8d437cf",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1031,14 +1031,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "d634ebf",
+                  "id": "1e1ed3d",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "2c7c30e",
+                        "_id": "d1e675a",
                         "text": "Combinación de enzimas a la medida en un solo producto",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1052,7 +1052,7 @@
                         }
                       },
                       {
-                        "_id": "fc45e37",
+                        "_id": "e7ecb2c",
                         "text": "Acompañamiento en el arranque de línea",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1120,7 +1120,7 @@
       ]
     },
     {
-      "id": "638c47e",
+      "id": "739ab5c",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1162,7 +1162,7 @@
       },
       "elements": [
         {
-          "id": "4721cf6",
+          "id": "dc7d668",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1201,7 +1201,7 @@
           },
           "elements": [
             {
-              "id": "56315eb",
+              "id": "4721cf6",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1229,7 +1229,7 @@
               },
               "elements": [
                 {
-                  "id": "bbad2dc",
+                  "id": "9295e84",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1275,7 +1275,7 @@
               ]
             },
             {
-              "id": "d412924",
+              "id": "638c47e",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1303,7 +1303,7 @@
               },
               "elements": [
                 {
-                  "id": "e509520",
+                  "id": "5a3daf8",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1349,7 +1349,7 @@
       ]
     },
     {
-      "id": "915520e",
+      "id": "84e475a",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1415,7 +1415,7 @@
       },
       "elements": [
         {
-          "id": "bc87215",
+          "id": "a68acc4",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1459,7 +1459,7 @@
           "isInner": false
         },
         {
-          "id": "51a6140",
+          "id": "82edae4",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1501,7 +1501,7 @@
           "isInner": false
         },
         {
-          "id": "f71a3e0",
+          "id": "d1a7039",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1541,7 +1541,7 @@
           },
           "elements": [
             {
-              "id": "929d722",
+              "id": "549a8a9",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1588,7 +1588,7 @@
               "isInner": false
             },
             {
-              "id": "fb53a76",
+              "id": "a929043",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

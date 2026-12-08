@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "6820a44",
+      "id": "15f4091",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "618d93e",
+          "id": "aeae1d0",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "1be00a6",
+          "id": "7c71fc4",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "01cd41a",
+          "id": "aa40be3",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "2771066",
+          "id": "b106201",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "fc8b67d",
+              "id": "8b9c96a",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "31235ca",
+      "id": "cfd3257",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "b50de58",
+          "id": "41d315f",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "079c279",
+              "id": "751293a",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "65bb2b0",
+                  "id": "b47c289",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "a64425c",
+                  "id": "fa2d530",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "ed1409c",
+                        "_id": "4308803",
                         "text": "Fermentaciones irregulares que obligan a ajustar tiempos",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "420ac02",
+                        "_id": "2510f8f",
                         "text": "Baja tolerancia de la masa en reposo y fermentación",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "4308803",
+                        "_id": "9f0fb86",
                         "text": "Variación del volumen final entre lotes",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -566,7 +566,7 @@
               ]
             },
             {
-              "id": "a7578c8",
+              "id": "64b713b",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -603,7 +603,7 @@
               },
               "elements": [
                 {
-                  "id": "7e6d9b1",
+                  "id": "c159334",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -641,14 +641,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "833ec88",
+                  "id": "13629c2",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "d90bbb7",
+                        "_id": "329aebd",
                         "text": "Pan de caja y pan blanco",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -662,7 +662,7 @@
                         }
                       },
                       {
-                        "_id": "2cb2e05",
+                        "_id": "ebfb407",
                         "text": "Corrección de harina en molino",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -726,7 +726,7 @@
               ]
             },
             {
-              "id": "dc20788",
+              "id": "6d52ae6",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -763,7 +763,7 @@
               },
               "elements": [
                 {
-                  "id": "4b62e7b",
+                  "id": "7fd48e1",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -801,14 +801,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "c161f56",
+                  "id": "55d8386",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "d11cf6e",
+                        "_id": "4eee945",
                         "text": "Fermentación más consistente",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -822,7 +822,7 @@
                         }
                       },
                       {
-                        "_id": "4697226",
+                        "_id": "0af0485",
                         "text": "Mejor comportamiento de la masa en línea",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -836,7 +836,7 @@
                         }
                       },
                       {
-                        "_id": "4eee945",
+                        "_id": "7445c79",
                         "text": "Mayor uniformidad del producto final",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -900,7 +900,7 @@
               ]
             },
             {
-              "id": "1885c3d",
+              "id": "31235ca",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -937,7 +937,7 @@
               },
               "elements": [
                 {
-                  "id": "9e27041",
+                  "id": "bcfe076",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -975,14 +975,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "4d38c11",
+                  "id": "d29ddca",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "c6ece75",
+                        "_id": "2ba0efb",
                         "text": "Prueba comparativa con tu formulación actual",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -996,7 +996,7 @@
                         }
                       },
                       {
-                        "_id": "9c70143",
+                        "_id": "27902d4",
                         "text": "Seguimiento técnico durante la adopción",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1064,7 +1064,7 @@
       ]
     },
     {
-      "id": "5a76e03",
+      "id": "01287a9",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1106,7 +1106,7 @@
       },
       "elements": [
         {
-          "id": "50a77e0",
+          "id": "3b150d3",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1145,7 +1145,7 @@
           },
           "elements": [
             {
-              "id": "b5389ab",
+              "id": "50a77e0",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1173,7 +1173,7 @@
               },
               "elements": [
                 {
-                  "id": "4b81f94",
+                  "id": "7c42d55",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1219,7 +1219,7 @@
               ]
             },
             {
-              "id": "92739e0",
+              "id": "5a76e03",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1247,7 +1247,7 @@
               },
               "elements": [
                 {
-                  "id": "0e83ca3",
+                  "id": "91dca6b",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1293,7 +1293,7 @@
       ]
     },
     {
-      "id": "c60dc00",
+      "id": "82e452c",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1359,7 +1359,7 @@
       },
       "elements": [
         {
-          "id": "3a49621",
+          "id": "d0ed4d0",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1403,7 +1403,7 @@
           "isInner": false
         },
         {
-          "id": "a360cce",
+          "id": "b75a63d",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1445,7 +1445,7 @@
           "isInner": false
         },
         {
-          "id": "5a24dbd",
+          "id": "43a8223",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1485,7 +1485,7 @@
           },
           "elements": [
             {
-              "id": "0366e53",
+              "id": "89587bb",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1532,7 +1532,7 @@
               "isInner": false
             },
             {
-              "id": "5916097",
+              "id": "46fbc5d",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

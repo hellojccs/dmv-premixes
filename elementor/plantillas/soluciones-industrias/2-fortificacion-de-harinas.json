@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "fec9205",
+      "id": "83c6be8",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "76975e0",
+          "id": "96edec9",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "acf2607",
+          "id": "8b906b7",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "f129895",
+          "id": "59dab8e",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "05573b4",
+          "id": "e989cb2",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "9c47287",
+              "id": "7ebc1cb",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "acca7af",
+      "id": "bad1e76",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "23a454e",
+          "id": "6a412f1",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "c19b91b",
+              "id": "f41d9bd",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "c025c10",
+                  "id": "28c74cc",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "e67dc37",
+                  "id": "eee36c7",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "780c311",
+                        "_id": "02575ec",
                         "text": "Resultados analíticos fuera de especificación en hierro, zinc o vitaminas",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "a13a76b",
+                        "_id": "f5f4b61",
                         "text": "Puntos o motas de color en harina o producto terminado por mala dispersión",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "02575ec",
+                        "_id": "37671d3",
                         "text": "Variación del dosificador y sobredosificación costosa",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -516,7 +516,7 @@
                         }
                       },
                       {
-                        "_id": "f5f4b61",
+                        "_id": "ea6ffce",
                         "text": "Observaciones en auditorías de clientes o de la autoridad sanitaria",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -580,7 +580,7 @@
               ]
             },
             {
-              "id": "98fb15f",
+              "id": "7d1346e",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -617,7 +617,7 @@
               },
               "elements": [
                 {
-                  "id": "19dfed0",
+                  "id": "8b95c9b",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -655,14 +655,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "d2e7a13",
+                  "id": "7cc4c26",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "a110fd1",
+                        "_id": "f6d3a91",
                         "text": "Harina de trigo para panificación, galletería y pastas",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -676,7 +676,7 @@
                         }
                       },
                       {
-                        "_id": "acfa359",
+                        "_id": "f1594fe",
                         "text": "Harina de maíz nixtamalizado",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -690,7 +690,7 @@
                         }
                       },
                       {
-                        "_id": "f6d3a91",
+                        "_id": "454d4dc",
                         "text": "Sémolas y harinas preparadas",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -754,7 +754,7 @@
               ]
             },
             {
-              "id": "2de9f34",
+              "id": "817c5b7",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -791,7 +791,7 @@
               },
               "elements": [
                 {
-                  "id": "cc5e41e",
+                  "id": "9897a65",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -829,14 +829,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "5d26a07",
+                  "id": "59243e8",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "4bebee6",
+                        "_id": "8631cbf",
                         "text": "Cumplimiento documentado de la norma vigente",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -850,7 +850,7 @@
                         }
                       },
                       {
-                        "_id": "7d8125f",
+                        "_id": "7a5ec91",
                         "text": "Distribución homogénea del micronutriente en la harina",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -864,7 +864,7 @@
                         }
                       },
                       {
-                        "_id": "8631cbf",
+                        "_id": "533bb8c",
                         "text": "Dosis optimizada que evita sobrecostos",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -878,7 +878,7 @@
                         }
                       },
                       {
-                        "_id": "7a5ec91",
+                        "_id": "4727553",
                         "text": "Soporte técnico ante resultados fuera de especificación",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -942,7 +942,7 @@
               ]
             },
             {
-              "id": "4b4d631",
+              "id": "acca7af",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -979,7 +979,7 @@
               },
               "elements": [
                 {
-                  "id": "e5c4066",
+                  "id": "332473a",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1017,14 +1017,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "8753e7e",
+                  "id": "33ec636",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "cffdb62",
+                        "_id": "208b287",
                         "text": "Experiencia específica en molinos de trigo y maíz en México",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1038,7 +1038,7 @@
                         }
                       },
                       {
-                        "_id": "d21559c",
+                        "_id": "f72feaf",
                         "text": "Formulación que considera fluidez y riesgo de segregación del producto",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1052,7 +1052,7 @@
                         }
                       },
                       {
-                        "_id": "208b287",
+                        "_id": "276d62b",
                         "text": "Atención de desviaciones con análisis de causa y acción correctiva",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1066,7 +1066,7 @@
                         }
                       },
                       {
-                        "_id": "f72feaf",
+                        "_id": "8e2d701",
                         "text": "Capacitación a operadores en dosificación y muestreo",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1134,7 +1134,7 @@
       ]
     },
     {
-      "id": "bb3339a",
+      "id": "204997a",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1176,7 +1176,7 @@
       },
       "elements": [
         {
-          "id": "c22497b",
+          "id": "506fe17",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1215,7 +1215,7 @@
           },
           "elements": [
             {
-              "id": "962bd4d",
+              "id": "c22497b",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1243,7 +1243,7 @@
               },
               "elements": [
                 {
-                  "id": "a5ed82b",
+                  "id": "a35a858",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1289,7 +1289,7 @@
               ]
             },
             {
-              "id": "1938ab0",
+              "id": "bb3339a",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1317,7 +1317,7 @@
               },
               "elements": [
                 {
-                  "id": "f17ca95",
+                  "id": "2fb50ca",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1363,7 +1363,7 @@
       ]
     },
     {
-      "id": "e6588f0",
+      "id": "b1793a6",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1429,7 +1429,7 @@
       },
       "elements": [
         {
-          "id": "88fe392",
+          "id": "4ea81fb",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1473,7 +1473,7 @@
           "isInner": false
         },
         {
-          "id": "5675ea9",
+          "id": "5cbefca",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1515,7 +1515,7 @@
           "isInner": false
         },
         {
-          "id": "c450d96",
+          "id": "e1eac83",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1555,7 +1555,7 @@
           },
           "elements": [
             {
-              "id": "a2ea6a6",
+              "id": "75cb02c",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1602,7 +1602,7 @@
               "isInner": false
             },
             {
-              "id": "9fa452b",
+              "id": "d734366",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

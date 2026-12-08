@@ -351,9 +351,10 @@ def footer():
         "_title": "Explora", "content_width": "full", "width": px(20, "%"), "width_mobile": px(40, "%"),
         "flex_direction": "column", "padding": box(0, 0, 0, 0)}, [
         heading4("Explora"),
-        link_list([("Nosotros", "/nosotros/"), ("Soluciones", "/soluciones/"), ("Industrias", "/industrias/"),
-                   ("Calidad", "/calidad/"), ("Aviso de Privacidad", "/aviso-de-privacidad/"),
-                   ("Ubicación", MAPS)]),
+        link_list([("Soluciones", "/soluciones/"), ("Industrias", "/industrias/"),
+                   ("Desarrollo a la medida", "/desarrollo-a-la-medida/"), ("Calidad e inocuidad", "/calidad/"),
+                   ("Nosotros", "/nosotros/"), ("Contacto", "/contactanos/"),
+                   ("Aviso de Privacidad", "/aviso-de-privacidad/"), ("Ubicación", MAPS)]),
     ], inner=True)
     contacto = container({
         "_title": "Contacto", "content_width": "full", "width": px(26, "%"), "width_mobile": px(52, "%"),
@@ -361,7 +362,7 @@ def footer():
         heading4("Contacto"),
         link_list([("contacto@dmvpremixes.com", "mailto:contacto@dmvpremixes.com"),
                    ("WhatsApp +52 55 4357 7104", WHATSAPP),
-                   ("Solicitar Asesoría", "/contactanos/#formulario")]),
+                   ("Iniciar un proyecto", "/contactanos/#formulario")]),
     ], inner=True)
     top = container({
         "_title": "Columnas", "content_width": "full", "width": px(100, "%"),

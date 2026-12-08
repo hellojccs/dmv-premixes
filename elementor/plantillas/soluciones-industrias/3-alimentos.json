@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "a4bdbcb",
+      "id": "a373537",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "2401a4a",
+          "id": "7b079b1",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "54acff5",
+          "id": "91da2a3",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "abcdbbd",
+          "id": "afa3ee7",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "485ba30",
+          "id": "7d2e927",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "bd50873",
+              "id": "3bb0e23",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "8c8243b",
+      "id": "2b7edd0",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "e88ab2f",
+          "id": "7e21323",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "b54958c",
+              "id": "57b431d",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "1d5bf3d",
+                  "id": "7baf7ba",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "9d6bc9c",
+                  "id": "5b3488d",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "74a9c3d",
+                        "_id": "d67ecde",
                         "text": "Pérdidas de vitaminas por proceso térmico o almacenamiento",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "df9eb71",
+                        "_id": "4cbd372",
                         "text": "Cambios de color, sabor u olor al fortificar",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "d67ecde",
+                        "_id": "35a3eb7",
                         "text": "Cumplimiento de declaraciones nutrimentales en etiqueta",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -566,7 +566,7 @@
               ]
             },
             {
-              "id": "5a2d566",
+              "id": "8c8243b",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -603,7 +603,7 @@
               },
               "elements": [
                 {
-                  "id": "7bb984c",
+                  "id": "6465fc0",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -641,14 +641,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "cf98d81",
+                  "id": "e8ed958",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "8d1c93a",
+                        "_id": "a8f92a0",
                         "text": "Premezclas nutricionales con sobredosificación técnica justificada",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -662,7 +662,7 @@
                         }
                       },
                       {
-                        "_id": "cefa7a8",
+                        "_id": "0225976",
                         "text": "Selección de fuentes estables y de bajo impacto sensorial",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -676,7 +676,7 @@
                         }
                       },
                       {
-                        "_id": "a8f92a0",
+                        "_id": "edf3a73",
                         "text": "Aditivos e ingredientes funcionales por aplicación",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -690,7 +690,7 @@
                         }
                       },
                       {
-                        "_id": "0225976",
+                        "_id": "128e6ab",
                         "text": "Documentación para auditorías y licitaciones",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -758,7 +758,7 @@
       ]
     },
     {
-      "id": "2f2bf32",
+      "id": "95faa89",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -800,7 +800,7 @@
       },
       "elements": [
         {
-          "id": "727232f",
+          "id": "5dececb",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -839,7 +839,7 @@
           },
           "elements": [
             {
-              "id": "4ee5ff4",
+              "id": "727232f",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -867,7 +867,7 @@
               },
               "elements": [
                 {
-                  "id": "2685b57",
+                  "id": "3ee9cb1",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -913,7 +913,7 @@
               ]
             },
             {
-              "id": "4293a36",
+              "id": "2f2bf32",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -941,7 +941,7 @@
               },
               "elements": [
                 {
-                  "id": "e08ee58",
+                  "id": "7a5e681",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -987,7 +987,7 @@
       ]
     },
     {
-      "id": "be83ec7",
+      "id": "06342d8",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1053,7 +1053,7 @@
       },
       "elements": [
         {
-          "id": "9a54bc2",
+          "id": "60953f7",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1097,7 +1097,7 @@
           "isInner": false
         },
         {
-          "id": "090b539",
+          "id": "ae1cec8",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1139,7 +1139,7 @@
           "isInner": false
         },
         {
-          "id": "1acd0a8",
+          "id": "1c04f97",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1179,7 +1179,7 @@
           },
           "elements": [
             {
-              "id": "cf82715",
+              "id": "041bcac",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1226,7 +1226,7 @@
               "isInner": false
             },
             {
-              "id": "6c8aee6",
+              "id": "9e39223",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

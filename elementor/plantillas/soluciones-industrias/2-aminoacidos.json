@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "7f1ef6c",
+      "id": "78bf512",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "45853bd",
+          "id": "076f0c9",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "6304c64",
+          "id": "1a2d71d",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "bbef7d8",
+          "id": "66cf1e4",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "36b718e",
+          "id": "a093800",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "b4569f9",
+              "id": "10cc9f8",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "65402ea",
+      "id": "79bf2eb",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "269b70c",
+          "id": "402234f",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "18cd1dd",
+              "id": "078b738",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "11bb7e6",
+                  "id": "2046df5",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "99d277d",
+                  "id": "c8a13bb",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "a309443",
+                        "_id": "f402258",
                         "text": "Desbalance de aminoácidos en la dieta formulada",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "8b24ce3",
+                        "_id": "83c4c21",
                         "text": "Costos elevados por exceso de proteína total",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "f402258",
+                        "_id": "84e8516",
                         "text": "Dificultad para dosificar cantidades pequeñas con exactitud",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -566,7 +566,7 @@
               ]
             },
             {
-              "id": "91e9692",
+              "id": "4756fda",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -603,7 +603,7 @@
               },
               "elements": [
                 {
-                  "id": "dc08cf4",
+                  "id": "40c2c07",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -641,14 +641,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "b91cef5",
+                  "id": "05091f0",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "b655f7a",
+                        "_id": "7ca0ed0",
                         "text": "Alimento balanceado para aves, cerdos y otras especies",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -662,7 +662,7 @@
                         }
                       },
                       {
-                        "_id": "9d97118",
+                        "_id": "20fe8e3",
                         "text": "Fortificación de alimentos y bebidas",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -726,7 +726,7 @@
               ]
             },
             {
-              "id": "4d3889e",
+              "id": "1f24f3a",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -763,7 +763,7 @@
               },
               "elements": [
                 {
-                  "id": "cc1c5b2",
+                  "id": "d8bc639",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -801,14 +801,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "5909687",
+                  "id": "520c31f",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "95ceb97",
+                        "_id": "896c24b",
                         "text": "Formulación más precisa del perfil proteico",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -822,7 +822,7 @@
                         }
                       },
                       {
-                        "_id": "8b080c5",
+                        "_id": "bd97574",
                         "text": "Posible optimización de costo de fórmula",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -836,7 +836,7 @@
                         }
                       },
                       {
-                        "_id": "896c24b",
+                        "_id": "59defbb",
                         "text": "Dosificación exacta al integrarse en una premezcla",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -900,7 +900,7 @@
               ]
             },
             {
-              "id": "d724540",
+              "id": "65402ea",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -937,7 +937,7 @@
               },
               "elements": [
                 {
-                  "id": "028ae21",
+                  "id": "ead8d60",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -975,14 +975,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "ad38d94",
+                  "id": "b5495c6",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "160b256",
+                        "_id": "ad13464",
                         "text": "Integración con premezclas vitamínicas y minerales en una sola adición",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -996,7 +996,7 @@
                         }
                       },
                       {
-                        "_id": "b83a9ad",
+                        "_id": "43a6ce9",
                         "text": "Asesoría técnica en formulación",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1064,7 +1064,7 @@
       ]
     },
     {
-      "id": "273bd0d",
+      "id": "a96b3b4",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1106,7 +1106,7 @@
       },
       "elements": [
         {
-          "id": "2dcdb0a",
+          "id": "f553cde",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1145,7 +1145,7 @@
           },
           "elements": [
             {
-              "id": "69166f5",
+              "id": "2dcdb0a",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1173,7 +1173,7 @@
               },
               "elements": [
                 {
-                  "id": "985f74a",
+                  "id": "8d79988",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1219,7 +1219,7 @@
               ]
             },
             {
-              "id": "767850c",
+              "id": "273bd0d",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1247,7 +1247,7 @@
               },
               "elements": [
                 {
-                  "id": "03b1421",
+                  "id": "da0cb6c",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1293,7 +1293,7 @@
       ]
     },
     {
-      "id": "467a6e6",
+      "id": "6f08275",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1359,7 +1359,7 @@
       },
       "elements": [
         {
-          "id": "e0bb905",
+          "id": "de761cd",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1403,7 +1403,7 @@
           "isInner": false
         },
         {
-          "id": "56581e4",
+          "id": "9d5a0b0",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1445,7 +1445,7 @@
           "isInner": false
         },
         {
-          "id": "0cca34d",
+          "id": "dfec35c",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1485,7 +1485,7 @@
           },
           "elements": [
             {
-              "id": "909f049",
+              "id": "40f8bfd",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1532,7 +1532,7 @@
               "isInner": false
             },
             {
-              "id": "e8572bb",
+              "id": "f0e6998",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

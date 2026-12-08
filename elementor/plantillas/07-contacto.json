@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "07390a6",
+      "id": "d19a8a6",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "8cb0532",
+          "id": "9b0c9e5",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "d619518",
+          "id": "3a535bd",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "b50d75e",
+          "id": "6794ed3",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "e24a12d",
+          "id": "f8e1ee2",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -235,7 +235,7 @@
           },
           "elements": [
             {
-              "id": "196f622",
+              "id": "8275c4f",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -297,7 +297,7 @@
               },
               "elements": [
                 {
-                  "id": "78a8602",
+                  "id": "8cb0532",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -335,7 +335,7 @@
                   "isInner": false
                 },
                 {
-                  "id": "bbb502d",
+                  "id": "de48303",
                   "elType": "widget",
                   "widgetType": "form",
                   "settings": {
@@ -343,7 +343,7 @@
                     "form_name": "Inicio de proyecto",
                     "form_fields": [
                       {
-                        "_id": "f4046ae",
+                        "_id": "80f1075",
                         "custom_id": "motivo",
                         "field_type": "select",
                         "field_label": "¿En qué podemos ayudarte?",
@@ -354,7 +354,7 @@
                         "field_options": "Desarrollar una formulación\nCumplir la NOM-247 en mi harina\nResolver un problema técnico\nCotizar un ingrediente\nSolicitar documentación\nCapacitación\nOtro"
                       },
                       {
-                        "_id": "7fb3397",
+                        "_id": "7649ad0",
                         "custom_id": "nombre",
                         "field_type": "text",
                         "field_label": "Nombre completo",
@@ -364,7 +364,7 @@
                         "width_mobile": "100"
                       },
                       {
-                        "_id": "80f1075",
+                        "_id": "21568cd",
                         "custom_id": "empresa",
                         "field_type": "text",
                         "field_label": "Empresa",
@@ -374,7 +374,7 @@
                         "width_mobile": "100"
                       },
                       {
-                        "_id": "7649ad0",
+                        "_id": "70c2151",
                         "custom_id": "correo",
                         "field_type": "email",
                         "field_label": "Correo de trabajo",
@@ -384,7 +384,7 @@
                         "width_mobile": "100"
                       },
                       {
-                        "_id": "21568cd",
+                        "_id": "64e4646",
                         "custom_id": "telefono",
                         "field_type": "tel",
                         "field_label": "Teléfono / WhatsApp",
@@ -394,7 +394,7 @@
                         "width_mobile": "100"
                       },
                       {
-                        "_id": "70c2151",
+                        "_id": "c955207",
                         "custom_id": "puesto",
                         "field_type": "select",
                         "field_label": "Puesto",
@@ -405,7 +405,7 @@
                         "field_options": "Selecciona\nDirección\nCompras\nCalidad\nI+D\nProducción\nOtro"
                       },
                       {
-                        "_id": "64e4646",
+                        "_id": "fedd223",
                         "custom_id": "industria",
                         "field_type": "select",
                         "field_label": "Industria",
@@ -416,7 +416,7 @@
                         "field_options": "Molino\nPanificación\nAlimentos\nBebidas\nNutrición animal\nOtra"
                       },
                       {
-                        "_id": "c955207",
+                        "_id": "07a031c",
                         "custom_id": "ubicacion",
                         "field_type": "text",
                         "field_label": "Estado / País",
@@ -426,7 +426,7 @@
                         "width_mobile": "100"
                       },
                       {
-                        "_id": "fedd223",
+                        "_id": "ead7d37",
                         "custom_id": "necesidad",
                         "field_type": "textarea",
                         "field_label": "Describe tu necesidad",
@@ -437,7 +437,7 @@
                         "rows": "5"
                       },
                       {
-                        "_id": "07a031c",
+                        "_id": "088ca81",
                         "custom_id": "archivo",
                         "field_type": "upload",
                         "field_label": "Adjuntar especificación o ficha (opcional, PDF o Excel, máx. 10 MB)",
@@ -449,7 +449,7 @@
                         "file_types": "pdf,xls,xlsx,csv"
                       },
                       {
-                        "_id": "ead7d37",
+                        "_id": "e2b4da7",
                         "custom_id": "privacidad",
                         "field_type": "acceptance",
                         "field_label": "Aviso de Privacidad",
@@ -460,7 +460,7 @@
                         "acceptance_text": "Acepto el <a href=\"/aviso-de-privacidad/\" target=\"_blank\">Aviso de Privacidad</a>."
                       },
                       {
-                        "_id": "088ca81",
+                        "_id": "ae16785",
                         "custom_id": "boletin",
                         "field_type": "acceptance",
                         "field_label": "Boletín",
@@ -580,7 +580,7 @@
               ]
             },
             {
-              "id": "80f0426",
+              "id": "196f622",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -631,7 +631,7 @@
               },
               "elements": [
                 {
-                  "id": "7ea5ec7",
+                  "id": "f3f4c13",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -664,14 +664,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "a0de40a",
+                  "id": "e9ab4e0",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "8f5ca73",
+                        "_id": "00cad9a",
                         "text": "contacto@dmvpremixes.com",
                         "selected_icon": {
                           "value": "",
@@ -685,7 +685,7 @@
                         }
                       },
                       {
-                        "_id": "bb94eb2",
+                        "_id": "32874a3",
                         "text": "WhatsApp +52 55 4357 7104",
                         "selected_icon": {
                           "value": "",
@@ -699,7 +699,7 @@
                         }
                       },
                       {
-                        "_id": "00cad9a",
+                        "_id": "af7153f",
                         "text": "Nicolás San Juan 165, col. Del Valle, Benito Juárez, CDMX",
                         "selected_icon": {
                           "value": "",
@@ -739,7 +739,7 @@
                   "isInner": false
                 },
                 {
-                  "id": "7dcc0c1",
+                  "id": "13f3dac",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {

@@ -1,7 +1,7 @@
 {
   "content": [
     {
-      "id": "3e2b098",
+      "id": "66709a3",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -43,7 +43,7 @@
       },
       "elements": [
         {
-          "id": "3dc6ac2",
+          "id": "bbf0986",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -104,7 +104,7 @@
           "isInner": false
         },
         {
-          "id": "b01dd81",
+          "id": "91175dd",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -147,7 +147,7 @@
           "isInner": false
         },
         {
-          "id": "0be2b1b",
+          "id": "7063e60",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -187,7 +187,7 @@
           "isInner": false
         },
         {
-          "id": "6ed92d6",
+          "id": "ce90873",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -227,7 +227,7 @@
           },
           "elements": [
             {
-              "id": "0eef1fd",
+              "id": "9208876",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -278,7 +278,7 @@
       ]
     },
     {
-      "id": "ffecc2a",
+      "id": "6b768a4",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -344,7 +344,7 @@
       },
       "elements": [
         {
-          "id": "71068c8",
+          "id": "f1e7e50",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -392,7 +392,7 @@
           },
           "elements": [
             {
-              "id": "7e6668d",
+              "id": "429210c",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -429,7 +429,7 @@
               },
               "elements": [
                 {
-                  "id": "542301a",
+                  "id": "8643955",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -467,14 +467,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "47ebd6d",
+                  "id": "f34e158",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "c63bd60",
+                        "_id": "6151f2c",
                         "text": "Riesgo microbiológico en agua de proceso",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -488,7 +488,7 @@
                         }
                       },
                       {
-                        "_id": "138053a",
+                        "_id": "a653f05",
                         "text": "Formación de biopelículas en líneas y tuberías",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -502,7 +502,7 @@
                         }
                       },
                       {
-                        "_id": "6151f2c",
+                        "_id": "087fb88",
                         "text": "Necesidad de demostrar control ante auditorías de inocuidad",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -566,7 +566,7 @@
               ]
             },
             {
-              "id": "3170625",
+              "id": "ea0b6a2",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -603,7 +603,7 @@
               },
               "elements": [
                 {
-                  "id": "3bf39e2",
+                  "id": "0e727f2",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -641,14 +641,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "ac61eac",
+                  "id": "66a5357",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "6b8766b",
+                        "_id": "cf4b32d",
                         "text": "Agua de proceso e ingrediente",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -662,7 +662,7 @@
                         }
                       },
                       {
-                        "_id": "4ba6c57",
+                        "_id": "8797491",
                         "text": "Sanitización de equipos y superficies",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -726,7 +726,7 @@
               ]
             },
             {
-              "id": "5adc96b",
+              "id": "f561567",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -763,7 +763,7 @@
               },
               "elements": [
                 {
-                  "id": "05951ad",
+                  "id": "ddcaf42",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -801,14 +801,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "c0e04ea",
+                  "id": "b87ffe9",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "56c9575",
+                        "_id": "acba7bf",
                         "text": "Control microbiológico documentado",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -822,7 +822,7 @@
                         }
                       },
                       {
-                        "_id": "d44d0d1",
+                        "_id": "01ed11d",
                         "text": "Integración con tu programa de prerrequisitos",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -836,7 +836,7 @@
                         }
                       },
                       {
-                        "_id": "acba7bf",
+                        "_id": "2cf2486",
                         "text": "Capacitación en manejo seguro",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -900,7 +900,7 @@
               ]
             },
             {
-              "id": "d648ea6",
+              "id": "ffecc2a",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -937,7 +937,7 @@
               },
               "elements": [
                 {
-                  "id": "e51430b",
+                  "id": "dc08694",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -975,14 +975,14 @@
                   "isInner": false
                 },
                 {
-                  "id": "bc8134b",
+                  "id": "cbac3b1",
                   "elType": "widget",
                   "widgetType": "icon-list",
                   "settings": {
                     "view": "traditional",
                     "icon_list": [
                       {
-                        "_id": "5efcd62",
+                        "_id": "d05ca46",
                         "text": "Levantamiento técnico en planta",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -996,7 +996,7 @@
                         }
                       },
                       {
-                        "_id": "cb47178",
+                        "_id": "4209bd7",
                         "text": "Capacitación en seguridad y hoja de datos de seguridad en español",
                         "selected_icon": {
                           "value": "fas fa-check",
@@ -1064,7 +1064,7 @@
       ]
     },
     {
-      "id": "d3bbce6",
+      "id": "0adbea8",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1106,7 +1106,7 @@
       },
       "elements": [
         {
-          "id": "6689199",
+          "id": "cf5a5e2",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1145,7 +1145,7 @@
           },
           "elements": [
             {
-              "id": "784266f",
+              "id": "6689199",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1173,7 +1173,7 @@
               },
               "elements": [
                 {
-                  "id": "3ead9cb",
+                  "id": "4116011",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1219,7 +1219,7 @@
               ]
             },
             {
-              "id": "3ccc3c3",
+              "id": "d3bbce6",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1247,7 +1247,7 @@
               },
               "elements": [
                 {
-                  "id": "87dde0f",
+                  "id": "7d5812f",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1293,7 +1293,7 @@
       ]
     },
     {
-      "id": "91e96e9",
+      "id": "d811e1e",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1359,7 +1359,7 @@
       },
       "elements": [
         {
-          "id": "36b0d28",
+          "id": "f4c75c7",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -1403,7 +1403,7 @@
           "isInner": false
         },
         {
-          "id": "9f62b5d",
+          "id": "5726d5c",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -1445,7 +1445,7 @@
           "isInner": false
         },
         {
-          "id": "ec72b1e",
+          "id": "4531b6b",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -1485,7 +1485,7 @@
           },
           "elements": [
             {
-              "id": "d30f0e9",
+              "id": "e6a0d80",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
@@ -1532,7 +1532,7 @@
               "isInner": false
             },
             {
-              "id": "258c7cf",
+              "id": "85b4d80",
               "elType": "widget",
               "widgetType": "button",
               "settings": {
