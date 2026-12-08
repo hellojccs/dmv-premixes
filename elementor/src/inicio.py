@@ -24,7 +24,13 @@ WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor"
 
 def btn(text, url, kind, icon=ARROW, ext=False):
     t = ' target="_blank" rel="noopener"' if ext else ""
-    return f'<a class="dh-btn dh-btn--{kind}" href="{url}"{t} data-mag><span class="dh-btn-t">{text}</span><span class="dh-arw">{icon}</span></a>'
+    return f'<a class="dh-btn dh-btn--{kind}" href="{url}"{t}><span class="dh-btn-t">{text}</span><span class="dh-arw">{icon}</span></a>'
+
+UPLOADS = "https://dmvpremixes.com/wp-content/uploads/"
+def photo(file, alt, label, cls=""):
+    """Foto con respaldo: si el archivo aún no está en Medios, se ve un degradado de marca con la etiqueta."""
+    return (f'<div class="dh-img {cls}" data-img><span class="dh-img-ph" aria-hidden="true">Foto · {label}</span>'
+            f'<img src="{UPLOADS}{file}" alt="{alt}" loading="lazy" decoding="async" onerror="this.remove()"></div>')
 
 def symbol_svg(cls, pattern_color):
     pid = "p" + hashlib.md5(cls.encode()).hexdigest()[:6]
@@ -59,8 +65,6 @@ CSS = r"""
 .dh-btn:hover::before,.dh-btn:focus-visible::before{transform:none;}
 .dh-arw{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--chip);color:var(--chipc);transition:transform .6s var(--ease),background .5s,color .5s;}
 .dh-arw svg{width:15px;height:15px;}
-.dh-btn:hover .dh-arw{transform:rotate(-45deg);}
-.dh-btn--wa:hover .dh-arw{transform:scale(1.08);}
 .dh-btn--light{background:var(--ws);color:var(--cb);--fill:var(--cb);--chip:var(--rb);--chipc:var(--ws);}
 .dh-btn--light:hover,.dh-btn--light:focus-visible{color:var(--ws);}
 .dh-btn--ghost,.dh-btn--wa{color:var(--ws);box-shadow:inset 0 0 0 1px rgba(246,247,242,.42);--fill:var(--ws);--chip:rgba(246,247,242,.14);--chipc:var(--ws);}
@@ -74,26 +78,33 @@ CSS = r"""
 .dh-btn--dark-ghost{color:var(--ws);box-shadow:inset 0 0 0 1px rgba(246,247,242,.28);--fill:var(--rb);--chip:var(--rb);--chipc:var(--ws);}
 .dh-btn--dark-ghost:hover .dh-arw{background:var(--ws);color:var(--rb);}
 .dh-btns{display:flex;flex-wrap:wrap;gap:12px;}
-.dh-link{display:inline-flex;align-items:center;gap:10px;font-size:15px;line-height:1.4;padding-bottom:6px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size .6s var(--ease),gap .4s var(--ease);}
-.dh-link:hover{background-size:0 1px;background-position:100% 100%;gap:16px;}
-.dh-link svg{width:15px;height:15px;}
+.dh-link{display:inline-flex;align-items:center;gap:14px;font-size:15px;line-height:1.4;}
+.dh-link .dh-arw{--chip:var(--rb);--chipc:var(--ws);width:40px;height:40px;}
+.dh-link:hover .dh-arw{background:var(--ws);color:var(--rb);}
+.dh-c3 .dh-link:hover .dh-arw{background:var(--cb);color:var(--ws);}
+.dh-c1 .dh-link .dh-arw{--chip:var(--ws);--chipc:var(--rb);}
+.dh-c1 .dh-link:hover .dh-arw{background:var(--cb);color:var(--ws);}
 
-/* ===== 1 · Hero */
-.dh-hero{position:relative;min-height:100vh;min-height:100svh;background:var(--rb);color:var(--ws);display:flex;flex-direction:column;overflow:clip;isolation:isolate;}
-.dh-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(120% 90% at 78% 30%,rgba(246,247,242,.16),transparent 55%),linear-gradient(180deg,rgba(28,27,23,.22) 0%,rgba(28,27,23,0) 38%,rgba(28,27,23,.28) 100%);}
-.dh-hero-grain{position:absolute;inset:0;z-index:-1;opacity:.18;mix-blend-mode:soft-light;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+/* Fotos (con parallax suave) */
+.dh-img{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 20% 10%,rgba(246,247,242,.22),transparent 60%),linear-gradient(150deg,var(--cs),var(--rb));border-radius:clamp(20px,2.2vw,32px);}
+.dh-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.16);will-change:transform;}
+.dh-img-ph{position:absolute;left:20px;bottom:18px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(246,247,242,.8);}
+
+/* ===== 1 · Hero (estética original: centrado, azul con degradado) */
+.dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;}
+.dh-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(28,27,23,.28) 0%,rgba(246,247,242,.24) 100%);}
 .dh-hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block;}
-.dh-hero-in{flex:1;display:flex;flex-direction:column;justify-content:flex-end;width:100%;padding-top:clamp(150px,18vh,200px);padding-bottom:clamp(40px,6vh,72px);}
-.dh-hero .dh-eyebrow{margin-bottom:clamp(22px,3vh,34px);max-width:560px;}
-.dh-hero-h1{font-size:clamp(46px,8.6vw,138px);line-height:.98;letter-spacing:-.035em;}
+.dh-hero-in{position:relative;display:flex;flex-direction:column;align-items:center;max-width:1120px;padding-top:calc(170px + var(--logo-h));padding-bottom:64px;will-change:transform;}
+.dh-hero{--logo-h:clamp(150px,17vw,230px);}
+.dh-hero .dh-eyebrow{justify-content:center;margin-bottom:22px;color:rgba(246,247,242,.86);}
+.dh-hero .dh-eyebrow::before{content:"";flex:0 0 40px;height:1px;background:currentColor;opacity:.4;}
+.dh-hero-h1{font-size:clamp(36px,4.45vw,64px);line-height:1.12;letter-spacing:-1px;}
 .dh-line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em;}
 .dh-line>span{display:block;}
-.dh-hero-foot{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:32px 64px;margin-top:clamp(32px,5vh,56px);padding-top:clamp(24px,3vh,32px);border-top:1px solid rgba(246,247,242,.22);}
-.dh-hero-lead{max-width:560px;font-size:clamp(16px,1.2vw,18px);line-height:1.65;color:rgba(246,247,242,.86);}
-.dh-hero-meta{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:0;padding-bottom:28px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,247,242,.62);width:100%;}
-.dh-hero-meta ul{display:flex;flex-wrap:wrap;gap:6px 22px;}
-.dh-scroll{display:inline-flex;align-items:center;gap:12px;}
-.dh-scroll span{position:relative;width:1px;height:34px;background:rgba(246,247,242,.25);overflow:hidden;}
+.dh-hero-lead{max-width:800px;margin:22px auto 40px;font-size:clamp(16px,1.25vw,18px);line-height:1.6;color:var(--ws);}
+.dh-hero .dh-btns{justify-content:center;gap:20px;}
+.dh-scroll{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;margin:0 auto;padding-bottom:28px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(246,247,242,.75);}
+.dh-scroll span{position:relative;width:1px;height:48px;background:rgba(246,247,242,.25);overflow:hidden;}
 .dh-scroll span::after{content:"";position:absolute;left:0;top:0;width:1px;height:40%;background:var(--ws);animation:dh-drop 2.2s var(--ease) infinite;}
 @keyframes dh-drop{0%{transform:translateY(-100%)}100%{transform:translateY(260%)}}
 
@@ -110,12 +121,14 @@ CSS = r"""
 .dh-why{background:var(--ws);}
 .dh-why-top{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px clamp(40px,6vw,110px);align-items:end;margin-top:clamp(40px,5vw,72px);}
 .dh-why-top .dh-lead{padding-bottom:.6em;}
-.dh-why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0 clamp(20px,2.4vw,36px);margin-top:clamp(64px,8vw,120px);}
+.dh-why-body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(40px,6vw,110px);align-items:stretch;margin-top:clamp(56px,7vw,104px);}
+.dh-why-body .dh-img{min-height:520px;}
+.dh-why-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,4vw,64px) clamp(24px,3vw,48px);align-content:center;}
 .dh-why-item{position:relative;padding-top:28px;}
 .dh-why-item::before{content:"";position:absolute;left:0;top:0;right:0;height:1px;background:rgba(28,27,23,.16);}
 .dh-why-item::after{content:"";position:absolute;left:0;top:0;right:0;height:1px;background:var(--rb);transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease);}
 .dh-why-item:hover::after{transform:scaleX(1);}
-.dh-idx{display:block;font-size:12px;letter-spacing:.1em;color:var(--rb);font-variant-numeric:tabular-nums;margin-bottom:clamp(40px,5vw,72px);}
+.dh-idx{display:block;font-size:12px;letter-spacing:.1em;color:var(--rb);font-variant-numeric:tabular-nums;margin-bottom:clamp(24px,3vw,40px);}
 .dh-why-item h3{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(22px,1.75vw,27px);line-height:1.12;letter-spacing:-.015em;margin-bottom:14px;}
 .dh-why-item p{font-size:15px;line-height:1.6;color:var(--tg);}
 
@@ -125,23 +138,25 @@ html.dh-js .dh-words .dh-w{color:rgba(135,152,178,.55);}
 html.dh-js .dh-words .dh-w.on{color:inherit;}
 
 /* ===== 4 · Cómo trabajamos */
-.dh-method{background:var(--cb);color:var(--ws);}
+.dh-method{background:var(--rb);color:var(--ws);}
+.dh-method::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(28,27,23,.18) 0%,rgba(246,247,242,.16) 100%);}
+.dh-method>.dh-wrap{position:relative;}
 .dh-method-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(40px,6vw,120px);align-items:start;}
 .dh-method-side{position:sticky;top:140px;}
 .dh-method-side .dh-h2{margin:clamp(28px,3vw,40px) 0 clamp(28px,3vw,40px);}
-.dh-method-side .dh-lead{color:rgba(246,247,242,.64);margin-bottom:36px;max-width:440px;}
+.dh-method-side .dh-lead{color:rgba(246,247,242,.86);margin-bottom:36px;max-width:440px;}
 .dh-steps{position:relative;padding-left:clamp(28px,3vw,48px);}
-.dh-rail{position:absolute;left:0;top:8px;bottom:8px;width:1px;background:rgba(246,247,242,.14);}
-.dh-rail i{position:absolute;left:0;top:0;width:1px;height:100%;background:var(--rb);transform-origin:top;transform:scaleY(var(--p,0));}
-.dh-step{position:relative;padding:clamp(28px,3.4vw,48px) 0;border-bottom:1px solid rgba(246,247,242,.1);transition:opacity .6s var(--ease);}
+.dh-rail{position:absolute;left:0;top:8px;bottom:8px;width:1px;background:rgba(246,247,242,.28);}
+.dh-rail i{position:absolute;left:0;top:0;width:2px;height:100%;background:var(--ws);transform-origin:top;transform:scaleY(var(--p,0));}
+.dh-step{position:relative;padding:clamp(28px,3.4vw,48px) 0;border-bottom:1px solid rgba(246,247,242,.2);transition:opacity .6s var(--ease);}
 .dh-step:last-child{border-bottom:0;}
-.dh-step::before{content:"";position:absolute;left:calc(-1 * clamp(28px,3vw,48px) - 4px);top:calc(clamp(28px,3.4vw,48px) + .55em);width:9px;height:9px;border-radius:50%;background:var(--cb);box-shadow:inset 0 0 0 1px rgba(246,247,242,.35);transition:background .5s,box-shadow .5s;}
+.dh-step::before{content:none;position:absolute;left:calc(-1 * clamp(28px,3vw,48px) - 4px);top:calc(clamp(28px,3.4vw,48px) + .55em);width:9px;height:9px;border-radius:50%;background:var(--cb);box-shadow:inset 0 0 0 1px rgba(246,247,242,.35);transition:background .5s,box-shadow .5s;}
 .dh-step.on::before{background:var(--rb);box-shadow:0 0 0 6px rgba(25,93,228,.22);}
-html.dh-js .dh-step{opacity:.32;}
+html.dh-js .dh-step{opacity:.45;}
 html.dh-js .dh-step.on{opacity:1;}
-.dh-step-n{font-family:Rinter,Archivo,sans-serif;font-size:14px;color:var(--cs);letter-spacing:.04em;margin-bottom:18px;display:block;}
+.dh-step-n{font-family:Rinter,Archivo,sans-serif;font-size:14px;color:rgba(246,247,242,.7);letter-spacing:.04em;margin-bottom:18px;display:block;}
 .dh-step h3{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(28px,3vw,44px);line-height:1.05;letter-spacing:-.02em;margin-bottom:16px;}
-.dh-step p{font-size:16px;line-height:1.65;color:rgba(246,247,242,.7);max-width:520px;}
+.dh-step p{font-size:16px;line-height:1.65;color:rgba(246,247,242,.86);max-width:520px;}
 
 /* ===== 5 · Portafolio */
 .dh-port{background:var(--ws);}
@@ -158,8 +173,7 @@ html.dh-js .dh-step.on{opacity:1;}
  .dh-sol:hover{color:var(--ws);}
  .dh-sol:hover::before{transform:none;opacity:1;}
  .dh-sol:hover .dh-sol-n,.dh-sol:hover .dh-sol-d{color:rgba(246,247,242,.85);}
- .dh-sol:hover .dh-sol-t{transform:translateX(10px);}
- .dh-sol:hover .dh-sol-a{background:var(--ws);color:var(--rb);box-shadow:none;transform:rotate(-45deg);}
+ .dh-sol:hover .dh-sol-a{background:var(--ws);color:var(--rb);box-shadow:none;}
 }
 .dh-port-more{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(40px,4vw,56px);}
 .dh-port-more p{font-size:15px;color:var(--tg);}
@@ -176,9 +190,8 @@ html.dh-js .dh-step.on{opacity:1;}
 .dh-card h3{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(32px,3.9vw,60px);line-height:1;letter-spacing:-.03em;margin:auto 0 20px;padding-top:48px;}
 .dh-card p{font-size:16px;line-height:1.6;max-width:420px;opacity:.82;margin-bottom:32px;}
 .dh-card .dh-link{align-self:flex-start;}
-.dh-card-art{position:relative;display:flex;align-items:center;justify-content:center;padding:clamp(24px,3vw,48px);}
-.dh-card-art svg{width:min(100%,380px);height:auto;transition:transform 1.2s var(--ease);}
-.dh-card:hover .dh-card-art svg{transform:scale(1.04) rotate(-2deg);}
+.dh-card-art{position:relative;}
+.dh-card-art .dh-img{position:absolute;inset:clamp(10px,1vw,14px);border-radius:clamp(16px,1.8vw,26px);}
 .dh-card-art b{position:absolute;right:clamp(20px,3vw,44px);bottom:clamp(8px,1.6vw,20px);font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(90px,12vw,190px);line-height:1;letter-spacing:-.05em;opacity:.1;}
 .dh-c1{--bg:var(--rb);--fg:var(--ws);}
 .dh-c2{--bg:var(--cb);--fg:var(--ws);}
@@ -192,17 +205,19 @@ html.dh-js .dh-step.on{opacity:1;}
 .dh-care-grid .dh-lead{margin:28px 0 40px;max-width:520px;}
 .dh-care-list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:20px;align-items:center;padding:26px 0;border-top:1px solid rgba(28,27,23,.14);font-size:clamp(17px,1.35vw,20px);line-height:1.4;}
 .dh-care-list li:last-child{border-bottom:1px solid rgba(28,27,23,.14);}
-.dh-care-list li span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(25,93,228,.1);color:var(--rb);transition:background .5s,color .5s,transform .6s var(--ease);}
-.dh-care-list li:hover span{background:var(--rb);color:var(--ws);transform:rotate(90deg);}
+.dh-care-list li span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--rb);color:var(--ws);}
 .dh-care-list svg{width:16px;height:16px;}
 
 /* ===== 8 · Mensaje de la Dirección */
 .dh-quote{background:var(--ws);padding-top:0;}
-.dh-quote-in{border-top:1px solid rgba(28,27,23,.14);padding-top:clamp(64px,8vw,120px);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,9fr);gap:32px clamp(32px,4vw,64px);}
-.dh-quote-mark{font-family:Rinter,Archivo,sans-serif;font-size:clamp(90px,10vw,170px);line-height:.7;color:var(--rb);}
+.dh-quote-in{border-top:1px solid rgba(28,27,23,.14);padding-top:clamp(64px,8vw,120px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px clamp(40px,6vw,110px);align-items:center;}
+.dh-quote-in .dh-img{aspect-ratio:4/5;}
+.dh-quote-mark{display:block;font-family:Rinter,Archivo,sans-serif;font-size:clamp(80px,8vw,130px);line-height:.6;color:var(--rb);margin-bottom:16px;}
 .dh-quote blockquote p{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(28px,3.6vw,56px);line-height:1.14;letter-spacing:-.02em;}
-.dh-quote figcaption{margin-top:40px;display:flex;align-items:center;gap:16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--tg);}
-.dh-quote figcaption::before{content:"";width:40px;height:1px;background:var(--rb);}
+.dh-quote figcaption{margin-top:40px;display:grid;grid-template-columns:40px auto;column-gap:16px;align-items:center;}
+.dh-quote figcaption::before{content:"";width:40px;height:1px;background:var(--rb);grid-row:1/3;}
+.dh-quote figcaption b{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:20px;color:var(--cb);}
+.dh-quote figcaption span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--tg);margin-top:4px;}
 
 /* ===== 10 · Cierre comercial */
 .dh-close-wrap{background:var(--ws);padding-bottom:clamp(8px,1.1vw,16px);}
@@ -222,7 +237,8 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
 
 /* ===== Tablet */
 @media (max-width:1024px){
- .dh-why-grid{grid-template-columns:repeat(2,1fr);gap:48px 32px;}
+ .dh-why-body{grid-template-columns:1fr;}
+ .dh-why-body .dh-img{min-height:0;aspect-ratio:16/10;}
  .dh-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
  .dh-stat:nth-child(3){border-left:0;padding-left:0;}
  .dh-stat:nth-child(n+3){border-top:1px solid rgba(246,247,242,.12);}
@@ -234,14 +250,15 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
 }
 /* ===== Celular */
 @media (max-width:767px){
- .dh-hero-in{padding-top:130px;padding-bottom:32px;}
- .dh-hero-canvas{opacity:.7;}
- .dh-hero-foot{grid-template-columns:1fr;}
- .dh-hero-meta{display:none;}
+ .dh-hero{--logo-h:140px;}
+ .dh-hero .dh-eyebrow::before,.dh-hero .dh-eyebrow::after{display:none;}
+ .dh-hero-in{padding-top:calc(118px + var(--logo-h));padding-bottom:40px;}
+ .dh-scroll{padding-bottom:20px;}
  .dh-btns{flex-direction:column;align-items:stretch;}
  .dh-btn{height:56px;}
  .dh-why-top,.dh-port-head,.dh-ind-head,.dh-care-grid,.dh-quote-in{grid-template-columns:1fr;}
  .dh-why-grid{grid-template-columns:1fr;gap:40px;}
+ .dh-why-body .dh-img{aspect-ratio:4/3;}
  .dh-idx{margin-bottom:20px;}
  .dh-stat{padding:28px 12px 28px 16px;}
  .dh-stat:nth-child(odd){padding-left:0;}
@@ -251,11 +268,10 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
  .dh-sol-a{width:44px;height:44px;}
  .dh-card{top:calc(96px + var(--i) * 12px);}
  .dh-card-in{grid-template-columns:1fr;min-height:0;}
- .dh-card-art{position:absolute;right:-6%;top:56px;width:48%;padding:0;opacity:.35;pointer-events:none;}
- .dh-card-art b{display:none;}
- .dh-card h3{padding-top:120px;}
+ .dh-card-art{order:-1;height:200px;}
+ .dh-card h3{padding-top:32px;}
  .dh-card p{margin-bottom:24px;}
- .dh-quote-mark{line-height:.5;}
+ .dh-quote-in .dh-img{aspect-ratio:1/1;max-width:320px;}
  .dh-close-art{width:110vw;right:-30%;bottom:-6%;opacity:.28;}
 }
 @media (prefers-reduced-motion:reduce){
@@ -307,8 +323,11 @@ function init(){
  var cards=$$('.dh .dh-card');
 
  function clamp(v){return v<0?0:v>1?1:v;}
+ var px=document.querySelector('.dh [data-parallax]'), imgs=$$('.dh [data-img]');
  function frame(){
   var vh=window.innerHeight;
+  if(px){var y=Math.max(0,window.scrollY);if(y<vh*1.2){px.style.transform='translate3d(0,'+(y*.35).toFixed(1)+'px,0)';px.style.opacity=Math.max(0,1-y/(vh*.75)).toFixed(3);}}
+  imgs.forEach(function(bx){var im=bx.querySelector('img');if(!im)return;var r=bx.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/vh;im.style.transform='translate3d(0,'+(p*-7).toFixed(2)+'%,0) scale(1.16)';});
   words.forEach(function(o){var r=o.el.getBoundingClientRect();var p=clamp((vh*.88-r.top)/(r.height+vh*.38));var k=Math.round(p*o.list.length);
    for(var i=0;i<o.list.length;i++)o.list[i].classList.toggle('on',i<k);});
   if(stepsBox){var r=stepsBox.getBoundingClientRect();var p=clamp((vh*.6-r.top)/r.height);if(rail)rail.style.setProperty('--p',p.toFixed(4));
@@ -319,15 +338,6 @@ function init(){
  }
  var ticking=false;function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;frame();});}}
  if(!reduce){window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);frame();}
-
- /* Botones magnéticos */
- if(!reduce&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
-  $$('.dh [data-mag]').forEach(function(b){
-   b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();var x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;
-    b.style.transform='translate('+(x*.18).toFixed(1)+'px,'+(y*.28).toFixed(1)+'px)';});
-   b.addEventListener('mouseleave',function(){b.style.transition='transform .7s cubic-bezier(.22,1,.36,1),color .5s';b.style.transform='';setTimeout(function(){b.style.transition='';},700);});
-  });
- }
 
  hero(reduce);
 }
@@ -342,13 +352,13 @@ function hero(reduce){
  function build(){
   var b=c.getBoundingClientRect(); w=b.width; h=b.height; if(!w||!h)return;
   dpr=Math.min(window.devicePixelRatio||1,2); c.width=Math.round(w*dpr); c.height=Math.round(h*dpr); ctx.setTransform(dpr,0,0,dpr,0,0);
-  mob=w<768; R=mob?1.5:Math.max(1.6,Math.min(2.4,w/700));
-  var size=mob?Math.min(w*.56,300):Math.min(w*.36,h*.55,600), sc=size/248.1, sh=207.64*sc;
-  var cx=mob?w*.66:w*.74, cy=mob?92+sh/2:h*.38, ox=cx-size/2, oy=cy-sh/2;
+  mob=w<768; R=mob?1.3:1.7;
+  var lh=parseFloat(getComputedStyle(c.parentNode).getPropertyValue('--logo-h'))||200, sh=lh, size=sh*248.1/207.64, sc=size/248.1;
+  var cx=w/2, cy=(mob?100:150)+sh/2, ox=cx-size/2, oy=cy-sh/2;
   var off=document.createElement('canvas'); off.width=Math.ceil(size); off.height=Math.ceil(sh);
   var o=off.getContext('2d'); o.scale(sc,sc); P.forEach(function(d){o.fill(new Path2D(d));});
-  var data=o.getImageData(0,0,off.width,off.height).data, step=mob?6.5:Math.max(6.5,size/92), old=parts; parts=[];
-  var src=[[ -.1,.2],[1.1,.15],[.2,1.1],[.95,1.05]];
+  var data=o.getImageData(0,0,off.width,off.height).data, step=mob?4.6:Math.max(4.8,size/58), old=parts; parts=[];
+  var src=[[.05,.15],[.95,.1],[.1,.95],[.9,.9]];
   for(var y=step/2;y<off.height;y+=step)for(var x=step/2;x<off.width;x+=step){
    var jx=x+(Math.random()-.5)*step*.5, jy=y+(Math.random()-.5)*step*.5, ix=Math.min(off.width-1,Math.max(0,jx|0)), iy=Math.min(off.height-1,Math.max(0,jy|0));
    if(data[(iy*off.width+ix)*4+3]<140)continue;
@@ -388,16 +398,14 @@ CHECK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fi
 
 def s_hero():
     return f"""<section class="dh dh-hero" id="inicio" aria-label="Presentación">
-<canvas class="dh-hero-canvas" aria-hidden="true"></canvas><div class="dh-hero-grain" aria-hidden="true"></div>
-<div class="dh-wrap dh-hero-in">
+<canvas class="dh-hero-canvas" aria-hidden="true"></canvas>
+<div class="dh-wrap dh-hero-in" data-parallax>
  <p class="dh-eyebrow" data-r>Premezclas nutricionales y funcionales a la medida</p>
- <h1 class="dh-display dh-hero-h1 dh-lines"><span class="dh-line"><span>Precisión en</span></span><span class="dh-line"><span style="--d:.12s">cada formulación</span></span></h1>
- <div class="dh-hero-foot">
-  <p class="dh-hero-lead" data-r style="--d:.35s">Diseñamos, producimos y acompañamos la aplicación de premezclas de vitaminas, minerales, aminoácidos y enzimas para molinos, panificadoras, fabricantes de alimentos, bebidas y nutrición animal. Tu especificación, tu norma y tu proceso real son el punto de partida.</p>
-  <div class="dh-btns" data-r style="--d:.5s">{btn("Hablar con un especialista técnico", CONTACTO, "light")}{btn("Explorar soluciones", "/soluciones/", "ghost")}</div>
- </div>
+ <h1 class="dh-display dh-hero-h1 dh-lines"><span class="dh-line"><span>Precisión en cada formulación</span></span></h1>
+ <p class="dh-hero-lead" data-r style="--d:.3s">DMV Premixes es una marca especializada en el desarrollo y suministro de premezclas nutricionales personalizadas para las industrias de alimentos, bebidas y nutrición animal.</p>
+ <div class="dh-btns" data-r style="--d:.45s">{btn("Ver soluciones", "/soluciones/", "ghost")}{btn("Consulta una asesoría", CONTACTO, "ghost")}</div>
 </div>
-<div class="dh-wrap dh-hero-meta" data-r style="--d:.7s"><ul><li>Molinos</li><li>Panificación</li><li>Alimentos</li><li>Bebidas</li><li>Nutrición animal</li></ul><span class="dh-scroll">Desliza <span></span></span></div>
+<a class="dh-scroll" href="#respaldo" data-r style="--d:.7s">Scroll<span></span></a>
 </section>"""
 
 def s_trust():
@@ -408,7 +416,7 @@ def s_trust():
              ("NOM<em>-</em>247", "Formulación conforme para harinas de trigo y maíz")]
     cells = "".join(f'<div class="dh-stat" data-r style="--d:{i*.08:.2f}s"><p class="dh-display dh-stat-n">{n}</p><p>{t}</p></div>'
                     for i, (n, t) in enumerate(items))
-    return f'<section class="dh dh-trust" aria-label="Respaldo"><div class="dh-wrap dh-trust-grid">{cells}</div></section>'
+    return f'<section class="dh dh-trust" id="respaldo" aria-label="Respaldo"><div class="dh-wrap dh-trust-grid">{cells}</div></section>'
 
 WHY = [("Formulación a la medida", "Cada premezcla se diseña para tu producto, tu dosis de adición y tu equipo de mezclado. Sin fórmulas genéricas que obligan a ajustar el proceso."),
        ("Cumplimiento normativo", "Diseñamos con la regulación como requisito de origen: NOM-247-SSA1-2008, etiquetado y declaraciones nutrimentales de tu producto final."),
@@ -424,7 +432,7 @@ def s_why():
  <h2 class="dh-display dh-h2" data-words>Un socio técnico que responde por el resultado en tu línea</h2>
  <p class="dh-lead" data-r>Un ingrediente correcto puede fallar si se dosifica mal, se mezcla de forma desigual o no se adapta a tu proceso. Por eso no solo entregamos una premezcla: entendemos tu especificación, formulamos contigo, controlamos cada lote y acompañamos a tu equipo hasta que el resultado es consistente.</p>
 </div>
-<div class="dh-why-grid">{items}</div>
+<div class="dh-why-body">{photo("dmv-inicio-por-que.jpg", "Especialista de DMV Premixes revisando una formulación en laboratorio", "Laboratorio / formulación")}<div class="dh-why-grid">{items}</div></div>
 </div></section>"""
 
 STEPS = [("Diagnóstico", "Revisamos tu especificación, norma aplicable, proceso, punto de adición y problemas actuales."),
@@ -439,7 +447,7 @@ def s_method():
  <p class="dh-eyebrow" data-r><i>02</i>Cómo trabajamos</p>
  <h2 class="dh-display dh-h2" data-r>Del requerimiento técnico al lote conforme</h2>
  <p class="dh-lead" data-r>Un método de cuatro pasos para que la fórmula funcione en tu línea, no solo en el papel.</p>
- <div data-r>{btn("Conocer el proceso de desarrollo", "/desarrollo-a-la-medida/", "dark-ghost")}</div>
+ <div data-r>{btn("Conocer el proceso de desarrollo", "/desarrollo-a-la-medida/", "light")}</div>
 </div>
 <div class="dh-steps"><span class="dh-rail" aria-hidden="true"><i></i></span><ol>{steps}</ol></div>
 </div></section>"""
@@ -473,8 +481,8 @@ def s_ind():
     cards = "".join(
         f'<article class="dh-card" style="--i:{i}"><div class="dh-card-in dh-c{i+1}">'
         f'<div class="dh-card-txt"><div class="dh-card-top"><span>Industria</span><span>0{i+1} / 05</span></div>'
-        f'<h3>{t}</h3><p>{d}</p><a class="dh-link" href="/industrias/{u}/">Ver la industria {ARROW}</a></div>'
-        f'<div class="dh-card-art">{symbol_svg(f"dh-sym-{i}", col)}</div></div></article>'
+        f'<h3>{t}</h3><p>{d}</p><a class="dh-link" href="/industrias/{u}/"><span class="dh-arw">{ARROW}</span>Ver la industria</a></div>'
+        f'<div class="dh-card-art">{photo(f"dmv-industria-{u}.jpg", t, t)}</div></div></article>'
         for i, (t, d, u, col) in enumerate(INDS))
     return f"""<section class="dh dh-sec dh-ind dh-inset" id="industrias"><div class="dh-wrap">
 <p class="dh-eyebrow" data-r><i>04</i>Industrias</p>
@@ -489,7 +497,7 @@ CARE = ["Capacitación en planta para producción y calidad",
         "Atención de desviaciones con análisis de causa y plan de acción"]
 
 def s_care():
-    lis = "".join(f'<li data-r style="--d:{i*.08:.2f}s"><span>{CHECK}</span>{t}</li>' for i, t in enumerate(CARE))
+    lis = "".join(f'<li data-r style="--d:{i*.08:.2f}s"><span>{ARROW}</span>{t}</li>' for i, t in enumerate(CARE))
     return f"""<section class="dh dh-sec dh-care" id="acompanamiento"><div class="dh-wrap">
 <p class="dh-eyebrow" data-r><i>05</i>Acompañamiento técnico</p>
 <div class="dh-care-grid">
@@ -500,10 +508,10 @@ def s_care():
 </div></div></section>"""
 
 def s_quote():
-    return """<section class="dh dh-sec dh-quote" aria-label="Mensaje de la Dirección"><div class="dh-wrap"><div class="dh-quote-in">
-<span class="dh-quote-mark" aria-hidden="true">«</span>
-<figure><blockquote><p data-words>Construimos relaciones de largo plazo, acompañando a nuestros clientes en la selección, aplicación y seguimiento de las soluciones que forman parte de sus procesos.</p></blockquote>
-<figcaption data-r>Dirección General · DMV Premixes</figcaption></figure>
+    return f"""<section class="dh dh-sec dh-quote" aria-label="Mensaje de la Dirección"><div class="dh-wrap"><div class="dh-quote-in">
+{photo("dmv-juan-pablo-maya.jpg", "Juan Pablo Maya, Dirección General de DMV Premixes", "Juan Pablo Maya")}
+<figure><span class="dh-quote-mark" aria-hidden="true">«</span><blockquote><p data-words>Construimos relaciones de largo plazo, acompañando a nuestros clientes en la selección, aplicación y seguimiento de las soluciones que forman parte de sus procesos.</p></blockquote>
+<figcaption data-r><b>Juan Pablo Maya</b><span>Dirección General · DMV Premixes</span></figcaption></figure>
 </div></div></section>"""
 
 def s_close():

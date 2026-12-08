@@ -4,7 +4,7 @@ Archivo: `elementor/plantillas/12-inicio.json` (también en Archivos del proyect
 Vista previa con animaciones: `prototipo/inicio-v2.html`.
 
 ## Qué trae (orden del informe, cap. 8)
-1. **Hero** azul: partículas que se mezclan y forman el símbolo DMV (reaccionan al cursor), H1 «Precisión en cada formulación», 2 botones.
+1. **Hero** con la estética original (azul con degradado, centrado). El logo se forma con partículas; se agrega «Premezclas nutricionales y funcionales a la medida» y «Scroll» con parallax.
 2. **Franja de confianza** (sustituye la franja de logos de ejemplo): 30+ años · FSSC 22000 · Kosher/Halal · NOM-247.
 3. **Por qué DMV**: el título se revela palabra por palabra (Color Swipe Reveal) + 4 diferenciadores.
 4. **Cómo trabajamos**: 4 pasos con línea de progreso al hacer scroll.
@@ -15,6 +15,21 @@ Vista previa con animaciones: `prototipo/inicio-v2.html`.
 9. **Cierre comercial**: Iniciar un proyecto + WhatsApp.
 
 El newsletter ya está en el footer, por eso no se repite. *Recursos destacados* queda para cuando exista la página de Recursos.
+
+## Fotos (súbelas a Medios con estos nombres EXACTOS)
+La plantilla ya apunta a estos archivos. Mientras no existan, se ve un degradado azul con la etiqueta «Foto · …»; en cuanto los subes, aparecen solos (sin tocar Elementor).
+
+| Archivo | Dónde | Sugerencia de búsqueda (Unsplash / Pexels, licencia libre) |
+|---|---|---|
+| `dmv-inicio-por-que.jpg` | Por qué DMV (vertical 4:5) | "food lab technician", "laboratory powder scale" |
+| `dmv-industria-molinos.jpg` | Industrias 01 | "flour mill", "wheat flour industrial" |
+| `dmv-industria-panificacion.jpg` | Industrias 02 | "industrial bakery bread production" |
+| `dmv-industria-alimentos.jpg` | Industrias 03 | "food processing factory" |
+| `dmv-industria-bebidas.jpg` | Industrias 04 | "beverage bottling line" |
+| `dmv-industria-nutricion-animal.jpg` | Industrias 05 | "animal feed pellets", "livestock farm" |
+| `dmv-juan-pablo-maya.jpg` | Mensaje de la Dirección (vertical 4:5) | Foto real de Juan Pablo Maya |
+
+Tamaño recomendado: 1600 px de ancho, JPG calidad 75–80 (menos de 350 KB). Si WordPress agrega «-1» al nombre (porque ya existía), bórralo y vuelve a subirlo.
 
 ## Instalación (10 min)
 1. **Respaldo:** Páginas → Inicio → *Editar con Elementor* → flecha junto a *Publicar* → **Guardar como plantilla** → «Inicio anterior (respaldo)».
@@ -33,7 +48,6 @@ Cada sección es un contenedor con un widget **HTML**. Abre el widget y cambia e
 - **FSSC 22000** vigente a nombre de DMV Premixes.
 - **Kosher · Halal**: alcance por producto.
 - «Control lote por lote»: alcance del control analítico.
-- Firma de la cita: «Dirección General · DMV Premixes» (¿nombre de la persona?).
 
 Si algún dato no se puede afirmar, cámbialo en el widget HTML «2 · Franja de confianza» o quita ese bloque.
 
