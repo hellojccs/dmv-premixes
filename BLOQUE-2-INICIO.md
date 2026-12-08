@@ -27,9 +27,17 @@ La plantilla ya apunta a estos archivos. Mientras no existan, se ve un degradado
 | `dmv-industria-alimentos.jpg` | Industrias 03 | "food processing factory" |
 | `dmv-industria-bebidas.jpg` | Industrias 04 | "beverage bottling line" |
 | `dmv-industria-nutricion-animal.jpg` | Industrias 05 | "animal feed pellets", "livestock farm" |
-| `dmv-juan-pablo-maya.jpg` | Mensaje de la Dirección (vertical 4:5) | Foto real de Juan Pablo Maya |
+| `dmv-juan-pablo-maya.jpg` | Mensaje de la Dirección (avatar circular, cuadrada 600×600) | Foto real de Juan Pablo Maya |
 
 Tamaño recomendado: 1600 px de ancho, JPG calidad 75–80 (menos de 350 KB). Si WordPress agrega «-1» al nombre (porque ya existía), bórralo y vuelve a subirlo.
+
+## Header (no cambia nada, solo más aire en el hover)
+El header y el footer del sitio NO se tocan con esta plantilla. Único ajuste opcional:
+Plantillas → Theme Builder → Header → barra izquierda (contenedor del logo y menú) → Avanzado → CSS personalizado → agrega al final:
+
+```
+selector .elementor-nav-menu--main > ul > li{margin:0 4px;}
+```
 
 ## Instalación (10 min)
 1. **Respaldo:** Páginas → Inicio → *Editar con Elementor* → flecha junto a *Publicar* → **Guardar como plantilla** → «Inicio anterior (respaldo)».
