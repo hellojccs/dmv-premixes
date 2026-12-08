@@ -56,8 +56,8 @@ CSS = r"""
 .dh-h2{font-size:48px;line-height:1.12;letter-spacing:-.5px;color:var(--rb);text-wrap:balance;}
 .dh-method .dh-h2,.dh-close .dh-h2{color:var(--ws);}
 .dh-lead{font-size:16px;line-height:1.6;color:var(--tg);}
-.dh-sec{padding:clamp(72px,8vw,120px) 0;position:relative;}
-.dh-inset{margin:0 clamp(8px,1.1vw,16px);border-radius:clamp(22px,2.6vw,40px);overflow:clip;}
+.dh-sec{padding:clamp(104px,12vw,176px) 0;position:relative;}
+.dh-inset{margin:clamp(24px,3vw,48px) clamp(8px,1.1vw,16px);border-radius:clamp(22px,2.6vw,40px);overflow:clip;}
 
 /* Botones */
 .dh-btn{position:relative;display:inline-flex;align-items:center;justify-content:space-between;gap:16px;height:52px;padding:0 6px 0 24px;border-radius:999px;font:400 14px/1 Archivo,sans-serif;overflow:hidden;isolation:isolate;transition:color .5s var(--ease),box-shadow .5s var(--ease);white-space:nowrap;}
@@ -122,8 +122,8 @@ CSS = r"""
 
 /* ===== 3 · Por qué DMV */
 .dh-why{background:var(--ws);}
-.dh-why-top{display:block;text-align:center;max-width:900px;margin:0 auto 56px;}
-.dh-why-top .dh-lead,.dh-port-head .dh-lead,.dh-ind-head .dh-lead{margin-top:20px;}
+.dh-why-top{display:block;text-align:center;max-width:900px;margin:0 auto clamp(64px,7vw,104px);}
+.dh-why-top .dh-lead,.dh-port-head .dh-lead,.dh-ind-head .dh-lead{margin-top:28px;}
 .dh-why-body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(40px,6vw,110px);align-items:stretch;}
 .dh-why-body .dh-img{min-height:520px;}
 .dh-why-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,4vw,64px) clamp(24px,3vw,48px);align-content:center;}
@@ -144,7 +144,7 @@ html.dh-js .dh-words .dh-w:not(.on){color:var(--dh-t) !important;filter:blur(1.2
 .dh-method>.dh-wrap{position:relative;}
 .dh-method-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(40px,6vw,120px);align-items:start;}
 .dh-method-side{position:sticky;top:140px;}
-.dh-method-side .dh-h2{margin:0 0 20px;}
+.dh-method-side .dh-h2{margin:0 0 28px;}
 .dh-method-side .dh-lead{color:rgba(246,247,242,.64);margin-bottom:36px;max-width:440px;}
 .dh-steps{position:relative;padding-left:clamp(28px,3vw,48px);}
 .dh-rail{position:absolute;left:0;top:8px;bottom:8px;width:1px;background:rgba(246,247,242,.14);}
@@ -161,7 +161,7 @@ html.dh-js .dh-step.on{opacity:1;}
 
 /* ===== 5 · Portafolio */
 .dh-port{background:var(--ws);}
-.dh-port-head{display:block;text-align:center;max-width:900px;margin:0 auto 56px;}
+.dh-port-head{display:block;text-align:center;max-width:900px;margin:0 auto clamp(64px,7vw,104px);}
 .dh-sols{border-top:1px solid rgba(28,27,23,.16);}
 .dh-sol{position:relative;display:grid;grid-template-columns:72px minmax(0,1.25fr) minmax(0,1fr) 52px;align-items:center;gap:24px;padding:clamp(26px,2.6vw,38px) 0;border-bottom:1px solid rgba(28,27,23,.16);isolation:isolate;transition:color .5s var(--ease),padding .6s var(--ease);}
 .dh-sol::before{content:"";position:absolute;inset:-1px calc(-1 * clamp(12px,1.6vw,24px));border-radius:18px;background:var(--rb);transform:scaleY(0);transform-origin:bottom;opacity:0;transition:transform .6s var(--ease),opacity .4s;z-index:-1;}
@@ -176,14 +176,14 @@ html.dh-js .dh-step.on{opacity:1;}
  .dh-sol:hover .dh-sol-n,.dh-sol:hover .dh-sol-d{color:rgba(246,247,242,.85);}
  .dh-sol:hover .dh-sol-a{background:var(--ws);color:var(--rb);box-shadow:none;}
 }
-.dh-port-more{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(40px,4vw,56px);}
+.dh-port-more{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(48px,5vw,72px);}
 .dh-port-more p{font-size:15px;color:var(--tg);}
 
 /* ===== 6 · Industrias (tarjetas apiladas, esencia DMV) */
 .dh-ind{background:var(--sg);}
-.dh-ind-head{display:block;text-align:center;max-width:900px;margin:0 auto 56px;}
+.dh-ind-head{display:block;text-align:center;max-width:900px;margin:0 auto clamp(64px,7vw,104px);}
 .dh-cards{position:relative;}
-.dh-card{position:sticky;top:calc(120px + var(--i) * 18px);margin-bottom:clamp(20px,3vw,40px);}
+.dh-card{position:sticky;top:calc(120px + var(--i) * 18px);margin-bottom:clamp(32px,4vw,64px);}
 .dh-card:last-child{margin-bottom:0;}
 .dh-card-in{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(560px,calc(100vh - 220px));border-radius:clamp(22px,2.4vw,36px);overflow:hidden;background:var(--bg);color:var(--fg);transform-origin:50% 0;transform:scale(var(--s,1));filter:brightness(var(--b,1));will-change:transform;box-shadow:0 1px 0 rgba(28,27,23,.04),0 30px 60px -30px rgba(28,27,23,.25);}
 .dh-card-txt{display:flex;flex-direction:column;padding:clamp(28px,3.6vw,56px);}
@@ -203,7 +203,7 @@ html.dh-js .dh-step.on{opacity:1;}
 /* ===== 7 · Acompañamiento técnico */
 .dh-care{background:var(--ws);}
 .dh-care-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px clamp(40px,7vw,128px);align-items:start;}
-.dh-care-grid .dh-lead{margin:20px 0 36px;max-width:520px;}
+.dh-care-grid .dh-lead{margin:28px 0 40px;max-width:520px;}
 .dh-care-list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:20px;align-items:center;padding:22px 0;border-top:1px solid rgba(28,27,23,.14);font-size:16px;line-height:1.4;}
 .dh-care-list li:last-child{border-bottom:1px solid rgba(28,27,23,.14);}
 .dh-care-list li span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--rb);color:var(--ws);}
@@ -211,7 +211,7 @@ html.dh-js .dh-step.on{opacity:1;}
 
 /* ===== 8 · Mensaje de la Dirección (tarjeta como la versión original) */
 .dh-quote{background:var(--ws);padding-top:0;}
-.dh-quote.dh-sec{padding-bottom:clamp(72px,8vw,120px);}
+.dh-quote.dh-sec{padding-bottom:clamp(104px,12vw,176px);}
 .dh-quote-card{max-width:1040px;margin:0 auto;background:#FFFFFF;border:1px solid var(--sg);border-radius:clamp(22px,2.4vw,32px);padding:clamp(32px,5vw,72px);}
 .dh-quote-mark{display:block;font-family:Rinter,Archivo,sans-serif;font-size:clamp(72px,7vw,110px);line-height:.6;color:var(--rb);margin-bottom:8px;}
 .dh-quote blockquote p{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2;letter-spacing:-.02em;color:var(--cb);}
