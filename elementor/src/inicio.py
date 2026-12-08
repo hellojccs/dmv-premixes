@@ -531,7 +531,7 @@ def s_frase():
 <p class="dh-display dh-frase-t" data-words>En <span style="color:#1C1B17">DMV Premixes</span> combinamos conocimiento técnico, experiencia y atención cercana para desarrollar premezclas e ingredientes.</p>
 </div></section>"""
 
-SECTIONS = [("1 · Hero", s_hero), ("2 · Franja de confianza", s_trust), ("3 · Frase (Color Swipe Reveal)", s_frase), ("3 · Por qué DMV", s_why),
+SECTIONS = [("1 · Hero", s_hero), ("2 · Franja de confianza", s_trust), ("3 · Por qué DMV", s_why),
             ("4 · Cómo trabajamos", s_method), ("5 · Soluciones", s_port), ("6 · Industrias", s_ind),
             ("7 · Acompañamiento técnico", s_care), ("8 · Mensaje de la Dirección", s_quote)]
 
