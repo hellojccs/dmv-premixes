@@ -567,10 +567,13 @@ selector .elementor-select-wrapper select{min-height:48px;padding:12px 18px;bord
 selector textarea.elementor-field{min-height:140px;}
 selector .elementor-field::placeholder{color:#8798B2;opacity:1;}
 selector .elementor-field:focus, selector select:focus{border-color:#195DE4 !important;box-shadow:0 0 0 3px rgba(25,93,228,.15);outline:none;}
-selector .elementor-field-type-acceptance > .elementor-field-label{display:none;}
-selector .elementor-field-type-acceptance .elementor-field-option{display:flex;align-items:flex-start;gap:10px;}
-selector .elementor-field-type-acceptance .elementor-field-option input{margin:3px 0 0;flex:none;width:18px;height:18px;accent-color:#195DE4;}
-selector .elementor-field-type-acceptance .elementor-field-option label{font-size:14px;line-height:1.5;color:#5A5154;margin:0;}
+selector .elementor-field-type-acceptance > .elementor-field-label{display:none !important;}
+selector .elementor-field-type-acceptance .elementor-field-subgroup{display:block;}
+selector .elementor-field-type-acceptance .elementor-field-option{display:flex !important;align-items:center;gap:10px;}
+selector .elementor-field-type-acceptance .elementor-field-option input{margin:0 !important;flex:none;width:18px;height:18px;accent-color:#195DE4;}
+selector .elementor-field-type-acceptance .elementor-field-option label{display:inline !important;font-size:14px;line-height:1.5;color:#5A5154;margin:0 !important;padding:0 !important;}
+selector .elementor-field-group-privacidad .elementor-field-option label::after{content:" *";color:#195DE4;}
+@media(min-width:768px){selector .elementor-field-group-privacidad, selector .elementor-field-group-boletin{width:auto !important;flex:0 0 auto !important;max-width:none;margin-right:28px;}}
 selector .elementor-field-type-acceptance a{color:#195DE4;text-decoration:underline;}
 selector .elementor-field-type-upload input{padding:10px 0;border:0;}
 selector .elementor-message{font-size:15px;line-height:1.6;}
@@ -598,7 +601,7 @@ def contacto():
             field("archivo", "upload", "Adjuntar especificación o ficha (opcional, PDF o Excel, máx. 10 MB)",
                   file_sizes="10", file_types="pdf,xls,xlsx,csv"),
             field("privacidad", "acceptance", "Aviso de Privacidad", req=True,
-                  acceptance_text='Acepto el <a href="/aviso-de-privacidad/" target="_blank">Aviso de Privacidad</a>. *'),
+                  acceptance_text='Acepto el <a href="/aviso-de-privacidad/" target="_blank">Aviso de Privacidad</a>.'),
             field("boletin", "acceptance", "Boletín",
                   acceptance_text="Deseo recibir el boletín técnico (opcional)."),
         ],
