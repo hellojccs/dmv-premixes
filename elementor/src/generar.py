@@ -611,6 +611,7 @@ def contacto():
         "email_to": "contacto@dmvpremixes.com",
         "email_subject": "Nueva solicitud desde el sitio: [field id=\"motivo\"] · [field id=\"empresa\"]",
         "email_content": "[all-fields]",
+        "email_from": "contacto@dmvpremixes.com",
         "email_from_name": "Sitio DMV Premixes",
         "email_reply_to": "correo",
         "email_content_type": "html",
