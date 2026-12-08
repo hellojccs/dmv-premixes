@@ -57,3 +57,10 @@ publicado cuando termines los pasos 1 a 4 (quitar el carrito puede corregir part
 
 ## Para cerrar el bloque
 Abre el sitio en una ventana de incógnito y revisa que no quede ningún "#", logo ficticio, "Nombre Apellido" ni "Hello world!".
+
+## Envío de correos (resuelto el 8 dic 2026)
+- El hosting de GoDaddy bloquea SMTP saliente (puertos 25/587), así que el formulario envía con **Brevo** (API por HTTPS) vía **WP Mail SMTP**.
+- Dominio `dmvpremixes.com` autenticado en Brevo (registros DNS automáticos en GoDaddy).
+- Clave API "WordPress": acceso restringido a *Emails transaccionales*. **Caduca el 8 dic 2027 o tras 90 días sin uso**:
+  manda una prueba mensual desde *WP Mail SMTP → Herramientas → Prueba de correo* y renueva la clave antes de que venza.
+- Plan gratuito de Brevo: 300 correos al día.
