@@ -849,6 +849,114 @@ def pagina_calidad():
                 [button("Solicitar documentación", CTA_CONTACTO), ghost_button("Escribir por WhatsApp", WHATSAPP)]),
     ]
 
+# ------------------------------------------------------------------ BLOQUE 5: SOLUCIONES E INDUSTRIAS
+import json as _json
+
+def list_card(title, items, bg="#FFFFFF"):
+    return container({"_title": f"Lista: {title}", "content_width": "full", "flex_direction": "column",
+                      "custom_css": "selector{--width:calc(50% - 10px);width:calc(50% - 10px);flex:none;}@media(max-width:767px){selector{--width:100%;width:100%;}}",
+                      "padding": box(32, 30, 32, 30), "padding_mobile": box(24, 20, 24, 20),
+                      "background_background": "classic", "background_color": bg, "border_radius": radius(20)}, [
+        widget("heading", {"title": title, "header_size": "h2", "title_color": CB, "_margin": box(0, 0, 4, 0),
+                           **typo("typography", "Rinter", 26, 22, 1.2)}),
+        checklist(items)], inner=True)
+
+def link_card(title, text, url, cols=3):
+    c = card(title, text, cols=cols, bg="#FFFFFF")
+    c["elements"].append(widget("heading", {"title": f'<a href="{url}">Conocer más →</a>', "header_size": "div",
+                                            "title_color": RB, "_margin": box(18, 0, 0, 0),
+                                            "custom_css": "selector a{color:#195DE4;}selector a:hover{text-decoration:underline;}",
+                                            **typo("typography", "Archivo", 14, None, 1.4)}))
+    c["settings"]["custom_css"] += "selector{transition:box-shadow .25s;}selector:hover{box-shadow:0 20px 48px rgba(28,27,23,.10);}"
+    return c
+
+def pagina_detalle(pg):
+    secs = pg["sections"]; last = secs[-1]; body = secs[:-1]
+    out = [section("Encabezado", "encabezado", page_header(pg["eyebrow"], pg["h1"], pg["intro"]) +
+                   [buttons(button(last["cta"][0], CTA_CONTACTO), mt=32)], extra=HEAD)]
+    lists = [s for s in body if s["bullets"]]
+    texts = [s for s in body if not s["bullets"] and s["text"]]
+    # Listas en pares de tarjetas sobre fondo Sand Grey
+    if lists:
+        out.append(section("Detalle", "detalle", [row("Listas", [list_card(s["h2"], s["bullets"]) for s in lists], mt=0)],
+                           extra=BODY(background_color=SG, border_radius=radius(28), margin=box(0, 24, 0, 24),
+                                      margin_mobile=box(0, 12, 0, 12))))
+    for s in texts:
+        out.append(section(s["h2"], "proceso", [two_col(s["h2"], [h2(s["h2"])], [para(s["text"], width=640)])], extra=BODY()))
+    out.append(closing(last["h2"], last["text"] or "Cuéntanos tu caso y un especialista técnico te propondrá el siguiente paso.",
+                       [button(last["cta"][0], CTA_CONTACTO), ghost_button("Escribir por WhatsApp", WHATSAPP)]))
+    return out
+
+SOL_LINEAS = [("Premezclas nutricionales", "Una sola adición, homogénea y conforme a tu especificación.", "premezclas-nutricionales"),
+              ("Fortificación de harinas", "Cumplimiento de la NOM-247-SSA1-2008 con control de homogeneidad.", "fortificacion-de-harinas"),
+              ("Vitaminas y minerales", "Fuentes seleccionadas por estabilidad, biodisponibilidad y compatibilidad.", "vitaminas-y-minerales"),
+              ("Aminoácidos", "Balance proteico en nutrición animal y fortificación de alimentos.", "aminoacidos"),
+              ("Enzimas y mejorantes", "Desempeño de masa, volumen y vida de anaquel.", "enzimas-y-mejorantes"),
+              ("The Fermenters", "Enzimas para harinas enfocadas en fermentación.", "the-fermenters"),
+              ("Aditivos e ingredientes funcionales", "Ingredientes elegidos por su función en tu aplicación.", "aditivos-e-ingredientes-funcionales"),
+              ("Desinfección y tratamiento de agua", "Agua de proceso y sanitización dentro de tu programa de inocuidad.", "desinfeccion-y-tratamiento-de-agua"),
+              ("Capacitación técnica", "Formación para producción y calidad sobre uso correcto de ingredientes.", "capacitacion-tecnica")]
+SOL_NECESIDAD = [("Cumplir la NOM-247 en mi harina", "fortificacion-de-harinas", "Fortificación de harinas"),
+                 ("Agregar vitaminas y minerales a mi producto", "premezclas-nutricionales", "Premezclas nutricionales"),
+                 ("Mejorar volumen, tolerancia o frescura del pan", "enzimas-y-mejorantes", "Enzimas y mejorantes"),
+                 ("Ajustar textura, estabilidad o conservación", "aditivos-e-ingredientes-funcionales", "Aditivos e ingredientes funcionales"),
+                 ("Formular alimento balanceado", "../industrias/nutricion-animal", "Nutrición animal"),
+                 ("Controlar la calidad microbiológica del agua", "desinfeccion-y-tratamiento-de-agua", "Desinfección y tratamiento de agua")]
+IND = [("Molinos de trigo y maíz", "Fortificación conforme a norma y harina consistente.", "molinos"),
+       ("Panificación industrial", "Masa predecible, volumen y frescura.", "panificacion"),
+       ("Alimentos procesados", "Fortificación y funcionalidad sin afectar el producto.", "alimentos"),
+       ("Bebidas", "Nutrientes estables y fáciles de dispersar.", "bebidas"),
+       ("Nutrición animal", "Premezclas a la medida por especie y etapa.", "nutricion-animal")]
+
+def pagina_soluciones():
+    nec = widget("icon-list", {
+        "view": "traditional",
+        "icon_list": [{"_id": rid("li"), "text": f"{q} <span style=\"color:#195DE4\">→ {a}</span>",
+                       "selected_icon": {"value": "fas fa-arrow-right", "library": "fa-solid"},
+                       "link": {"url": f"/soluciones/{u}/".replace("/soluciones/../", "/"), "is_external": "", "nofollow": "", "custom_attributes": ""}}
+                      for q, u, a in SOL_NECESIDAD],
+        "space_between": px(18), "icon_color": RB, "icon_size": px(13), "text_indent": px(12), "text_color": CB,
+        "divider": "yes", "divider_color": "rgba(28,27,23,0.10)",
+        **typo("icon_typography", "Archivo", 17, 15, 1.5), "_margin": box(8, 0, 0, 0)})
+    return [
+        section("Encabezado", "encabezado", page_header("Soluciones", "Premezclas e ingredientes funcionales para cada etapa de tu proceso",
+                "Elige por lo que necesitas lograr: cumplir una norma, fortificar un producto, mejorar el desempeño de tu masa o asegurar la inocuidad de tu agua de proceso."), extra=HEAD),
+        section("Por necesidad", "necesidad", [two_col("Necesidad", [h2("¿Qué necesitas resolver?")], [nec])], extra=BODY(padding=box(0, 24, 72, 24))),
+        section("Líneas", "lineas", [h2("Líneas de solución"), row("Tarjetas", [link_card(t, d, f"/soluciones/{u}/") for t, d, u in SOL_LINEAS])],
+                extra=BODY(background_color=SG, border_radius=radius(28), margin=box(0, 24, 0, 24), margin_mobile=box(0, 12, 0, 12))),
+        closing("¿No encuentras exactamente lo que buscas?", "La mayoría de nuestros proyectos empieza con una necesidad que no está en un catálogo. Cuéntanos tu caso.",
+                [button("Solicitar desarrollo a la medida", "/desarrollo-a-la-medida/"), ghost_button("Hablar con un especialista", CTA_CONTACTO)]),
+    ]
+
+def pagina_industrias():
+    return [
+        section("Encabezado", "encabezado", page_header("Industrias", "Soluciones pensadas para los retos de tu industria",
+                "Un molino, una panificadora y una planta de alimento balanceado tienen problemas distintos. Por eso trabajamos con conocimiento específico de cada proceso."), extra=HEAD),
+        section("Industrias", "industrias", [row("Tarjetas", [link_card(t, d, f"/industrias/{u}/") for t, d, u in IND], mt=0)],
+                extra=BODY(background_color=SG, border_radius=radius(28), margin=box(0, 24, 0, 24), margin_mobile=box(0, 12, 0, 12))),
+        closing("¿Tu industria no aparece aquí?", "Escríbenos: muchas de nuestras soluciones se adaptan a otras aplicaciones.",
+                [button("Hablar con un especialista", CTA_CONTACTO), ghost_button("Escribir por WhatsApp", WHATSAPP)]),
+    ]
+
+def generar_soluciones_industrias():
+    import zipfile
+    pages = _json.loads((TEXTOS / "soluciones-industrias.json").read_text())
+    out = OUT / "soluciones-industrias"; out.mkdir(parents=True, exist_ok=True)
+    files = []
+    def put(name, title, content):
+        tpl = {"content": content, "page_settings": {}, "version": "0.4", "title": title, "type": "page"}
+        (out / name).write_text(_json.dumps(tpl, ensure_ascii=False, indent=2)); files.append(name)
+    put("20-soluciones.json", "DMV - Soluciones (general)", pagina_soluciones())
+    put("30-industrias.json", "DMV - Industrias (general)", pagina_industrias())
+    for i, pg in enumerate(pages):
+        slug = pg["url"].strip("/").split("/")[-1]
+        pre = "2" if pg["url"].startswith("/soluciones/") else "3"
+        name = pg["eyebrow"].replace("Soluciones · ", "Solución - ").replace("Industrias · ", "Industria - ")
+        put(f"{pre}{i:01d}-{slug}.json" if False else f"{pre}-{slug}.json", f"DMV - {name}", pagina_detalle(pg))
+    with zipfile.ZipFile(OUT / "soluciones-industrias.zip", "w", zipfile.ZIP_DEFLATED) as z:
+        for f in files: z.write(out / f, f)
+    print("OK soluciones-industrias.zip", len(files))
+
 if __name__ == "__main__":
     save("01-hero.json", "DMV - Hero", "container", hero())
     save("02-header.json", "DMV - Header", "header", header())
@@ -860,6 +968,7 @@ if __name__ == "__main__":
     save("09-pagina-nosotros.json", "DMV - Página Nosotros", "page", pagina_nosotros())
     save("10-pagina-calidad.json", "DMV - Página Calidad e inocuidad", "page", pagina_calidad())
     save("11-pagina-desarrollo.json", "DMV - Página Desarrollo a la medida", "page", pagina_desarrollo())
+    generar_soluciones_industrias()
     # Fragmento suelto: código de la franja de logos para pegar en un widget HTML
     frag = ROOT / "elementor/fragmentos"; frag.mkdir(parents=True, exist_ok=True)
     (frag / "franja-logos.html").write_text(marquee_html() + "\n")
