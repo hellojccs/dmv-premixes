@@ -58,7 +58,17 @@ selector .elementor-nav-menu__container.elementor-nav-menu--dropdown{position:ab
 @media (min-width:768px){
   body.dmv-scrolled selector .elementor-nav-menu--main{display:none;}
   body.dmv-scrolled selector .elementor-menu-toggle{display:flex;}
-  body.dmv-scrolled selector .elementor-nav-menu--dropdown{display:block;}
+  body.dmv-scrolled selector .elementor-nav-menu__container.elementor-nav-menu--dropdown{display:block;}
   body.dmv-scrolled selector .elementor-menu-toggle:not(.elementor-active) .elementor-menu-toggle__icon--open{display:none;}
   body.dmv-scrolled selector .elementor-menu-toggle:not(.elementor-active)::before{content:"";display:block;width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F6F7F2'%3E%3Ccircle cx='12' cy='5' r='1.8'/%3E%3Ccircle cx='12' cy='12' r='1.8'/%3E%3Ccircle cx='12' cy='19' r='1.8'/%3E%3C/svg%3E") center/contain no-repeat;}
+}
+
+/* Pantallas medianas (768–1199 px): el menú completo no cabe junto a los botones de la derecha.
+   Se muestra el botón ⋮ desde arriba, igual que al hacer scroll. Los submenús quedan cerrados hasta tocarlos. */
+@media (min-width:768px) and (max-width:1199px){
+  selector .elementor-nav-menu--main{display:none !important;}
+  selector .elementor-menu-toggle{display:flex !important;}
+  selector .elementor-nav-menu__container.elementor-nav-menu--dropdown{display:block !important;}
+  selector .elementor-menu-toggle:not(.elementor-active) .elementor-menu-toggle__icon--open{display:none !important;}
+  selector .elementor-menu-toggle:not(.elementor-active)::before{content:"";display:block;width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F6F7F2'%3E%3Ccircle cx='12' cy='5' r='1.8'/%3E%3Ccircle cx='12' cy='12' r='1.8'/%3E%3Ccircle cx='12' cy='19' r='1.8'/%3E%3C/svg%3E") center/contain no-repeat;}
 }
