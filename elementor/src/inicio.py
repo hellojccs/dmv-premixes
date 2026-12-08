@@ -122,7 +122,7 @@ CSS = r"""
 
 /* ===== 3 · Por qué DMV */
 .dh-why{background:var(--ws);}
-.dh-why-top{display:block;text-align:center;max-width:900px;margin:48px auto 56px;}
+.dh-why-top{display:block;text-align:center;max-width:900px;margin:0 auto 56px;}
 .dh-why-top .dh-lead,.dh-port-head .dh-lead,.dh-ind-head .dh-lead{margin-top:20px;}
 .dh-why-body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(40px,6vw,110px);align-items:stretch;}
 .dh-why-body .dh-img{min-height:520px;}
@@ -144,7 +144,7 @@ html.dh-js .dh-words .dh-w:not(.on){color:var(--dh-t) !important;filter:blur(1.2
 .dh-method>.dh-wrap{position:relative;}
 .dh-method-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(40px,6vw,120px);align-items:start;}
 .dh-method-side{position:sticky;top:140px;}
-.dh-method-side .dh-h2{margin:40px 0 20px;}
+.dh-method-side .dh-h2{margin:0 0 20px;}
 .dh-method-side .dh-lead{color:rgba(246,247,242,.64);margin-bottom:36px;max-width:440px;}
 .dh-steps{position:relative;padding-left:clamp(28px,3vw,48px);}
 .dh-rail{position:absolute;left:0;top:8px;bottom:8px;width:1px;background:rgba(246,247,242,.14);}
@@ -161,7 +161,7 @@ html.dh-js .dh-step.on{opacity:1;}
 
 /* ===== 5 · Portafolio */
 .dh-port{background:var(--ws);}
-.dh-port-head{display:block;text-align:center;max-width:900px;margin:48px auto 56px;}
+.dh-port-head{display:block;text-align:center;max-width:900px;margin:0 auto 56px;}
 .dh-sols{border-top:1px solid rgba(28,27,23,.16);}
 .dh-sol{position:relative;display:grid;grid-template-columns:72px minmax(0,1.25fr) minmax(0,1fr) 52px;align-items:center;gap:24px;padding:clamp(26px,2.6vw,38px) 0;border-bottom:1px solid rgba(28,27,23,.16);isolation:isolate;transition:color .5s var(--ease),padding .6s var(--ease);}
 .dh-sol::before{content:"";position:absolute;inset:-1px calc(-1 * clamp(12px,1.6vw,24px));border-radius:18px;background:var(--rb);transform:scaleY(0);transform-origin:bottom;opacity:0;transition:transform .6s var(--ease),opacity .4s;z-index:-1;}
@@ -181,7 +181,7 @@ html.dh-js .dh-step.on{opacity:1;}
 
 /* ===== 6 · Industrias (tarjetas apiladas, esencia DMV) */
 .dh-ind{background:var(--sg);}
-.dh-ind-head{display:block;text-align:center;max-width:900px;margin:48px auto 56px;}
+.dh-ind-head{display:block;text-align:center;max-width:900px;margin:0 auto 56px;}
 .dh-cards{position:relative;}
 .dh-card{position:sticky;top:calc(120px + var(--i) * 18px);margin-bottom:clamp(20px,3vw,40px);}
 .dh-card:last-child{margin-bottom:0;}
@@ -202,7 +202,7 @@ html.dh-js .dh-step.on{opacity:1;}
 
 /* ===== 7 · Acompañamiento técnico */
 .dh-care{background:var(--ws);}
-.dh-care-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px clamp(40px,7vw,128px);align-items:start;margin-top:48px;}
+.dh-care-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px clamp(40px,7vw,128px);align-items:start;}
 .dh-care-grid .dh-lead{margin:20px 0 36px;max-width:520px;}
 .dh-care-list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:20px;align-items:center;padding:22px 0;border-top:1px solid rgba(28,27,23,.14);font-size:16px;line-height:1.4;}
 .dh-care-list li:last-child{border-bottom:1px solid rgba(28,27,23,.14);}
@@ -211,6 +211,7 @@ html.dh-js .dh-step.on{opacity:1;}
 
 /* ===== 8 · Mensaje de la Dirección (tarjeta como la versión original) */
 .dh-quote{background:var(--ws);padding-top:0;}
+.dh-quote.dh-sec{padding-bottom:clamp(72px,8vw,120px);}
 .dh-quote-card{max-width:1040px;margin:0 auto;background:#FFFFFF;border:1px solid var(--sg);border-radius:clamp(22px,2.4vw,32px);padding:clamp(32px,5vw,72px);}
 .dh-quote-mark{display:block;font-family:Rinter,Archivo,sans-serif;font-size:clamp(72px,7vw,110px);line-height:.6;color:var(--rb);margin-bottom:8px;}
 .dh-quote blockquote p{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2;letter-spacing:-.02em;color:var(--cb);}
@@ -435,7 +436,6 @@ def s_why():
     items = "".join(f'<article class="dh-why-item" data-r style="--d:{i*.1:.1f}s"><span class="dh-idx">0{i+1}</span><h3>{t}</h3><p>{d}</p></article>'
                     for i, (t, d) in enumerate(WHY))
     return f"""<section class="dh dh-sec dh-why" id="por-que-dmv"><div class="dh-wrap">
-<p class="dh-eyebrow" data-r>Por qué DMV Premixes</p>
 <div class="dh-why-top">
  <h2 class="dh-display dh-h2" data-words>Un socio técnico que responde por el resultado en tu línea</h2>
  <p class="dh-lead" data-r>Un ingrediente correcto puede fallar si se dosifica mal, se mezcla de forma desigual o no se adapta a tu proceso. Por eso no solo entregamos una premezcla: entendemos tu especificación, formulamos contigo, controlamos cada lote y acompañamos a tu equipo hasta que el resultado es consistente.</p>
@@ -452,7 +452,6 @@ def s_method():
     steps = "".join(f'<li class="dh-step"><span class="dh-step-n">0{i+1} / 04</span><h3>{t}</h3><p>{d}</p></li>' for i, (t, d) in enumerate(STEPS))
     return f"""<section class="dh dh-sec dh-method dh-inset" id="como-trabajamos"><div class="dh-wrap dh-method-grid">
 <div class="dh-method-side">
- <p class="dh-eyebrow" data-r>Cómo trabajamos</p>
  <h2 class="dh-display dh-h2" data-r>Del requerimiento técnico al lote conforme</h2>
  <p class="dh-lead" data-r>Un método de cuatro pasos para que la fórmula funcione en tu línea, no solo en el papel.</p>
  <div data-r>{btn("Conocer el proceso de desarrollo", "/desarrollo-a-la-medida/", "dark-ghost")}</div>
@@ -472,7 +471,6 @@ def s_port():
                    f'<span class="dh-sol-t">{t}</span><span class="dh-sol-d">{d}</span><span class="dh-sol-a">{ARROW}</span></a>'
                    for i, (t, d, u) in enumerate(SOLS))
     return f"""<section class="dh dh-sec dh-port" id="soluciones"><div class="dh-wrap">
-<p class="dh-eyebrow" data-r>Soluciones</p>
 <div class="dh-port-head"><h2 class="dh-display dh-h2" data-r>Lo que resolvemos en tu proceso</h2>
 <p class="dh-lead" data-r>Organizamos nuestro portafolio por la necesidad que atiende, no solo por el ingrediente.</p></div>
 <nav class="dh-sols" aria-label="Soluciones">{rows}</nav>
@@ -488,12 +486,11 @@ INDS = [("Molinos de trigo y maíz", "Cumplimiento de fortificación, homogeneid
 def s_ind():
     cards = "".join(
         f'<article class="dh-card" style="--i:{i}"><div class="dh-card-in dh-c{i+1}">'
-        f'<div class="dh-card-txt"><div class="dh-card-top"><span>Industria</span><span>0{i+1} / 05</span></div>'
+        f'<div class="dh-card-txt"><div class="dh-card-top"><span></span><span>0{i+1} / 05</span></div>'
         f'<h3>{t}</h3><p>{d}</p><a class="dh-link" href="/industrias/{u}/"><span class="dh-arw">{ARROW}</span>Ver la industria</a></div>'
         f'<div class="dh-card-art">{photo(f"dmv-industria-{u}.jpg", t, t)}</div></div></article>'
         for i, (t, d, u, col) in enumerate(INDS))
     return f"""<section class="dh dh-sec dh-ind dh-inset" id="industrias"><div class="dh-wrap">
-<p class="dh-eyebrow" data-r>Industrias</p>
 <div class="dh-ind-head"><h2 class="dh-display dh-h2" data-r>Conocemos los retos de tu sector</h2>
 <p class="dh-lead" data-r>Un molino, una panificadora y una planta de alimento balanceado tienen problemas distintos. Trabajamos con conocimiento específico de cada proceso.</p></div>
 <div class="dh-cards">{cards}</div>
@@ -507,7 +504,6 @@ CARE = ["Capacitación en planta para producción y calidad",
 def s_care():
     lis = "".join(f'<li data-r style="--d:{i*.08:.2f}s"><span>{ARROW}</span>{t}</li>' for i, t in enumerate(CARE))
     return f"""<section class="dh dh-sec dh-care" id="acompanamiento"><div class="dh-wrap">
-<p class="dh-eyebrow" data-r>Acompañamiento técnico</p>
 <div class="dh-care-grid">
  <div><h2 class="dh-display dh-h2" data-r>Más que ingredientes: acompañamiento en tu proceso</h2>
  <p class="dh-lead" data-r>Nos aseguramos de que cada solución se use correctamente. Capacitamos a tus operadores y a tu equipo de calidad, revisamos contigo el punto de adición y damos seguimiento a los resultados analíticos.</p>
@@ -525,7 +521,6 @@ def s_quote():
 
 def s_close():
     return f"""<div class="dh dh-close-wrap"><section class="dh-close dh-inset" id="contacto-inicio"><div class="dh-close-art" aria-hidden="true">{symbol_svg("dh-sym-close", "rgba(246,247,242,.55)")}</div><div class="dh-wrap">
-<p class="dh-eyebrow" data-r>Hablemos</p>
 <h2 class="dh-display dh-h2" data-r>¿Tienes un reto de formulación o de cumplimiento?</h2>
 <p class="dh-lead" data-r>Cuéntanos qué producto fabricas y qué necesitas lograr. Un especialista técnico revisará tu caso y te propondrá el siguiente paso.</p>
 <div class="dh-btns" data-r>{btn("Iniciar un proyecto", CONTACTO, "light")}{btn("Escribir por WhatsApp", WHATSAPP, "wa", WA_ICON, ext=True)}</div>
@@ -538,7 +533,7 @@ def s_frase():
 
 SECTIONS = [("1 · Hero", s_hero), ("2 · Franja de confianza", s_trust), ("3 · Frase (Color Swipe Reveal)", s_frase), ("3 · Por qué DMV", s_why),
             ("4 · Cómo trabajamos", s_method), ("5 · Soluciones", s_port), ("6 · Industrias", s_ind),
-            ("7 · Acompañamiento técnico", s_care), ("8 · Mensaje de la Dirección", s_quote), ("9 · Cierre comercial", s_close)]
+            ("7 · Acompañamiento técnico", s_care), ("8 · Mensaje de la Dirección", s_quote)]
 
 def minify_css(s):
     s = re.sub(r"/\*.*?\*/", "", s, flags=re.S)
