@@ -419,9 +419,8 @@ def s_hero():
     return f"""<section class="dh dh-hero" id="inicio" aria-label="Presentación">
 <div class="dh-hero-bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas class="dh-hero-canvas" aria-hidden="true"></canvas>
 <div class="dh-wrap dh-hero-in" data-parallax>
- <p class="dh-eyebrow" data-r>Premezclas nutricionales y funcionales a la medida</p>
  <h1 class="dh-display dh-hero-h1 dh-lines"><span class="dh-line"><span>Precisión en cada formulación</span></span></h1>
- <p class="dh-hero-lead" data-r style="--d:.3s">DMV Premixes es una marca especializada en el desarrollo y suministro de premezclas nutricionales personalizadas para las industrias de alimentos, bebidas y nutrición animal.</p>
+ <p class="dh-hero-lead" data-r style="--d:.3s">En DMV Premixes desarrollamos y suministramos premezclas nutricionales y funcionales a la medida para las industrias de alimentos, bebidas y nutrición animal.</p>
  <div class="dh-btns" data-r style="--d:.45s">{btn("Ver soluciones", "/soluciones/", "ghost")}{btn("Consulta una asesoría", CONTACTO, "ghost")}</div>
 </div>
 <a class="dh-scroll" href="#respaldo" aria-label="Bajar al contenido" data-r style="--d:.7s">{ARROW}</a>
