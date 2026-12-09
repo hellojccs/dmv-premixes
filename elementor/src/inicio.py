@@ -235,6 +235,8 @@ html.dh-js .dh-step.on{opacity:1;}
 .dh-quote-foot{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:clamp(32px,4vw,48px);padding-top:clamp(24px,3vw,32px);border-top:1px solid var(--sg);}
 .dh-avatar{position:relative;flex:none;width:64px;height:64px;border-radius:50%;overflow:hidden;background:var(--sg);color:var(--tg);display:grid;place-items:center;font-family:Rinter,Archivo,sans-serif;font-size:18px;}
 .dh-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.dh .dh-avatar img{inset:auto;left:50%;top:50%;width:170%;height:auto;max-width:none;object-fit:fill;transform:translate(-49%,-31%);}
+.dh, .dh *{font-style:normal !important;}
 .dh-who{font-size:15px;line-height:1.4;text-align:left;}
 .dh-who b{display:block;font-weight:700;color:var(--cb);font-size:17px;}
 .dh-who span{color:var(--cs);}
@@ -536,7 +538,7 @@ def s_quote():
     return f"""<section class="dh dh-sec dh-quote" aria-label="Mensaje de la Dirección"><div class="dh-wrap">
 <figure class="dh-quote-card" data-r><div class="dh-quote-photo"><div class="dh-img dh-quote-art" aria-hidden="true">{symbol_svg("dh-sym-quote", "rgba(246,247,242,.75)")}</div></div><div class="dh-quote-body"><span class="dh-quote-mark" aria-hidden="true">“</span>
 <blockquote><p data-words>Construimos relaciones de largo plazo, acompañando a nuestros clientes en la selección, aplicación y seguimiento de las soluciones que forman parte de sus procesos.</p></blockquote>
-<figcaption class="dh-quote-foot"><span class="dh-avatar">JP<img src="{UPLOADS}dmv-juan-pablo-maya.jpg" alt="Juan Pablo Maya" loading="lazy" onerror="this.remove()"></span>
+<figcaption class="dh-quote-foot"><span class="dh-avatar">JP<img src="{UPLOADS}Gemini_Generated_Image_ack0spack0spack0.jpeg" alt="Juan Pablo Maya" loading="lazy" onerror="this.remove()"></span>
 <span class="dh-who"><b>Juan Pablo Maya</b><span>Director General, DMV Premixes</span></span><svg class="dh-sig" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 28c6-14 12-22 14-18s-6 22-2 22 10-16 14-16-2 14 2 14 8-10 12-10 0 8 4 8 10-14 16-14-4 16 2 16 14-10 20-12 10 2 16-2"/><path d="M40 34c20-3 44-4 70-6"/></svg></figcaption></div></figure>
 </div></div></section>"""
 

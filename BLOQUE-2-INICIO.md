@@ -36,7 +36,7 @@ Aparecen solas al subirlas. Mientras no existan, se ve un degradado azul con la 
 | `dmv-industria-alimentos.jpg` | Industrias 03 | planta de alimentos |
 | `dmv-industria-bebidas.jpg` | Industrias 04 | línea de embotellado |
 | `dmv-industria-nutricion-animal.jpg` | Industrias 05 | alimento balanceado / granja |
-| `dmv-juan-pablo-maya.jpg` | Avatar circular (cuadrada 600×600) | retrato de Juan Pablo |
+| `Gemini_Generated_Image_ack0spack0spack0.jpeg (ya subida)` | Avatar circular (cuadrada 600×600) | retrato de Juan Pablo |
 
 JPG de 1600 px de ancho (avatar 600×600), calidad 75–80, menos de 350 KB. Si WordPress le agrega «-1» al nombre, ya existía uno igual: bórralo y vuelve a subir.
 
