@@ -120,12 +120,13 @@ CSS = r"""
 
 /* ===== 2 · Franja de confianza */
 .dh-trust{background:var(--cb);color:var(--ws);}
-.dh-trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));}
-.dh-stat{display:flex;flex-direction:column;align-items:center;text-align:center;padding:44px 20px;border-left:1px solid rgba(246,247,242,.12);}
+.dh-trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1200px;}
+.dh-stat{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:48px 24px;border-left:1px solid rgba(246,247,242,.12);}
 .dh-stat:first-child{border-left:0;}
-.dh-stat-n{font-size:clamp(28px,2.6vw,38px);line-height:1;letter-spacing:-.02em;white-space:nowrap;}
+.dh-stat-n{display:block;font-size:clamp(28px,2.6vw,38px);line-height:1;letter-spacing:-.02em;white-space:nowrap;}
 .dh-stat-n em{font-style:normal;color:var(--cs);}
-.dh-stat p:last-child{margin-top:12px;font-size:14px;line-height:1.5;color:rgba(246,247,242,.62);max-width:240px;}
+.dh-stat p:last-child{margin-top:16px;font-size:14px;line-height:1.5;color:rgba(246,247,242,.62);white-space:nowrap;}
+.dh-dot{display:inline-block;width:.16em;height:.16em;border-radius:50%;background:var(--cs);margin:0 .24em;vertical-align:.28em;}
 
 /* ===== Frase central (como el original) */
 .dh-frase{background:var(--ws);padding-bottom:0;}
@@ -284,6 +285,7 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
  .dh-stat{padding:28px 10px;}
  .dh-stat p:last-child{font-size:13px;}
  .dh-stat-n{font-size:24px;white-space:normal;}
+ .dh-stat p:last-child{white-space:normal;font-size:12px;}
  .dh-sol{grid-template-columns:36px minmax(0,1fr) 44px;gap:14px;}
  .dh-sol-a{width:44px;height:44px;}
  .dh-card{top:calc(96px + var(--i) * 12px);}
@@ -436,10 +438,10 @@ def s_hero():
 
 def s_trust():
     # [VALIDAR] años, FSSC 22000 vigente a nombre de DMV y alcance Kosher/Halal (ver guía del Bloque 2)
-    items = [('<span data-count="30">30</span><em>+</em>', "Años de experiencia técnica, de Deutsche Química a DMV Premixes"),
-             ("FSSC <em>22000</em>", "Sistema de inocuidad certificado"),
-             ("Kosher <em>·</em> Halal", "Certificaciones disponibles por producto"),
-             ("NOM<em>-</em>247", "Formulación conforme para harinas de trigo y maíz")]
+    items = [('<span data-count="30">30</span><em>+</em>', "Años de experiencia técnica,<br>desde Deutsche Química"),
+             ("FSSC <em>22000</em>", "Sistema de inocuidad<br>certificado"),
+             ("Kosher<span class=\"dh-dot\"></span>Halal", "Certificaciones disponibles<br>por producto"),
+             ("NOM<em>-</em>247", "Formulación conforme para<br>harinas de trigo y maíz")]
     cells = "".join(f'<div class="dh-stat" data-r style="--d:{i*.08:.2f}s"><p class="dh-display dh-stat-n">{n}</p><p>{t}</p></div>'
                     for i, (n, t) in enumerate(items))
     return f'<section class="dh dh-trust" id="respaldo" aria-label="Respaldo"><div class="dh-wrap dh-trust-grid">{cells}</div></section>'
