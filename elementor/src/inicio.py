@@ -98,7 +98,7 @@ CSS = r"""
 .dh-hero-bg i{position:absolute;border-radius:50%;will-change:transform;}
 .dh-hero-bg i:nth-child(1){width:60vw;height:60vw;left:-12%;top:-22%;background:radial-gradient(circle,rgba(135,152,178,.85),transparent 62%);animation:dh-f1 16s ease-in-out infinite alternate;}
 .dh-hero-bg i:nth-child(2){width:50vw;height:50vw;right:-8%;top:0;background:radial-gradient(circle,rgba(246,247,242,.5),transparent 62%);animation:dh-f2 19s ease-in-out infinite alternate;}
-.dh-hero-bg i:nth-child(3){width:64vw;height:64vw;left:18%;bottom:-42%;background:radial-gradient(circle,rgba(28,27,23,.6),transparent 62%);animation:dh-f3 22s ease-in-out infinite alternate;}
+.dh-hero-bg i:nth-child(3){width:64vw;height:64vw;left:18%;bottom:-42%;background:radial-gradient(circle,rgba(246,247,242,.32),transparent 62%);animation:dh-f3 22s ease-in-out infinite alternate;}
 .dh-hero-bg i:nth-child(4){width:40vw;height:40vw;left:55%;top:38%;background:radial-gradient(circle,rgba(25,93,228,1),transparent 62%);animation:dh-f1 18s ease-in-out infinite alternate-reverse;}
 .dh-hero-bg i:nth-child(5){width:34vw;height:34vw;left:5%;top:45%;background:radial-gradient(circle,rgba(233,230,223,.35),transparent 62%);animation:dh-f2 24s ease-in-out infinite alternate-reverse;}
 @keyframes dh-f1{to{transform:translate3d(26vw,20vh,0) scale(1.25);}}
@@ -223,13 +223,13 @@ html.dh-js .dh-step.on{opacity:1;}
 /* ===== 8 · Mensaje de la Dirección (tarjeta como la versión original) */
 .dh-quote{background:var(--ws);padding-top:0;}
 .dh-quote.dh-sec{padding-bottom:clamp(104px,12vw,176px);}
-.dh-quote-card{max-width:1040px;margin:0 auto;background:#FFFFFF;border:1px solid var(--sg);border-radius:clamp(22px,2.4vw,32px);padding:clamp(32px,5vw,72px);}
+.dh-quote-card{max-width:1040px;margin:0 auto;text-align:center;background:#FFFFFF;border:1px solid var(--sg);border-radius:clamp(22px,2.4vw,32px);padding:clamp(32px,5vw,72px);}
 .dh-quote-mark{display:block;font-family:Rinter,Archivo,sans-serif;font-size:clamp(72px,7vw,110px);line-height:.6;color:var(--rb);margin-bottom:8px;}
-.dh-quote blockquote p{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2;letter-spacing:-.02em;color:var(--cb);}
-.dh-quote-foot{display:flex;align-items:center;gap:16px;margin-top:clamp(32px,4vw,48px);padding-top:clamp(24px,3vw,32px);border-top:1px solid var(--sg);}
+.dh-quote blockquote p{max-width:820px;margin:0 auto;text-wrap:balance;font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2;letter-spacing:-.02em;color:var(--cb);}
+.dh-quote-foot{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:clamp(32px,4vw,48px);padding-top:clamp(24px,3vw,32px);border-top:1px solid var(--sg);}
 .dh-avatar{position:relative;flex:none;width:64px;height:64px;border-radius:50%;overflow:hidden;background:var(--sg);color:var(--tg);display:grid;place-items:center;font-family:Rinter,Archivo,sans-serif;font-size:18px;}
 .dh-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
-.dh-who{font-size:15px;line-height:1.4;}
+.dh-who{font-size:15px;line-height:1.4;text-align:left;}
 .dh-who b{display:block;font-weight:700;color:var(--cb);font-size:17px;}
 .dh-who span{color:var(--cs);}
 .dh-sig{margin-left:24px;width:clamp(90px,10vw,130px);color:var(--rb);}
@@ -288,7 +288,9 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
  .dh-card-art{order:-1;height:200px;}
  .dh-card h3{padding-top:32px;}
  .dh-card p{margin-bottom:24px;}
- .dh-sig{margin-left:12px;width:84px;}
+ .dh-quote-foot{flex-direction:column;gap:10px;}
+ .dh-who{text-align:center;}
+ .dh-sig{margin:4px 0 0;width:96px;}
  .dh-avatar{width:52px;height:52px;}
  .dh-close-art{width:110vw;right:-30%;bottom:-6%;opacity:.28;}
 }
