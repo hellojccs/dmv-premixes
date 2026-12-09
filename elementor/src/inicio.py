@@ -94,14 +94,15 @@ CSS = r"""
 .dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;}
 .dh-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(28,27,23,.28) 0%,rgba(246,247,242,.24) 100%);}
 .dh-hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block;}
-.dh-hero-in{position:relative;display:flex;flex-direction:column;align-items:center;max-width:1120px;padding-top:calc(170px + var(--logo-h));padding-bottom:64px;will-change:transform;}
-.dh-hero{--logo-h:clamp(150px,17vw,230px);}
+.dh-hero-in{position:relative;display:flex;flex-direction:column;align-items:center;max-width:1120px;padding-top:calc(var(--logo-top) + var(--logo-h) + 72px);padding-bottom:64px;will-change:transform;}
+.dh-hero{--logo-h:120px;--logo-top:130px;}
 .dh-hero .dh-eyebrow{border:0;padding:0;margin-bottom:20px;font-size:16px;color:rgba(246,247,242,.9);}
 .dh-hero-h1{font-size:62px;line-height:1.12;letter-spacing:-1px;}
 .dh-line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em;}
 .dh-line>span{display:block;}
 .dh-hero-lead{max-width:800px;margin:22px auto 40px;font-size:clamp(16px,1.25vw,18px);line-height:1.6;color:var(--ws);}
 .dh-hero .dh-btns{justify-content:center;gap:20px;}
+.dh-hero .dh-btn{width:240px;}
 .dh-scroll{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;margin:0 auto;padding-bottom:28px;font-size:13px;color:rgba(246,247,242,.75);}
 .dh-scroll span{position:relative;width:1px;height:48px;background:rgba(246,247,242,.25);overflow:hidden;}
 .dh-scroll span::after{content:"";position:absolute;left:0;top:0;width:1px;height:40%;background:var(--ws);animation:dh-drop 2.2s var(--ease) infinite;}
@@ -255,8 +256,8 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
 @media (min-width:768px) and (max-width:1024px){.dh-hero-h1{font-size:52px;}.dh-h2,.dh-frase-t{font-size:40px;}.dh-why-item h3,.dh-step h3,.dh-sol-t,.dh-card h3{font-size:28px;}}
 /* ===== Celular */
 @media (max-width:767px){
- .dh-hero{--logo-h:140px;}
- .dh-hero-in{padding-top:calc(118px + var(--logo-h));padding-bottom:40px;}
+ .dh-hero{--logo-h:92px;--logo-top:96px;}
+ .dh-hero-in{padding-top:calc(var(--logo-top) + var(--logo-h) + 48px);padding-bottom:40px;}
  .dh-scroll{padding-bottom:20px;}
  .dh-btns{flex-direction:column;align-items:flex-start;}
  .dh-hero .dh-btns{align-items:center;}
@@ -361,12 +362,12 @@ function hero(reduce){
  function build(){
   var b=c.getBoundingClientRect(); w=b.width; h=b.height; if(!w||!h)return;
   dpr=Math.min(window.devicePixelRatio||1,2); c.width=Math.round(w*dpr); c.height=Math.round(h*dpr); ctx.setTransform(dpr,0,0,dpr,0,0);
-  mob=w<768; R=mob?1.3:1.7;
+  mob=w<768; R=mob?1.1:1.35;
   var lh=parseFloat(getComputedStyle(c.parentNode).getPropertyValue('--logo-h'))||200, sh=lh, size=sh*248.1/207.64, sc=size/248.1;
-  var cx=w/2, cy=(mob?100:150)+sh/2, ox=cx-size/2, oy=cy-sh/2;
+  var lt=parseFloat(getComputedStyle(c.parentNode).getPropertyValue('--logo-top'))||130, cx=w/2, cy=lt+sh/2, ox=cx-size/2, oy=cy-sh/2;
   var off=document.createElement('canvas'); off.width=Math.ceil(size); off.height=Math.ceil(sh);
   var o=off.getContext('2d'); o.scale(sc,sc); P.forEach(function(d){o.fill(new Path2D(d));});
-  var data=o.getImageData(0,0,off.width,off.height).data, step=mob?4.6:Math.max(4.8,size/58), old=parts; parts=[];
+  var data=o.getImageData(0,0,off.width,off.height).data, step=mob?3.6:Math.max(3.8,size/40), old=parts; parts=[];
   var src=[[.05,.15],[.95,.1],[.1,.95],[.9,.9]];
   for(var y=step/2;y<off.height;y+=step)for(var x=step/2;x<off.width;x+=step){
    var jx=x+(Math.random()-.5)*step*.5, jy=y+(Math.random()-.5)*step*.5, ix=Math.min(off.width-1,Math.max(0,jx|0)), iy=Math.min(off.height-1,Math.max(0,jy|0));
