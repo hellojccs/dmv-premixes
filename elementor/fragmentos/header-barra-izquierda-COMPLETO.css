@@ -27,9 +27,11 @@ selector .elementor-nav-menu--main .elementor-item:focus-visible::after,
 selector .elementor-nav-menu--main .elementor-item.highlighted::after{transform:scaleX(1);transform-origin:left center;}
 selector .elementor-nav-menu--main .elementor-item.has-submenu::after{right:30px;}
 selector .elementor-nav-menu--main > ul:hover > li > .elementor-item:not(:hover):not(.highlighted){opacity:.45;}
-selector .elementor-nav-menu--main .sub-arrow{transition:transform .35s ease;}
-selector .elementor-nav-menu--main .elementor-item:hover .sub-arrow,
-selector .elementor-nav-menu--main .elementor-item.highlighted .sub-arrow{transform:rotate(180deg);}
+/* La flecha gira sobre sí misma (no la caja), así conserva su espacio con el texto */
+selector .elementor-nav-menu--main .elementor-item .sub-arrow{transform:none !important;padding-left:8px;}
+selector .elementor-nav-menu--main .sub-arrow svg{transition:transform .35s ease;}
+selector .elementor-nav-menu--main .elementor-item:hover .sub-arrow svg,
+selector .elementor-nav-menu--main .elementor-item.highlighted .sub-arrow svg{transform:rotate(180deg);}
 selector .elementor-nav-menu--dropdown{min-width:220px;border-radius:12px;overflow:hidden;box-shadow:0 20px 48px rgba(28,27,23,.12);}
 selector .elementor-nav-menu--dropdown a{white-space:nowrap;}
 
