@@ -1,0 +1,12 @@
+/* DMV Premixes — CSS global (Elementor → Ajustes del sitio → CSS personalizado)
+   1. Secciones con margen a los lados (bloques con fondo y esquinas redondeadas):
+      el ancho descuenta el margen, para que no se salgan de la pantalla.
+   2. Páginas internas (fondo claro): el header usa desde arriba el vidrio Carbon Black,
+      porque el logo y el menú son blancos y no se verían sobre el vidrio claro. */
+.e-con.e-parent{--width:calc(100% - var(--margin-left,0px) - var(--margin-right,0px));}
+
+body:not(.home) .elementor-location-header .elementor-element-17e99231,
+body:not(.home) .elementor-location-header .elementor-element-69947328{
+  background-color:rgba(28,27,23,.84) !important;
+  border-color:rgba(246,247,242,.12) !important;
+}

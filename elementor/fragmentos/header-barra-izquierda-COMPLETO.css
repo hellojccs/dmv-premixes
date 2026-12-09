@@ -15,11 +15,23 @@ body.dmv-scrolled selector .dmv-logo-full{opacity:0;transform:translateY(-50%) s
 body.dmv-scrolled selector .dmv-mark{opacity:1;transform:none;}
 @media (max-width:767px){selector .dmv-brand{width:140px;}selector .dmv-logo-full{width:124px;}}
 
-/* Menú: texto blanco; hover encerrado en una píldora con borde White Sand (como "Contáctanos") */
-selector .elementor-nav-menu--main .elementor-item{height:40px;display:flex;align-items:center;padding-top:0;padding-bottom:0;border:1px solid transparent;border-radius:999px;transition:border-color .2s,background-color .2s;}
-selector .elementor-nav-menu--main .elementor-item:hover,
-selector .elementor-nav-menu--main .elementor-item:focus,
-selector .elementor-nav-menu--main .elementor-item.highlighted{border-color:#F6F7F2;background-color:rgba(246,247,242,.10);color:#F6F7F2;}
+/* Menú: texto blanco */
+selector .elementor-nav-menu--main .elementor-item{height:40px;display:flex;align-items:center;padding-top:0;padding-bottom:0;}
+selector .elementor-nav-menu--main > ul > li{margin:0 2px;}
+selector .elementor-nav-menu--main .elementor-item{padding-left:12px !important;padding-right:12px !important;}
+/* Hover del menú: línea que se dibuja + las demás opciones se atenúan */
+selector .elementor-nav-menu--main .elementor-item{position:relative;border:0 !important;background:transparent !important;transition:opacity .35s ease,color .35s ease;}
+selector .elementor-nav-menu--main .elementor-item::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:1.5px;border-radius:2px;background:#F6F7F2;opacity:1 !important;transform:scaleX(0);transform-origin:right center;transition:transform .45s cubic-bezier(.65,0,.35,1);}
+selector .elementor-nav-menu--main .elementor-item:hover::after,
+selector .elementor-nav-menu--main .elementor-item:focus-visible::after,
+selector .elementor-nav-menu--main .elementor-item.highlighted::after{transform:scaleX(1);transform-origin:left center;}
+selector .elementor-nav-menu--main .elementor-item.has-submenu::after{right:30px;}
+selector .elementor-nav-menu--main > ul:hover > li > .elementor-item:not(:hover):not(.highlighted){opacity:.45;}
+/* La flecha gira sobre sí misma (no la caja), así conserva su espacio con el texto */
+selector .elementor-nav-menu--main .elementor-item .sub-arrow{transform:none !important;padding-left:8px;}
+selector .elementor-nav-menu--main .sub-arrow svg{transition:transform .35s ease;}
+selector .elementor-nav-menu--main .elementor-item:hover .sub-arrow svg,
+selector .elementor-nav-menu--main .elementor-item.highlighted .sub-arrow svg{transform:rotate(180deg);}
 selector .elementor-nav-menu--dropdown{min-width:220px;border-radius:12px;overflow:hidden;box-shadow:0 20px 48px rgba(28,27,23,.12);}
 selector .elementor-nav-menu--dropdown a{white-space:nowrap;}
 
@@ -58,7 +70,17 @@ selector .elementor-nav-menu__container.elementor-nav-menu--dropdown{position:ab
 @media (min-width:768px){
   body.dmv-scrolled selector .elementor-nav-menu--main{display:none;}
   body.dmv-scrolled selector .elementor-menu-toggle{display:flex;}
-  body.dmv-scrolled selector .elementor-nav-menu--dropdown{display:block;}
+  body.dmv-scrolled selector .elementor-nav-menu__container.elementor-nav-menu--dropdown{display:block;}
   body.dmv-scrolled selector .elementor-menu-toggle:not(.elementor-active) .elementor-menu-toggle__icon--open{display:none;}
   body.dmv-scrolled selector .elementor-menu-toggle:not(.elementor-active)::before{content:"";display:block;width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F6F7F2'%3E%3Ccircle cx='12' cy='5' r='1.8'/%3E%3Ccircle cx='12' cy='12' r='1.8'/%3E%3Ccircle cx='12' cy='19' r='1.8'/%3E%3C/svg%3E") center/contain no-repeat;}
+}
+
+/* Pantallas medianas (768–1199 px): el menú completo no cabe junto a los botones de la derecha.
+   Se muestra el botón ⋮ desde arriba, igual que al hacer scroll. Los submenús quedan cerrados hasta tocarlos. */
+@media (min-width:768px) and (max-width:1199px){
+  selector .elementor-nav-menu--main{display:none !important;}
+  selector .elementor-menu-toggle{display:flex !important;}
+  selector .elementor-nav-menu__container.elementor-nav-menu--dropdown{display:block !important;}
+  selector .elementor-menu-toggle:not(.elementor-active) .elementor-menu-toggle__icon--open{display:none !important;}
+  selector .elementor-menu-toggle:not(.elementor-active)::before{content:"";display:block;width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F6F7F2'%3E%3Ccircle cx='12' cy='5' r='1.8'/%3E%3Ccircle cx='12' cy='12' r='1.8'/%3E%3Ccircle cx='12' cy='19' r='1.8'/%3E%3C/svg%3E") center/contain no-repeat;}
 }

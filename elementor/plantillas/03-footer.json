@@ -409,20 +409,6 @@
                         "icon_list": [
                           {
                             "_id": "4bdcf69",
-                            "text": "Nosotros",
-                            "selected_icon": {
-                              "value": "",
-                              "library": ""
-                            },
-                            "link": {
-                              "url": "/nosotros/",
-                              "is_external": "",
-                              "nofollow": "",
-                              "custom_attributes": ""
-                            }
-                          },
-                          {
-                            "_id": "2a53f19",
                             "text": "Soluciones",
                             "selected_icon": {
                               "value": "",
@@ -436,7 +422,7 @@
                             }
                           },
                           {
-                            "_id": "7d9eec3",
+                            "_id": "2a53f19",
                             "text": "Industrias",
                             "selected_icon": {
                               "value": "",
@@ -450,8 +436,22 @@
                             }
                           },
                           {
+                            "_id": "7d9eec3",
+                            "text": "Desarrollo a la medida",
+                            "selected_icon": {
+                              "value": "",
+                              "library": ""
+                            },
+                            "link": {
+                              "url": "/desarrollo-a-la-medida/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            }
+                          },
+                          {
                             "_id": "0562b53",
-                            "text": "Calidad",
+                            "text": "Calidad e inocuidad",
                             "selected_icon": {
                               "value": "",
                               "library": ""
@@ -465,13 +465,13 @@
                           },
                           {
                             "_id": "2a57a72",
-                            "text": "Blog",
+                            "text": "Nosotros",
                             "selected_icon": {
                               "value": "",
                               "library": ""
                             },
                             "link": {
-                              "url": "#",
+                              "url": "/nosotros/",
                               "is_external": "",
                               "nofollow": "",
                               "custom_attributes": ""
@@ -479,13 +479,13 @@
                           },
                           {
                             "_id": "14dbe51",
-                            "text": "Certificaciones",
+                            "text": "Contacto",
                             "selected_icon": {
                               "value": "",
                               "library": ""
                             },
                             "link": {
-                              "url": "#",
+                              "url": "/contactanos/",
                               "is_external": "",
                               "nofollow": "",
                               "custom_attributes": ""
@@ -493,13 +493,13 @@
                           },
                           {
                             "_id": "ed76578",
-                            "text": "Política de Privacidad",
+                            "text": "Aviso de Privacidad",
                             "selected_icon": {
                               "value": "",
                               "library": ""
                             },
                             "link": {
-                              "url": "#",
+                              "url": "/aviso-de-privacidad/",
                               "is_external": "",
                               "nofollow": "",
                               "custom_attributes": ""
@@ -513,8 +513,8 @@
                               "library": ""
                             },
                             "link": {
-                              "url": "#",
-                              "is_external": "",
+                              "url": "https://www.google.com/maps/search/?api=1&query=Nicol%C3%A1s+San+Juan+165+Del+Valle+Benito+Ju%C3%A1rez+CDMX",
+                              "is_external": "on",
                               "nofollow": "",
                               "custom_attributes": ""
                             }
@@ -645,13 +645,13 @@
                           },
                           {
                             "_id": "9dc20af",
-                            "text": "Solicitar Asesoría",
+                            "text": "Iniciar un proyecto",
                             "selected_icon": {
                               "value": "",
                               "library": ""
                             },
                             "link": {
-                              "url": "/contactanos/",
+                              "url": "/contactanos/#formulario",
                               "is_external": "",
                               "nofollow": "",
                               "custom_attributes": ""
