@@ -208,7 +208,7 @@ html.dh-js .dh-step.on{opacity:1;}
 .dh-c1{--bg:var(--rb);--fg:var(--ws);}
 .dh-c2{--bg:var(--cb);--fg:var(--ws);}
 .dh-c3{--bg:var(--ws);--fg:var(--cb);}
-.dh-c4{--bg:var(--cs);--fg:var(--cb);}
+.dh-c4{--bg:var(--cs);--fg:var(--ws);}
 .dh-c5{--bg:var(--tg);--fg:var(--ws);}
 
 /* ===== 7 · Acompañamiento técnico */
