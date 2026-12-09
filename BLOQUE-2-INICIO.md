@@ -44,7 +44,8 @@ JPG de 1600 px de ancho (avatar 600×600), calidad 75–80, menos de 350 KB. Si 
 Theme Builder → Header → barra izquierda (logo + menú) → Avanzado → CSS personalizado → agrega al final:
 
 ```
-selector .elementor-nav-menu--main > ul > li{margin:0 4px;}
+selector .elementor-nav-menu--main > ul > li{margin:0 2px;}
+selector .elementor-nav-menu--main .elementor-item{padding-left:12px !important;padding-right:12px !important;}
 ```
 
 ## Editar textos
