@@ -533,7 +533,7 @@ def s_care():
 
 def s_quote():
     return f"""<section class="dh dh-sec dh-quote" aria-label="Mensaje de la Dirección"><div class="dh-wrap">
-<figure class="dh-quote-card" data-r><div class="dh-quote-photo">{photo("dmv-direccion-foto.jpg", "Juan Pablo Maya, Director General de DMV Premixes", "Juan Pablo Maya")}</div><div class="dh-quote-body"><span class="dh-quote-mark" aria-hidden="true">“</span>
+<figure class="dh-quote-card" data-r><div class="dh-quote-photo">{photo("dmv-direccion-foto.jpg", "Planta y equipo técnico de DMV Premixes", "Planta / equipo")}</div><div class="dh-quote-body"><span class="dh-quote-mark" aria-hidden="true">“</span>
 <blockquote><p data-words>Construimos relaciones de largo plazo, acompañando a nuestros clientes en la selección, aplicación y seguimiento de las soluciones que forman parte de sus procesos.</p></blockquote>
 <figcaption class="dh-quote-foot"><span class="dh-avatar">JP<img src="{UPLOADS}dmv-juan-pablo-maya.jpg" alt="Juan Pablo Maya" loading="lazy" onerror="this.remove()"></span>
 <span class="dh-who"><b>Juan Pablo Maya</b><span>Director General, DMV Premixes</span></span><svg class="dh-sig" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 28c6-14 12-22 14-18s-6 22-2 22 10-16 14-16-2 14 2 14 8-10 12-10 0 8 4 8 10-14 16-14-4 16 2 16 14-10 20-12 10 2 16-2"/><path d="M40 34c20-3 44-4 70-6"/></svg></figcaption></div></figure>
