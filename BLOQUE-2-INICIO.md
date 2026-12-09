@@ -28,6 +28,7 @@ La plantilla ya apunta a estos archivos. Mientras no existan, se ve un degradado
 | `dmv-industria-bebidas.jpg` | Industrias 04 | "beverage bottling line" |
 | `dmv-industria-nutricion-animal.jpg` | Industrias 05 | "animal feed pellets", "livestock farm" |
 | `dmv-juan-pablo-maya.jpg` | Mensaje de la Dirección (avatar circular, cuadrada 600×600) | Foto real de Juan Pablo Maya |
+| `dmv-direccion-foto.jpg` | Mensaje de la Dirección, mitad izquierda (vertical 4:5, 1200 px) | Retrato de Juan Pablo Maya o foto de planta / equipo |
 
 Tamaño recomendado: 1600 px de ancho, JPG calidad 75–80 (menos de 350 KB). Si WordPress agrega «-1» al nombre (porque ya existía), bórralo y vuelve a subirlo.
 

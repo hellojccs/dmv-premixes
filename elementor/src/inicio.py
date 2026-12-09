@@ -223,7 +223,10 @@ html.dh-js .dh-step.on{opacity:1;}
 /* ===== 8 · Mensaje de la Dirección (tarjeta como la versión original) */
 .dh-quote{background:var(--ws);padding-top:0;}
 .dh-quote.dh-sec{padding-bottom:clamp(104px,12vw,176px);}
-.dh-quote-card{max-width:1040px;margin:0 auto;text-align:center;background:#FFFFFF;border:1px solid var(--sg);border-radius:clamp(22px,2.4vw,32px);padding:clamp(32px,5vw,72px);}
+.dh-quote-card{max-width:1180px;margin:0 auto;text-align:center;background:#FFFFFF;border:1px solid var(--sg);border-radius:clamp(22px,2.4vw,32px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);overflow:hidden;}
+.dh-quote-photo{position:relative;min-height:460px;}
+.dh-quote-photo .dh-img{position:absolute;inset:12px;border-radius:clamp(16px,1.8vw,24px);}
+.dh-quote-body{display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,4.4vw,64px);}
 .dh-quote-mark{display:block;font-family:Rinter,Archivo,sans-serif;font-size:clamp(72px,7vw,110px);line-height:.6;color:var(--rb);margin-bottom:8px;}
 .dh-quote blockquote p{max-width:820px;margin:0 auto;text-wrap:balance;font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2;letter-spacing:-.02em;color:var(--cb);}
 .dh-quote-foot{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:clamp(32px,4vw,48px);padding-top:clamp(24px,3vw,32px);border-top:1px solid var(--sg);}
@@ -263,7 +266,7 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
  .dh-sol-d{grid-column:2;grid-row:2;margin-top:-10px;}
  .dh-sol-a{grid-column:3;grid-row:1/3;}
 }
-@media (min-width:768px) and (max-width:1024px){.dh-hero-h1{font-size:52px;}.dh-h2,.dh-frase-t{font-size:40px;}.dh-why-item h3,.dh-step h3,.dh-sol-t,.dh-card h3{font-size:28px;}}
+@media (min-width:768px) and (max-width:1024px){.dh-quote-card{grid-template-columns:minmax(0,4fr) minmax(0,6fr);}.dh-hero-h1{font-size:52px;}.dh-h2,.dh-frase-t{font-size:40px;}.dh-why-item h3,.dh-step h3,.dh-sol-t,.dh-card h3{font-size:28px;}}
 /* ===== Celular */
 @media (max-width:767px){
  .dh-hero{--logo-h:92px;--logo-top:96px;}
@@ -288,6 +291,8 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
  .dh-card-art{order:-1;height:200px;}
  .dh-card h3{padding-top:32px;}
  .dh-card p{margin-bottom:24px;}
+ .dh-quote-card{grid-template-columns:1fr;}
+ .dh-quote-photo{min-height:0;aspect-ratio:4/3;}
  .dh-quote-foot{flex-direction:column;gap:10px;}
  .dh-who{text-align:center;}
  .dh-sig{margin:4px 0 0;width:96px;}
@@ -525,10 +530,10 @@ def s_care():
 
 def s_quote():
     return f"""<section class="dh dh-sec dh-quote" aria-label="Mensaje de la Dirección"><div class="dh-wrap">
-<figure class="dh-quote-card" data-r><span class="dh-quote-mark" aria-hidden="true">“</span>
+<figure class="dh-quote-card" data-r><div class="dh-quote-photo">{photo("dmv-direccion-foto.jpg", "Juan Pablo Maya, Director General de DMV Premixes", "Juan Pablo Maya")}</div><div class="dh-quote-body"><span class="dh-quote-mark" aria-hidden="true">“</span>
 <blockquote><p data-words>Construimos relaciones de largo plazo, acompañando a nuestros clientes en la selección, aplicación y seguimiento de las soluciones que forman parte de sus procesos.</p></blockquote>
 <figcaption class="dh-quote-foot"><span class="dh-avatar">JP<img src="{UPLOADS}dmv-juan-pablo-maya.jpg" alt="Juan Pablo Maya" loading="lazy" onerror="this.remove()"></span>
-<span class="dh-who"><b>Juan Pablo Maya</b><span>Director General, DMV Premixes</span></span><svg class="dh-sig" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 28c6-14 12-22 14-18s-6 22-2 22 10-16 14-16-2 14 2 14 8-10 12-10 0 8 4 8 10-14 16-14-4 16 2 16 14-10 20-12 10 2 16-2"/><path d="M40 34c20-3 44-4 70-6"/></svg></figcaption></figure>
+<span class="dh-who"><b>Juan Pablo Maya</b><span>Director General, DMV Premixes</span></span><svg class="dh-sig" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 28c6-14 12-22 14-18s-6 22-2 22 10-16 14-16-2 14 2 14 8-10 12-10 0 8 4 8 10-14 16-14-4 16 2 16 14-10 20-12 10 2 16-2"/><path d="M40 34c20-3 44-4 70-6"/></svg></figcaption></div></figure>
 </div></div></section>"""
 
 def s_close():
