@@ -97,10 +97,10 @@ CSS = r"""
 .dh-hero-bg{position:absolute;inset:-10%;z-index:-2;pointer-events:none;filter:blur(48px);}
 .dh-hero-bg i{position:absolute;border-radius:50%;will-change:transform;}
 .dh-hero-bg i:nth-child(1){width:60vw;height:60vw;left:-12%;top:-22%;background:radial-gradient(circle,rgba(135,152,178,.85),transparent 62%);animation:dh-f1 16s ease-in-out infinite alternate;}
-.dh-hero-bg i:nth-child(2){width:50vw;height:50vw;right:-8%;top:0;background:radial-gradient(circle,rgba(246,247,242,.5),transparent 62%);animation:dh-f2 19s ease-in-out infinite alternate;}
-.dh-hero-bg i:nth-child(3){width:64vw;height:64vw;left:18%;bottom:-42%;background:radial-gradient(circle,rgba(246,247,242,.32),transparent 62%);animation:dh-f3 22s ease-in-out infinite alternate;}
+.dh-hero-bg i:nth-child(2){width:50vw;height:50vw;right:-8%;top:0;background:radial-gradient(circle,rgba(246,247,242,.2),transparent 62%);animation:dh-f2 19s ease-in-out infinite alternate;}
+.dh-hero-bg i:nth-child(3){width:64vw;height:64vw;left:18%;bottom:-42%;background:radial-gradient(circle,rgba(135,152,178,.55),transparent 62%);animation:dh-f3 22s ease-in-out infinite alternate;}
 .dh-hero-bg i:nth-child(4){width:40vw;height:40vw;left:55%;top:38%;background:radial-gradient(circle,rgba(25,93,228,1),transparent 62%);animation:dh-f1 18s ease-in-out infinite alternate-reverse;}
-.dh-hero-bg i:nth-child(5){width:34vw;height:34vw;left:5%;top:45%;background:radial-gradient(circle,rgba(233,230,223,.35),transparent 62%);animation:dh-f2 24s ease-in-out infinite alternate-reverse;}
+.dh-hero-bg i:nth-child(5){width:34vw;height:34vw;left:5%;top:45%;background:radial-gradient(circle,rgba(25,93,228,.85),transparent 62%);animation:dh-f2 24s ease-in-out infinite alternate-reverse;}
 @keyframes dh-f1{to{transform:translate3d(26vw,20vh,0) scale(1.25);}}
 @keyframes dh-f2{to{transform:translate3d(-30vw,24vh,0) scale(.85);}}
 @keyframes dh-f3{to{transform:translate3d(-20vw,-24vh,0) scale(1.2);}}
