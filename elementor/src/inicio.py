@@ -91,7 +91,7 @@ CSS = r"""
 .dh-img-ph{position:absolute;left:20px;bottom:18px;font-size:13px;color:rgba(246,247,242,.8);}
 
 /* ===== 1 · Hero (estética original: centrado, azul con degradado) */
-.dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;}
+.dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;padding-bottom:36px;}
 .dh-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(28,27,23,.28) 0%,rgba(246,247,242,.24) 100%);}
 .dh-hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block;}
 .dh-hero-bg{position:absolute;inset:-10%;z-index:-2;pointer-events:none;filter:blur(70px);opacity:.75;}
@@ -113,10 +113,10 @@ CSS = r"""
 .dh-hero .dh-btns{justify-content:center;gap:20px;}
 .dh-hero .dh-btn{width:240px;padding:0 6px;}
 .dh-hero .dh-btn-t{flex:1;text-align:center;padding-left:40px;}
-.dh-scroll{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;margin:0 auto;padding-bottom:28px;font-size:13px;color:rgba(246,247,242,.75);}
-.dh-scroll span{position:relative;width:1px;height:48px;background:rgba(246,247,242,.25);overflow:hidden;}
-.dh-scroll span::after{content:"";position:absolute;left:0;top:0;width:1px;height:40%;background:var(--ws);animation:dh-drop 2.2s var(--ease) infinite;}
-@keyframes dh-drop{0%{transform:translateY(-100%)}100%{transform:translateY(260%)}}
+.dh-scroll{position:relative;display:grid;place-items:center;width:52px;height:52px;margin:0 auto;border-radius:50%;color:var(--ws);box-shadow:inset 0 0 0 1px rgba(246,247,242,.45);transition:background .5s var(--ease),color .5s var(--ease);}
+.dh-scroll:hover{background:var(--ws);color:var(--rb);}
+.dh-scroll svg{width:16px;height:16px;transform:rotate(90deg);animation:dh-bob 2.4s var(--ease) infinite;}
+@keyframes dh-bob{0%,100%{translate:0 -3px}50%{translate:0 4px}}
 
 /* ===== 2 · Franja de confianza */
 .dh-trust{background:var(--cb);color:var(--ws);}
@@ -268,7 +268,7 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
 @media (max-width:767px){
  .dh-hero{--logo-h:92px;--logo-top:96px;}
  .dh-hero-in{padding-top:calc(var(--logo-top) + var(--logo-h) + 48px);padding-bottom:40px;}
- .dh-scroll{padding-bottom:20px;}
+ .dh-hero{padding-bottom:28px;}
  .dh-btns{flex-direction:column;align-items:flex-start;}
  .dh-hero .dh-btns{align-items:center;}
  .dh-care-grid{grid-template-columns:1fr;}
@@ -425,7 +425,7 @@ def s_hero():
  <p class="dh-hero-lead" data-r style="--d:.3s">DMV Premixes es una marca especializada en el desarrollo y suministro de premezclas nutricionales personalizadas para las industrias de alimentos, bebidas y nutrición animal.</p>
  <div class="dh-btns" data-r style="--d:.45s">{btn("Ver soluciones", "/soluciones/", "ghost")}{btn("Consulta una asesoría", CONTACTO, "ghost")}</div>
 </div>
-<a class="dh-scroll" href="#respaldo" data-r style="--d:.7s">Scroll<span></span></a>
+<a class="dh-scroll" href="#respaldo" aria-label="Bajar al contenido" data-r style="--d:.7s">{ARROW}</a>
 </section>"""
 
 def s_trust():
