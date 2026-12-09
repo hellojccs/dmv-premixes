@@ -91,7 +91,7 @@ CSS = r"""
 .dh-img-ph{position:absolute;left:20px;bottom:18px;font-size:13px;color:rgba(246,247,242,.8);}
 
 /* ===== 1 · Hero (estética original: centrado, azul con degradado) */
-.dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;padding-bottom:36px;}
+.dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;padding-bottom:36px;box-sizing:border-box;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;}
 .dh-hero::before{content:"";position:absolute;inset:0;z-index:-3;background:linear-gradient(180deg,rgba(28,27,23,.28) 0%,rgba(246,247,242,.24) 100%);}
 .dh-hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block;}
 .dh-hero-bg{position:absolute;inset:-10%;z-index:-2;pointer-events:none;filter:blur(48px);}
@@ -104,8 +104,8 @@ CSS = r"""
 @keyframes dh-f1{to{transform:translate3d(26vw,20vh,0) scale(1.25);}}
 @keyframes dh-f2{to{transform:translate3d(-30vw,24vh,0) scale(.85);}}
 @keyframes dh-f3{to{transform:translate3d(-20vw,-24vh,0) scale(1.2);}}
-.dh-hero-in{position:relative;display:flex;flex-direction:column;align-items:center;max-width:1120px;padding-top:calc(var(--logo-top) + var(--logo-h) + 72px);padding-bottom:64px;will-change:transform;}
-.dh-hero{--logo-h:120px;--logo-top:130px;}
+.dh-hero-in{position:relative;display:flex;flex-direction:column;align-items:center;max-width:1120px;flex:1 0 auto;justify-content:center;width:100%;padding-top:calc(var(--logo-top) + var(--logo-h) + var(--logo-gap));padding-bottom:64px;will-change:transform;}
+.dh-hero{--logo-h:120px;--logo-top:130px;--logo-gap:72px;}
 .dh-hero .dh-eyebrow{border:0;padding:0;margin-bottom:20px;font-size:16px;color:rgba(246,247,242,.9);}
 .dh-hero-h1{font-size:62px;line-height:1.12;letter-spacing:-1px;}
 .dh-line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em;}
@@ -272,8 +272,8 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
 @media (min-width:768px) and (max-width:1024px){.dh-quote-card{grid-template-columns:minmax(0,4fr) minmax(0,6fr);}.dh-hero-h1{font-size:52px;}.dh-h2,.dh-frase-t{font-size:40px;}.dh-why-item h3,.dh-step h3,.dh-sol-t,.dh-card h3{font-size:28px;}}
 /* ===== Celular */
 @media (max-width:767px){
- .dh-hero{--logo-h:92px;--logo-top:96px;}
- .dh-hero-in{padding-top:calc(var(--logo-top) + var(--logo-h) + 48px);padding-bottom:40px;}
+ .dh-hero{--logo-h:92px;--logo-top:96px;--logo-gap:48px;}
+ .dh-hero-in{padding-bottom:40px;}
  .dh-hero{padding-bottom:28px;}
  .dh-btns{flex-direction:column;align-items:flex-start;}
  .dh-hero .dh-btns{align-items:center;}
@@ -324,7 +324,7 @@ function init(){
 
  /* Entradas */
  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'}):null;
- $$('.dh [data-r], .dh .dh-lines, .dh .dh-why-item').forEach(function(el){io?io.observe(el):el.classList.add('in');});
+ $$('.dh [data-r], .dh .dh-lines, .dh .dh-why-item').forEach(function(el){(io&&!el.closest('.dh-hero'))?io.observe(el):el.classList.add('in');});
 
  /* Palabras (Color Swipe Reveal) */
  var words=[];
@@ -385,7 +385,7 @@ function hero(reduce){
   dpr=Math.min(window.devicePixelRatio||1,2); c.width=Math.round(w*dpr); c.height=Math.round(h*dpr); ctx.setTransform(dpr,0,0,dpr,0,0);
   mob=w<768; R=mob?1.1:1.35;
   var lh=parseFloat(getComputedStyle(c.parentNode).getPropertyValue('--logo-h'))||200, sh=lh, size=sh*248.1/207.64, sc=size/248.1;
-  var lt=parseFloat(getComputedStyle(c.parentNode).getPropertyValue('--logo-top'))||130, cx=w/2, cy=lt+sh/2, ox=cx-size/2, oy=cy-sh/2;
+  var cs=getComputedStyle(c.parentNode), lt=parseFloat(cs.getPropertyValue('--logo-top'))||130, hin=c.parentNode.querySelector('.dh-hero-in'), h1=hin&&hin.querySelector('h1'); if(h1){lt=Math.max(lt,hin.offsetTop+h1.offsetTop-(parseFloat(cs.getPropertyValue('--logo-gap'))||72)-sh);} var _u=0, cx=w/2, cy=lt+sh/2, ox=cx-size/2, oy=cy-sh/2;
   var off=document.createElement('canvas'); off.width=Math.ceil(size); off.height=Math.ceil(sh);
   var o=off.getContext('2d'); o.scale(sc,sc); P.forEach(function(d){o.fill(new Path2D(d));});
   var data=o.getImageData(0,0,off.width,off.height).data, step=mob?3.6:Math.max(3.8,size/40), old=parts; parts=[];
