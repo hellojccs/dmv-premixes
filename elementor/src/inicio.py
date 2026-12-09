@@ -227,6 +227,7 @@ html.dh-js .dh-step.on{opacity:1;}
 .dh-quote-card{max-width:1180px;margin:0 auto;text-align:center;background:#FFFFFF;border:1px solid var(--sg);border-radius:clamp(22px,2.4vw,32px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);overflow:hidden;}
 .dh-quote-photo{position:relative;min-height:460px;}
 .dh-quote-photo .dh-img{position:absolute;inset:12px;border-radius:clamp(16px,1.8vw,24px);}
+.dh-quote-photo .dh-img img{object-position:50% 18%;}
 .dh-quote-body{display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,4.4vw,64px);}
 .dh-quote-mark{display:block;font-family:Rinter,Archivo,sans-serif;font-size:clamp(72px,7vw,110px);line-height:.6;color:var(--rb);margin-bottom:8px;}
 .dh-quote blockquote p{max-width:820px;margin:0 auto;text-wrap:balance;font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2;letter-spacing:-.02em;color:var(--cb);}
@@ -629,6 +630,16 @@ body.sc .mock-h>div{{background:rgba(28,27,23,.84);border-color:rgba(246,247,242
 <script>addEventListener('scroll',function(){{document.body.classList.toggle('sc',scrollY>40)}},{{passive:true}});</script>
 """
     body = assets() + "\n" + "\n".join(fn() for _, fn in SECTIONS)
+    # Fotos ya disponibles: se incrustan en la vista previa (el visor no carga imágenes externas)
+    import io
+    try:
+        from PIL import Image
+        fotos = pathlib.Path("/mnt/project-files/dmv-premixes/fotos")
+        for f in sorted(fotos.glob("*.jpg")) if fotos.exists() else []:
+            im = Image.open(f); im.thumbnail((700, 900)); buf = io.BytesIO(); im.save(buf, "JPEG", quality=72)
+            body = body.replace(UPLOADS + f.name, "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode())
+    except ImportError:
+        pass
     foot = '\n<footer class="mock-f">Footer actual del sitio (newsletter, enlaces y datos de contacto)</footer></body></html>'
     out = ROOT / "prototipo/inicio-v2.html"
     out.write_text(head + body + foot)
