@@ -112,9 +112,9 @@ CSS = r"""
 .dh-hero-lead{max-width:800px;margin:22px auto 40px;font-size:clamp(16px,1.25vw,18px);line-height:1.6;color:var(--ws);}
 .dh-hero .dh-btns{justify-content:center;gap:20px;}
 .dh-hero .dh-btn{width:240px;}
-.dh-scroll{position:relative;display:grid;place-items:center;width:52px;height:52px;margin:0 auto;border-radius:50%;color:var(--ws);box-shadow:inset 0 0 0 1px rgba(246,247,242,.45);transition:background .5s var(--ease),color .5s var(--ease);}
-.dh-scroll:hover{background:var(--ws);color:var(--rb);}
-.dh-scroll svg{width:16px;height:16px;transform:rotate(90deg);animation:dh-bob 2.4s var(--ease) infinite;}
+.dh-scroll{position:relative;display:grid;place-items:center;width:52px;height:52px;margin:0 auto;color:var(--ws);opacity:.85;transition:opacity .4s;}
+.dh-scroll:hover{opacity:1;}
+.dh-scroll svg{width:22px;height:22px;transform:rotate(90deg);animation:dh-bob 2.4s var(--ease) infinite;}
 @keyframes dh-bob{0%,100%{translate:0 -3px}50%{translate:0 4px}}
 
 /* ===== 2 · Franja de confianza */
