@@ -92,17 +92,18 @@ CSS = r"""
 
 /* ===== 1 · Hero (estética original: centrado, azul con degradado) */
 .dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;padding-bottom:36px;}
-.dh-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(28,27,23,.28) 0%,rgba(246,247,242,.24) 100%);}
+.dh-hero::before{content:"";position:absolute;inset:0;z-index:-3;background:linear-gradient(180deg,rgba(28,27,23,.28) 0%,rgba(246,247,242,.24) 100%);}
 .dh-hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block;}
-.dh-hero-bg{position:absolute;inset:-10%;z-index:-2;pointer-events:none;filter:blur(70px);opacity:.75;}
+.dh-hero-bg{position:absolute;inset:-10%;z-index:-2;pointer-events:none;filter:blur(48px);}
 .dh-hero-bg i{position:absolute;border-radius:50%;will-change:transform;}
-.dh-hero-bg i:nth-child(1){width:55vw;height:55vw;left:-8%;top:-18%;background:radial-gradient(circle,rgba(135,152,178,.55),transparent 65%);animation:dh-f1 26s ease-in-out infinite alternate;}
-.dh-hero-bg i:nth-child(2){width:48vw;height:48vw;right:-6%;top:6%;background:radial-gradient(circle,rgba(246,247,242,.28),transparent 65%);animation:dh-f2 32s ease-in-out infinite alternate;}
-.dh-hero-bg i:nth-child(3){width:60vw;height:60vw;left:22%;bottom:-38%;background:radial-gradient(circle,rgba(28,27,23,.38),transparent 65%);animation:dh-f3 38s ease-in-out infinite alternate;}
-.dh-hero-bg i:nth-child(4){width:36vw;height:36vw;left:58%;top:42%;background:radial-gradient(circle,rgba(25,93,228,.9),transparent 65%);animation:dh-f1 30s ease-in-out infinite alternate-reverse;}
-@keyframes dh-f1{to{transform:translate3d(18vw,14vh,0) scale(1.15);}}
-@keyframes dh-f2{to{transform:translate3d(-22vw,18vh,0) scale(.9);}}
-@keyframes dh-f3{to{transform:translate3d(-14vw,-16vh,0) scale(1.1);}}
+.dh-hero-bg i:nth-child(1){width:60vw;height:60vw;left:-12%;top:-22%;background:radial-gradient(circle,rgba(135,152,178,.85),transparent 62%);animation:dh-f1 16s ease-in-out infinite alternate;}
+.dh-hero-bg i:nth-child(2){width:50vw;height:50vw;right:-8%;top:0;background:radial-gradient(circle,rgba(246,247,242,.5),transparent 62%);animation:dh-f2 19s ease-in-out infinite alternate;}
+.dh-hero-bg i:nth-child(3){width:64vw;height:64vw;left:18%;bottom:-42%;background:radial-gradient(circle,rgba(28,27,23,.6),transparent 62%);animation:dh-f3 22s ease-in-out infinite alternate;}
+.dh-hero-bg i:nth-child(4){width:40vw;height:40vw;left:55%;top:38%;background:radial-gradient(circle,rgba(25,93,228,1),transparent 62%);animation:dh-f1 18s ease-in-out infinite alternate-reverse;}
+.dh-hero-bg i:nth-child(5){width:34vw;height:34vw;left:5%;top:45%;background:radial-gradient(circle,rgba(233,230,223,.35),transparent 62%);animation:dh-f2 24s ease-in-out infinite alternate-reverse;}
+@keyframes dh-f1{to{transform:translate3d(26vw,20vh,0) scale(1.25);}}
+@keyframes dh-f2{to{transform:translate3d(-30vw,24vh,0) scale(.85);}}
+@keyframes dh-f3{to{transform:translate3d(-20vw,-24vh,0) scale(1.2);}}
 .dh-hero-in{position:relative;display:flex;flex-direction:column;align-items:center;max-width:1120px;padding-top:calc(var(--logo-top) + var(--logo-h) + 72px);padding-bottom:64px;will-change:transform;}
 .dh-hero{--logo-h:120px;--logo-top:130px;}
 .dh-hero .dh-eyebrow{border:0;padding:0;margin-bottom:20px;font-size:16px;color:rgba(246,247,242,.9);}
@@ -417,7 +418,7 @@ CHECK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fi
 
 def s_hero():
     return f"""<section class="dh dh-hero" id="inicio" aria-label="Presentación">
-<div class="dh-hero-bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div><canvas class="dh-hero-canvas" aria-hidden="true"></canvas>
+<div class="dh-hero-bg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><canvas class="dh-hero-canvas" aria-hidden="true"></canvas>
 <div class="dh-wrap dh-hero-in" data-parallax>
  <h1 class="dh-display dh-hero-h1 dh-lines"><span class="dh-line"><span>Precisión en cada formulación</span></span></h1>
  <p class="dh-hero-lead" data-r style="--d:.3s">En DMV Premixes desarrollamos y suministramos premezclas nutricionales y funcionales a la medida para las industrias de alimentos, bebidas y nutrición animal.</p>
