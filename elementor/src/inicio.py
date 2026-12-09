@@ -120,8 +120,8 @@ CSS = r"""
 
 /* ===== 2 · Franja de confianza */
 .dh-trust{background:var(--cb);color:var(--ws);}
-.dh-trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1200px;}
-.dh-stat{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:48px 24px;border-left:1px solid rgba(246,247,242,.12);}
+.dh-trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1440px;}
+.dh-stat{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:52px 40px;border-left:1px solid rgba(246,247,242,.12);}
 .dh-stat:first-child{border-left:0;}
 .dh-stat-n{display:block;font-size:clamp(28px,2.6vw,38px);line-height:1;letter-spacing:-.02em;white-space:nowrap;}
 .dh-stat-n em{font-style:normal;color:var(--cs);}
