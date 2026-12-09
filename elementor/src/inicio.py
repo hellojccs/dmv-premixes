@@ -111,8 +111,7 @@ CSS = r"""
 .dh-line>span{display:block;}
 .dh-hero-lead{max-width:800px;margin:22px auto 40px;font-size:clamp(16px,1.25vw,18px);line-height:1.6;color:var(--ws);}
 .dh-hero .dh-btns{justify-content:center;gap:20px;}
-.dh-hero .dh-btn{width:240px;padding:0 6px;}
-.dh-hero .dh-btn-t{flex:1;text-align:center;padding-left:40px;}
+.dh-hero .dh-btn{width:240px;}
 .dh-scroll{position:relative;display:grid;place-items:center;width:52px;height:52px;margin:0 auto;border-radius:50%;color:var(--ws);box-shadow:inset 0 0 0 1px rgba(246,247,242,.45);transition:background .5s var(--ease),color .5s var(--ease);}
 .dh-scroll:hover{background:var(--ws);color:var(--rb);}
 .dh-scroll svg{width:16px;height:16px;transform:rotate(90deg);animation:dh-bob 2.4s var(--ease) infinite;}
