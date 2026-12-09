@@ -91,7 +91,7 @@ CSS = r"""
 .dh-img-ph{position:absolute;left:20px;bottom:18px;font-size:13px;color:rgba(246,247,242,.8);}
 
 /* ===== 1 · Hero (estética original: centrado, azul con degradado) */
-.dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;padding-bottom:36px;box-sizing:border-box;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;}
+.dh-hero{position:relative;background:var(--rb);color:var(--ws);overflow:clip;isolation:isolate;text-align:center;padding-bottom:36px;box-sizing:border-box;display:flex;flex-direction:column;min-height:90vh;min-height:90svh;}
 .dh-hero::before{content:"";position:absolute;inset:0;z-index:-3;background:linear-gradient(180deg,rgba(28,27,23,.28) 0%,rgba(246,247,242,.24) 100%);}
 .dh-hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block;}
 .dh-hero-bg{position:absolute;inset:-10%;z-index:-2;pointer-events:none;filter:blur(48px);}
