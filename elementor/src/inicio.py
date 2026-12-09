@@ -78,7 +78,7 @@ CSS = r"""
 .dh-btn.dh-btn--dark-ghost{color:var(--ws);box-shadow:inset 0 0 0 1px rgba(246,247,242,.28);--fill:var(--rb);--chip:var(--rb);--chipc:var(--ws);}
 .dh-btn.dh-btn--dark-ghost:hover .dh-arw{background:var(--ws);color:var(--rb);}
 .dh-btns{display:flex;flex-wrap:wrap;gap:12px;}
-.dh-link{display:inline-flex;align-items:center;gap:14px;font-size:15px;line-height:1.4;}
+.dh-link{display:inline-flex;align-items:center;gap:14px;font-size:16px;line-height:1.4;}
 .dh-link .dh-arw{--chip:var(--rb);--chipc:var(--ws);width:40px;height:40px;}
 .dh-link:hover .dh-arw{background:var(--ws);color:var(--rb);}
 .dh-c3 .dh-link:hover .dh-arw{background:var(--cb);color:var(--ws);}
@@ -112,7 +112,7 @@ CSS = r"""
 .dh-line>span{display:block;}
 .dh-hero-lead{max-width:600px;margin:22px auto 40px;text-wrap:balance;font-size:clamp(16px,1.25vw,18px);line-height:1.6;color:var(--ws);}
 .dh-hero .dh-btns{justify-content:center;gap:20px;}
-.dh-hero .dh-btn{width:240px;}
+.dh .dh-btn{width:240px;max-width:100%;}
 .dh-scroll{position:relative;display:grid;place-items:center;width:52px;height:52px;margin:0 auto;color:var(--ws);opacity:.85;transition:opacity .4s;}
 .dh-scroll:hover{opacity:1;}
 .dh-scroll svg{width:22px;height:22px;transform:rotate(90deg);animation:dh-bob 2.4s var(--ease) infinite;}
@@ -145,7 +145,7 @@ CSS = r"""
 .dh-why-item:hover::after{transform:scaleX(1);}
 .dh-idx{display:block;font-size:12px;color:var(--rb);font-variant-numeric:tabular-nums;margin-bottom:clamp(24px,3vw,40px);}
 .dh-why-item h3{font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:32px;line-height:1.12;letter-spacing:-.015em;margin-bottom:14px;}
-.dh-why-item p{font-size:15px;line-height:1.6;color:var(--tg);}
+.dh-why-item p{font-size:16px;line-height:1.6;color:var(--tg);}
 
 /* Palabras que se revelan (Color Swipe Reveal, esencia DMV) */
 .dh-w{transition:color .9s ease,filter .9s ease;}
@@ -179,7 +179,7 @@ html.dh-js .dh-step.on{opacity:1;}
 .dh-sol::before{content:"";position:absolute;inset:-1px calc(-1 * clamp(12px,1.6vw,24px));border-radius:18px;background:var(--rb);transform:scaleY(0);transform-origin:bottom;opacity:0;transition:transform .6s var(--ease),opacity .4s;z-index:-1;}
 .dh-sol-n{font-size:12px;color:var(--rb);font-variant-numeric:tabular-nums;transition:color .5s;}
 .dh-sol-t{font-family:Rinter,Archivo,sans-serif;font-size:32px;line-height:1.08;letter-spacing:-.02em;transition:transform .6s var(--ease);}
-.dh-sol-d{font-size:15px;line-height:1.55;color:var(--tg);transition:color .5s;}
+.dh-sol-d{font-size:16px;line-height:1.55;color:var(--tg);transition:color .5s;}
 .dh-sol-a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(28,27,23,.2);transition:transform .6s var(--ease),background .5s,box-shadow .5s,color .5s;}
 .dh-sol-a svg{width:16px;height:16px;}
 @media (hover:hover){
@@ -189,7 +189,7 @@ html.dh-js .dh-step.on{opacity:1;}
  .dh-sol:hover .dh-sol-a{background:var(--ws);color:var(--rb);box-shadow:none;}
 }
 .dh-port-more{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:clamp(48px,5vw,72px);}
-.dh-port-more p{font-size:15px;color:var(--tg);}
+.dh-port-more p{font-size:16px;color:var(--tg);}
 
 /* ===== 6 · Industrias (tarjetas apiladas, esencia DMV) */
 .dh-ind{background:var(--sg);}
@@ -435,7 +435,7 @@ def s_hero():
 <div class="dh-wrap dh-hero-in" data-parallax>
  <h1 class="dh-display dh-hero-h1 dh-lines"><span class="dh-line"><span>Precisión en cada formulación</span></span></h1>
  <p class="dh-hero-lead" data-r style="--d:.3s">En DMV Premixes desarrollamos y suministramos premezclas nutricionales y funcionales a la medida para las industrias de alimentos, bebidas y nutrición animal.</p>
- <div class="dh-btns" data-r style="--d:.45s">{btn("Ver soluciones", "/soluciones/", "ghost")}{btn("Consulta una asesoría", CONTACTO, "ghost")}</div>
+ <div class="dh-btns" data-r style="--d:.45s">{btn("Ver soluciones", "/soluciones/", "ghost")}{btn("Agendar asesoría", CONTACTO, "ghost")}</div>
 </div>
 <a class="dh-scroll" href="#respaldo" aria-label="Bajar al contenido" data-r style="--d:.7s">{ARROW}</a>
 </section>"""
@@ -477,7 +477,7 @@ def s_method():
 <div class="dh-method-side">
  <h2 class="dh-display dh-h2" data-r>Del requerimiento técnico al lote conforme</h2>
  <p class="dh-lead" data-r>Un método de cuatro pasos para que la fórmula funcione en tu línea, no solo en el papel.</p>
- <div data-r>{btn("Conocer el proceso de desarrollo", "/desarrollo-a-la-medida/", "dark-ghost")}</div>
+ <div data-r>{btn("Conocer el proceso", "/desarrollo-a-la-medida/", "dark-ghost")}</div>
 </div>
 <div class="dh-steps"><span class="dh-rail" aria-hidden="true"><i></i></span><ol>{steps}</ol></div>
 </div></section>"""
@@ -497,7 +497,7 @@ def s_port():
 <div class="dh-port-head"><h2 class="dh-display dh-h2" data-r>Lo que resolvemos en tu proceso</h2>
 <p class="dh-lead" data-r>Organizamos nuestro portafolio por la necesidad que atiende, no solo por el ingrediente.</p></div>
 <nav class="dh-sols" aria-label="Soluciones">{rows}</nav>
-<div class="dh-port-more" data-r><p>Nueve líneas de solución, un mismo estándar técnico.</p>{btn("Ver todas las soluciones", "/soluciones/", "line")}</div>
+<div class="dh-port-more" data-r><p>Todas nuestras líneas, un mismo estándar técnico.</p>{btn("Ver todas las soluciones", "/soluciones/", "line")}</div>
 </div></section>"""
 
 INDS = [("Molinos de trigo y maíz", "Cumplimiento de fortificación, homogeneidad en harina y dosificadores estables.", "molinos", "rgba(246,247,242,.9)"),
@@ -530,7 +530,7 @@ def s_care():
 <div class="dh-care-grid">
  <div><h2 class="dh-display dh-h2" data-r>Más que ingredientes: acompañamiento en tu proceso</h2>
  <p class="dh-lead" data-r>Nos aseguramos de que cada solución se use correctamente. Capacitamos a tus operadores y a tu equipo de calidad, revisamos contigo el punto de adición y damos seguimiento a los resultados analíticos.</p>
- <div data-r>{btn("Solicitar una visita técnica", CONTACTO, "blue")}</div></div>
+ <div data-r>{btn("Solicitar visita técnica", CONTACTO, "blue")}</div></div>
  <ul class="dh-care-list">{lis}</ul>
 </div></div></section>"""
 
