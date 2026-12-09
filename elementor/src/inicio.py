@@ -221,7 +221,7 @@ html.dh-js .dh-step.on{opacity:1;}
 .dh-who{font-size:15px;line-height:1.4;}
 .dh-who b{display:block;font-weight:700;color:var(--cb);font-size:17px;}
 .dh-who span{color:var(--cs);}
-.dh-sig{margin-left:auto;width:clamp(90px,10vw,140px);color:var(--rb);}
+.dh-sig{margin-left:24px;width:clamp(90px,10vw,130px);color:var(--rb);}
 
 /* ===== 10 · Cierre comercial */
 .dh-close-wrap{background:var(--ws);padding-bottom:clamp(8px,1.1vw,16px);}
@@ -277,7 +277,7 @@ html.dh-js .dh .dh-why-item.in::before{transform:none;}
  .dh-card-art{order:-1;height:200px;}
  .dh-card h3{padding-top:32px;}
  .dh-card p{margin-bottom:24px;}
- .dh-sig{display:none;}
+ .dh-sig{margin-left:12px;width:84px;}
  .dh-avatar{width:52px;height:52px;}
  .dh-close-art{width:110vw;right:-30%;bottom:-6%;opacity:.28;}
 }
