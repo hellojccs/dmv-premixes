@@ -109,7 +109,7 @@ CSS = r"""
 .dh-hero-h1{font-size:62px;line-height:1.12;letter-spacing:-1px;}
 .dh-line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em;}
 .dh-line>span{display:block;}
-.dh-hero-lead{max-width:800px;margin:22px auto 40px;font-size:clamp(16px,1.25vw,18px);line-height:1.6;color:var(--ws);}
+.dh-hero-lead{max-width:600px;margin:22px auto 40px;text-wrap:balance;font-size:clamp(16px,1.25vw,18px);line-height:1.6;color:var(--ws);}
 .dh-hero .dh-btns{justify-content:center;gap:20px;}
 .dh-hero .dh-btn{width:240px;}
 .dh-scroll{position:relative;display:grid;place-items:center;width:52px;height:52px;margin:0 auto;color:var(--ws);opacity:.85;transition:opacity .4s;}
