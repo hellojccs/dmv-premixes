@@ -227,7 +227,8 @@ html.dh-js .dh-step.on{opacity:1;}
 .dh-quote-card{max-width:1180px;margin:0 auto;text-align:center;background:#FFFFFF;border:1px solid var(--sg);border-radius:clamp(22px,2.4vw,32px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);overflow:hidden;}
 .dh-quote-photo{position:relative;min-height:460px;}
 .dh-quote-photo .dh-img{position:absolute;inset:12px;border-radius:clamp(16px,1.8vw,24px);}
-.dh-quote-photo .dh-img img{object-position:50% 18%;}
+.dh-quote-art{display:grid;place-items:center;}
+.dh-quote-art svg{width:58%;height:auto;}
 .dh-quote-body{display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,4.4vw,64px);}
 .dh-quote-mark{display:block;font-family:Rinter,Archivo,sans-serif;font-size:clamp(72px,7vw,110px);line-height:.6;color:var(--rb);margin-bottom:8px;}
 .dh-quote blockquote p{max-width:820px;margin:0 auto;text-wrap:balance;font-family:Rinter,Archivo,sans-serif;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.2;letter-spacing:-.02em;color:var(--cb);}
@@ -533,7 +534,7 @@ def s_care():
 
 def s_quote():
     return f"""<section class="dh dh-sec dh-quote" aria-label="Mensaje de la Dirección"><div class="dh-wrap">
-<figure class="dh-quote-card" data-r><div class="dh-quote-photo">{photo("dmv-direccion-foto.jpg", "Planta y equipo técnico de DMV Premixes", "Planta / equipo")}</div><div class="dh-quote-body"><span class="dh-quote-mark" aria-hidden="true">“</span>
+<figure class="dh-quote-card" data-r><div class="dh-quote-photo"><div class="dh-img dh-quote-art" aria-hidden="true">{symbol_svg("dh-sym-quote", "rgba(246,247,242,.75)")}</div></div><div class="dh-quote-body"><span class="dh-quote-mark" aria-hidden="true">“</span>
 <blockquote><p data-words>Construimos relaciones de largo plazo, acompañando a nuestros clientes en la selección, aplicación y seguimiento de las soluciones que forman parte de sus procesos.</p></blockquote>
 <figcaption class="dh-quote-foot"><span class="dh-avatar">JP<img src="{UPLOADS}dmv-juan-pablo-maya.jpg" alt="Juan Pablo Maya" loading="lazy" onerror="this.remove()"></span>
 <span class="dh-who"><b>Juan Pablo Maya</b><span>Director General, DMV Premixes</span></span><svg class="dh-sig" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 28c6-14 12-22 14-18s-6 22-2 22 10-16 14-16-2 14 2 14 8-10 12-10 0 8 4 8 10-14 16-14-4 16 2 16 14-10 20-12 10 2 16-2"/><path d="M40 34c20-3 44-4 70-6"/></svg></figcaption></div></figure>

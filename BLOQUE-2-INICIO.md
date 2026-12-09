@@ -11,7 +11,7 @@ Vista previa: `prototipo/inicio-v2.html`.
 5. **Soluciones**: lista de 6 líneas.
 6. **Industrias**: 5 tarjetas apiladas con foto.
 7. **Acompañamiento técnico**.
-8. **Mensaje del Director**: foto a la izquierda; cita, Juan Pablo Maya y firma a la derecha.
+8. **Mensaje del Director**: panel azul con el símbolo DMV a la izquierda; cita, avatar de Juan Pablo Maya y firma a la derecha.
 
 Header y footer: los del sitio, sin cambios.
 
@@ -36,7 +36,6 @@ Aparecen solas al subirlas. Mientras no existan, se ve un degradado azul con la 
 | `dmv-industria-alimentos.jpg` | Industrias 03 | planta de alimentos |
 | `dmv-industria-bebidas.jpg` | Industrias 04 | línea de embotellado |
 | `dmv-industria-nutricion-animal.jpg` | Industrias 05 | alimento balanceado / granja |
-| `dmv-direccion-foto.jpg` | Mensaje del Director, mitad izquierda (vertical 4:5) | planta, laboratorio o equipo (NO el retrato de Juan Pablo) |
 | `dmv-juan-pablo-maya.jpg` | Avatar circular (cuadrada 600×600) | retrato de Juan Pablo |
 
 JPG de 1600 px de ancho (avatar 600×600), calidad 75–80, menos de 350 KB. Si WordPress le agrega «-1» al nombre, ya existía uno igual: bórralo y vuelve a subir.
